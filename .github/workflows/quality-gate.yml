@@ -1,0 +1,65 @@
+name: GREYWATER OUTPOST - Quality Gate
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "src/**"
+      - "server/**"
+      - "tests/**"
+      - "assets/**"
+      - "package.json"
+      - ".github/workflows/quality-gate.yml"
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate source, animation and server tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Check required project files
+        run: |
+          test -f package.json
+          test -d src
+          test -d server
+          test -d tests
+          test -d assets
+          node --version
+          npm --version
+
+      - name: Run complete automated test suite
+        run: npm run test:all
+
+      - name: Validate secondary-motion GLB assets
+        run: npm run validate:secondary-motion
+
+      - name: Record workflow summary
+        if: always()
+        run: |
+          {
+            echo "## GREYWATER OUTPOST Quality Gate"
+            echo "- Commit: $GITHUB_SHA"
+            echo "- Node: $(node --version)"
+            echo "- Full test command: \`npm run test:all\`"
+            echo "- GLB validation: \`npm run validate:secondary-motion\`"
+            echo "- Job result: ${{ job.status }}"
+          } >> "$GITHUB_STEP_SUMMARY"

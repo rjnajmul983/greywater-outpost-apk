@@ -1,0 +1,66 @@
+name: GREYWATER OUTPOST - Blender Artist Review
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  blender-review:
+    name: Build Blender review scene and render
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Blender
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y blender
+          blender --version
+
+      - name: Verify review script and source models
+        run: |
+          test -f tools/blender/prepare_v04_artist_review.py
+          test -d assets/models
+          test -f assets/models/CHR_OperatorA_World_v04_Rigged_Candidate.glb
+          test -f assets/models/CHR_OperatorA_FP_Arms_v04_Rigged_Candidate.glb
+          test -f assets/models/WPN_Kestrel_C1_FP_Viewmodel_v04.glb
+          test -f assets/models/WPN_Longview_DMR_FP_Viewmodel_v04.glb
+
+      - name: Create editable Blender review scene
+        run: |
+          blender --background --python tools/blender/prepare_v04_artist_review.py
+          test -f art_source/blender/GREYWATER_OUTPOST_v0.4.1_ArtistReview.blend
+
+      - name: Render review image
+        run: |
+          blender --background art_source/blender/GREYWATER_OUTPOST_v0.4.1_ArtistReview.blend --render-frame 1
+          test -f art_source/blender/OperatorA_ArtistReview.png
+
+      - name: Upload Blender scene and render
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: greywater-outpost-blender-artist-review
+          path: |
+            art_source/blender/**/*.blend
+            art_source/blender/**/*.png
+            art_source/blender/*.blend
+            art_source/blender/*.png
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Record workflow summary
+        if: always()
+        run: |
+          {
+            echo "## GREYWATER OUTPOST Blender Artist Review"
+            echo "- Commit: $GITHUB_SHA"
+            echo "- Blender scene creation and render are attempted in this run."
+            echo "- Job result: ${{ job.status }}"
+            echo "- This workflow creates an inspection scene; it does not automatically make assets photorealistic."
+          } >> "$GITHUB_STEP_SUMMARY"
