@@ -1,56 +1,109 @@
 name: Apply GREYWATER OUTPOST Mobile Alpha Patch and Build APK
+
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - 'GWO_MOBILE_ALPHA_v0.5.0_PATCH.zip'
+
 permissions:
   contents: write
+
 jobs:
   apply-build:
     runs-on: ubuntu-latest
     timeout-minutes: 75
+
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: 22
-      - uses: actions/setup-java@v4
+
+      - name: Setup Java 21
+        uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
-      - uses: android-actions/setup-android@v3
+          java-version: '21'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
+
+      - name: Install required Android SDK packages
+        run: |
+          sdkmanager "platforms;android-35" "build-tools;35.0.0"
+          sdkmanager --list_installed
+
       - name: Apply the uploaded source patch
         run: |
           set -euo pipefail
-          test -s GWO_MOBILE_ALPHA_v0.5.0_PATCH.zip
-          unzip -o GWO_MOBILE_ALPHA_v0.5.0_PATCH.zip -d .
-          rm GWO_MOBILE_ALPHA_v0.5.0_PATCH.zip
+
+          PATCH="GWO_MOBILE_ALPHA_v0.5.0_PATCH.zip"
+
+          test -s "$PATCH"
+
+          unzip -t "$PATCH"
+
+          unzip -o "$PATCH" -d . -x '.github/workflows/*'
+
+          echo "Source patch applied successfully"
+
       - name: Install JavaScript dependencies
         run: npm install
+
       - name: Run all Node tests
         run: npm run test:all
+
       - name: Run GLB and character structural validators
         run: |
           python -m pip install numpy trimesh pillow
+
           python tests/validate_glb_assets.py
+
           python tests/validate_character_v046_multiview_face.py
+
           python tests/validate_mobile_animation_contract.py
-      - name: Build the mobile web/PWA bundle
+
+      - name: Build mobile web and PWA bundle
         run: npm run build
-      - name: Create Android wrapper and sync web assets
+
+      - name: Create Android wrapper and sync assets
         run: |
-          if [ ! -d android ]; then npx cap add android; fi
+          set -euo pipefail
+
+          if [ ! -d android ]; then
+            npx cap add android
+          fi
+
           npx cap sync android
+
           node scripts/configure-android.mjs
+
       - name: Build Android debug APK
         working-directory: android
         run: |
           chmod +x gradlew
+
           ./gradlew assembleDebug --no-daemon --stacktrace
+
+      - name: Verify APK file
+        run: |
+          APK="android/app/build/outputs/apk/debug/app-debug.apk"
+
+          test -s "$APK"
+
+          ls -lh "$APK"
+
+          sha256sum "$APK"
+
       - name: Upload Android APK
         uses: actions/upload-artifact@v4
         with:
@@ -58,6 +111,7 @@ jobs:
           path: android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 30
+
       - name: Upload PWA bundle
         uses: actions/upload-artifact@v4
         with:
@@ -65,22 +119,43 @@ jobs:
           path: dist/
           if-no-files-found: error
           retention-days: 30
-      - name: Commit the tested source patch to main
-        env:
-          GH_TOKEN: ${{ github.token }}
+
+      - name: Commit tested source patch
         run: |
           set -euo pipefail
+
           git config user.name "github-actions[bot]"
+
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add BUILD_VERSION.txt README.md package.json capacitor.config.json vite.config.js index.html
+
           git add src/main.js src/game.css src/game/
+
           git add public/ scripts/copy-game-assets.mjs scripts/configure-android.mjs
-          git add tests/js/gameplay-systems.test.mjs tools/blender/prepare_v046_artist_review.py
+
+          git add tests/js/gameplay-systems.test.mjs
+
+          git add tools/blender/prepare_v046_artist_review.py
+
           git add docs/PHASE_TRACKER.md docs/MOBILE_ALPHA_v0.5.0.md docs/CHANGELOG_v0.5.0.md docs/APPLY_MOBILE_ALPHA_PATCH.txt
-          git add .github/workflows/mobile-apk.yml .github/workflows/blender-artist-review.yml .github/workflows/apply-mobile-alpha-patch.yml
+
           if git diff --cached --quiet; then
             echo "No source changes to commit."
           else
             git commit -m "Build GREYWATER OUTPOST mobile alpha v0.5.0"
             git push origin HEAD:main
           fi
+
+      - name: Record build summary
+        if: always()
+        run: |
+          {
+            echo "## GREYWATER OUTPOST Mobile Alpha v0.5.0"
+            echo "- Platform: Android"
+            echo "- Perspective: First-person"
+            echo "- Node.js: 22"
+            echo "- Java: 21"
+            echo "- Android SDK: 35"
+            echo "- Build result: ${{ job.status }}"
+          } >> "$GITHUB_STEP_SUMMARY"
