@@ -1,22 +1,28 @@
-name: GREYWATER OUTPOST - Blender Artist Review
+name: GREYWATER OUTPOST - Blender Artist Review v0.4.6
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "assets/models/**"
+      - "tools/blender/prepare_v046_artist_review.py"
+      - ".github/workflows/blender-artist-review.yml"
 
 permissions:
   contents: read
 
 jobs:
   blender-review:
-    name: Build Blender review scene and render
+    name: Import v0.4.6 assets, render six inspection views
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Install Blender and inspect its Python
+      - name: Install Blender and detect embedded Python
         shell: bash
         run: |
           set -euo pipefail
@@ -29,8 +35,7 @@ jobs:
 
           PYVER="$(python3 -c "import json; print(json.load(open('/tmp/gwo_blender_python.json'))['version'])")"
           ABI="$(python3 -c "import json; print(json.load(open('/tmp/gwo_blender_python.json'))['abi'])")"
-
-          echo "Detected Blender Python: $PYVER ($ABI)"
+          echo "Blender embedded Python: $PYVER ($ABI)"
           echo "GWO_BLENDER_PYVER=$PYVER" >> "$GITHUB_ENV"
           echo "GWO_BLENDER_ABI=$ABI" >> "$GITHUB_ENV"
 
@@ -54,95 +59,99 @@ jobs:
 
           echo "GWO_BLENDER_SITE=$BLENDER_SITE" >> "$GITHUB_ENV"
 
+          # Verify NumPy inside Blender, not just in runner Python.
           blender --background --python-expr \
             "import sys; sys.path.insert(0, r'$BLENDER_SITE'); import numpy; print('GWO_NUMPY_IMPORT_OK=' + numpy.__version__)"
 
-      - name: Verify review script and source models
+      - name: Verify v0.4.6 artist-review inputs
         shell: bash
         run: |
           set -euo pipefail
-          test -f tools/blender/prepare_v04_artist_review.py
-          test -d assets/models
-          test -f assets/models/CHR_OperatorA_World_v04_Rigged_Candidate.glb
+          test -f tools/blender/prepare_v046_artist_review.py
+          test -f assets/models/CHR_OperatorA_World_v046_Multiview_Face_Rigged_Candidate.glb
           test -f assets/models/CHR_OperatorA_FP_Arms_v04_Rigged_Candidate.glb
           test -f assets/models/WPN_Kestrel_C1_FP_Viewmodel_v04.glb
           test -f assets/models/WPN_Longview_DMR_FP_Viewmodel_v04.glb
+          test -f assets/models/G01_Pulse_Grenade_Prototype.glb
+          test -f assets/models/ENV_001_Rural_House_Prototype.glb
+          test -f assets/models/ENV_002_Warehouse_Prototype.glb
+          test -f assets/models/ENV_005_Watchtower_Prototype.glb
+          test -f assets/models/ENV_009_Woodland_Tree_Prototype.glb
 
-      - name: Create editable Blender review scene
+      - name: Build v0.4.6 editable scene and six real Blender renders
         shell: bash
         run: |
           set -euo pipefail
           blender --background \
             --python-expr "import sys; sys.path.insert(0, r'${GWO_BLENDER_SITE}'); import numpy; print('GWO_NUMPY_READY=' + numpy.__version__)" \
-            --python tools/blender/prepare_v04_artist_review.py
+            --python tools/blender/prepare_v046_artist_review.py
 
-          test -f art_source/blender/GREYWATER_OUTPOST_v0.4.1_ArtistReview.blend
+          test -s art_source/blender/GREYWATER_OUTPOST_v0.4.6_ArtistReview.blend
+          test -s reports/BLENDER_ARTIST_REVIEW_BUILD_v0.4.6.json
 
-      - name: Render review image and normalize Blender frame filename
+      - name: Normalize render filenames and verify all six views
         shell: bash
         run: |
           set -euo pipefail
-          SCENE="art_source/blender/GREYWATER_OUTPOST_v0.4.1_ArtistReview.blend"
-          OUTDIR="art_source/blender"
-          TARGET="$OUTDIR/OperatorA_ArtistReview.png"
-
-          test -f "$SCENE"
-          blender --background "$SCENE" --render-frame 1
-
-          # Blender may append the frame number after an existing .png suffix,
-          # producing OperatorA_ArtistReview.png0001.png. Find the real render
-          # and copy it to the stable filename expected by the artifact step.
           python3 - <<'PY'
           from pathlib import Path
           import shutil
 
-          outdir = Path("art_source/blender")
-          target = outdir / "OperatorA_ArtistReview.png"
+          render_dir = Path("art_source/blender/renders")
+          expected = [
+              "Operator_Front",
+              "Operator_Back",
+              "Operator_Left",
+              "Operator_Right",
+              "Operator_ThreeQuarter",
+              "Operator_Face_Closeup",
+          ]
 
-          if not target.exists():
-              candidates = sorted(
-                  p for p in outdir.glob("OperatorA_ArtistReview*.png")
-                  if p.is_file() and p != target
-              )
-              if not candidates:
-                  raise SystemExit(
-                      "Render command finished but no OperatorA_ArtistReview PNG was found."
+          for stem in expected:
+              target = render_dir / f"{stem}.png"
+              if not target.exists():
+                  candidates = sorted(
+                      p for p in render_dir.glob(f"{stem}*.png")
+                      if p.is_file() and p != target and p.stat().st_size > 8
                   )
-              source = candidates[-1]
-              shutil.copy2(source, target)
-              print(f"Normalized render filename: {source.name} -> {target.name}")
-          else:
-              print(f"Render already has expected filename: {target}")
+                  if not candidates:
+                      raise SystemExit(f"Missing Blender render for camera: {stem}")
+                  source = candidates[-1]
+                  shutil.copy2(source, target)
+                  print(f"Normalized {source.name} -> {target.name}")
 
-          if target.stat().st_size == 0:
-              raise SystemExit("Rendered PNG exists but is empty.")
-          print(f"RENDER_IMAGE_OK={target} ({target.stat().st_size} bytes)")
+              data = target.read_bytes()
+              if not data.startswith(b"\x89PNG\r\n\x1a\n"):
+                  raise SystemExit(f"Invalid PNG signature: {target}")
+              if len(data) < 1024:
+                  raise SystemExit(f"Render unexpectedly small: {target}")
+              print(f"RENDER_PASS {target} ({len(data)} bytes)")
+
+          print(f"ALL_SIX_VIEWS_PASS={len(expected)}")
           PY
 
-          test -s "$TARGET"
-
-      - name: Upload Blender scene and render
+      - name: Upload editable Blender scene, renders and report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: greywater-outpost-blender-artist-review
+          name: greywater-outpost-v046-blender-review
           path: |
-            art_source/blender/**/*.blend
-            art_source/blender/**/*.png
-            art_source/blender/*.blend
-            art_source/blender/*.png
-          if-no-files-found: error
-          retention-days: 14
+            art_source/blender/GREYWATER_OUTPOST_v0.4.6_ArtistReview.blend
+            art_source/blender/renders/*.png
+            reports/BLENDER_ARTIST_REVIEW_BUILD_v0.4.6.json
+          if-no-files-found: warn
+          retention-days: 30
 
-      - name: Record workflow summary
+      - name: Record honest review summary
         if: always()
         run: |
           {
-            echo "## GREYWATER OUTPOST Blender Artist Review"
+            echo "## GREYWATER OUTPOST v0.4.6 Blender Artist Review"
             echo "- Commit: $GITHUB_SHA"
             echo "- Blender Python: $GWO_BLENDER_PYVER ($GWO_BLENDER_ABI)"
-            echo "- NumPy import was verified inside Blender."
-            echo "- Render filename is normalized before artifact upload."
+            echo "- NumPy was imported inside Blender before GLB import."
+            echo "- Review script: tools/blender/prepare_v046_artist_review.py"
+            echo "- Expected views: front, back, left, right, three-quarter, face close-up."
+            echo "- A generated render is inspection evidence, not photorealistic acceptance."
             echo "- Job result: ${{ job.status }}"
-            echo "- A successful render is an inspection artifact, not proof of photorealism."
           } >> "$GITHUB_STEP_SUMMARY"
