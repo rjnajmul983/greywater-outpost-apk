@@ -22,6 +22,40 @@ jobs:
           sudo apt-get install -y blender
           blender --version
 
+      - name: Detect Blender Python and install matching NumPy wheel
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          INFO="$(blender --background --python-expr 'import sys; print("GWO_PY_VERSION=%d.%d" % (sys.version_info.major, sys.version_info.minor)); print("GWO_PY_ABI=cp%d%d" % (sys.version_info.major, sys.version_info.minor))' 2>&1)"
+          printf '%s\n' "$INFO"
+
+          PYVER="$(printf '%s\n' "$INFO" | sed -n 's/^GWO_PY_VERSION=//p' | tail -n 1)"
+          ABI="$(printf '%s\n' "$INFO" | sed -n 's/^GWO_PY_ABI=//p' | tail -n 1)"
+
+          if [[ -z "$PYVER" || -z "$ABI" ]]; then
+            echo "::error::Could not detect Blender's embedded Python version."
+            exit 1
+          fi
+
+          BLENDER_SITE="$RUNNER_TEMP/blender-python-site"
+          mkdir -p "$BLENDER_SITE"
+
+          echo "Installing NumPy for Blender Python $PYVER ($ABI)"
+          python3 -m pip install \
+            --disable-pip-version-check \
+            --no-deps \
+            --only-binary=:all: \
+            --target "$BLENDER_SITE" \
+            --platform manylinux_2_28_x86_64 \
+            --python-version "$PYVER" \
+            --implementation cp \
+            --abi "$ABI" \
+            "numpy<3"
+
+          echo "PYTHONPATH=$BLENDER_SITE${PYTHONPATH:+:$PYTHONPATH}" >> "$GITHUB_ENV"
+          PYTHONPATH="$BLENDER_SITE${PYTHONPATH:+:$PYTHONPATH}" blender --background --python-expr 'import numpy; print("NUMPY_IMPORT_OK=" + numpy.__version__)'
+
       - name: Verify review script and source models
         run: |
           test -f tools/blender/prepare_v04_artist_review.py
@@ -60,7 +94,8 @@ jobs:
           {
             echo "## GREYWATER OUTPOST Blender Artist Review"
             echo "- Commit: $GITHUB_SHA"
+            echo "- Blender NumPy dependency is installed and import-tested before GLB import."
             echo "- Blender scene creation and render are attempted in this run."
             echo "- Job result: ${{ job.status }}"
-            echo "- This workflow creates an inspection scene; it does not automatically make assets photorealistic."
+            echo "- A successful render is an inspection artifact, not proof of photorealism."
           } >> "$GITHUB_STEP_SUMMARY"
