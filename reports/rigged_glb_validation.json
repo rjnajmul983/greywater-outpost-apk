@@ -1,0 +1,38 @@
+[
+  {
+    "file": "CHR_OperatorA_World_Rigged_CANDIDATE.glb",
+    "bones": 32,
+    "mesh_nodes": 45,
+    "primitives": 45,
+    "animations": 7,
+    "channels": 19,
+    "result": "PASS"
+  },
+  {
+    "file": "CHR_OperatorA_FP_Arms_Rigged_CANDIDATE.glb",
+    "bones": 17,
+    "mesh_nodes": 16,
+    "primitives": 16,
+    "animations": 5,
+    "channels": 10,
+    "result": "PASS"
+  },
+  {
+    "file": "WPN_Kestrel_C1_Viewmodel_Rigged_CANDIDATE.glb",
+    "bones": 3,
+    "mesh_nodes": 31,
+    "primitives": 31,
+    "animations": 4,
+    "channels": 4,
+    "result": "PASS"
+  },
+  {
+    "file": "WPN_Longview_DMR_Viewmodel_Rigged_CANDIDATE.glb",
+    "bones": 3,
+    "mesh_nodes": 31,
+    "primitives": 31,
+    "animations": 4,
+    "channels": 4,
+    "result": "PASS"
+  }
+]

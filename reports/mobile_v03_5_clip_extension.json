@@ -1,0 +1,7 @@
+{
+  "world_clip_count": 43,
+  "first_person_clip_count": 38,
+  "world_added": [],
+  "first_person_added": [],
+  "quality": "engineering pose candidates only; visual/mocap/runtime validation required"
+}

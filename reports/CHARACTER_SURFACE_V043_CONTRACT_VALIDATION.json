@@ -1,0 +1,381 @@
+{
+  "build": "Mobile v0.4.3",
+  "source_glb": "CHR_OperatorA_World_v042_Refined_Rigged_Candidate.glb",
+  "candidate_glb": "CHR_OperatorA_World_v043_Surface_Rigged_Candidate.glb",
+  "candidate_bytes": 16813180,
+  "mesh_count": 275,
+  "animation_count": 38,
+  "bone_count": 46,
+  "preservation_checks": {
+    "nodes_unchanged": true,
+    "meshes_unchanged": true,
+    "skins_unchanged": true,
+    "animations_unchanged": true,
+    "original_binary_prefix_unchanged": true
+  },
+  "material_checks": [
+    {
+      "material": "v04_trouser_olive",
+      "checks": {
+        "basecolor": true,
+        "normal": true,
+        "orm": true,
+        "ao": true
+      }
+    },
+    {
+      "material": "v04_uniform_olive",
+      "checks": {
+        "basecolor": true,
+        "normal": true,
+        "orm": true,
+        "ao": true
+      }
+    },
+    {
+      "material": "v04_canvas_coyote",
+      "checks": {
+        "basecolor": true,
+        "normal": true,
+        "orm": true,
+        "ao": true
+      }
+    },
+    {
+      "material": "v04_polymer_graphite",
+      "checks": {
+        "basecolor": true,
+        "normal": true,
+        "orm": true,
+        "ao": true
+      }
+    },
+    {
+      "material": "v04_rubber_black",
+      "checks": {
+        "basecolor": true,
+        "normal": true,
+        "orm": true,
+        "ao": true
+      }
+    },
+    {
+      "material": "v04_coated_steel",
+      "checks": {
+        "basecolor": true,
+        "normal": true,
+        "orm": true,
+        "ao": true
+      }
+    },
+    {
+      "material": "v04_brushed_steel",
+      "checks": {
+        "basecolor": true,
+        "normal": true,
+        "orm": true,
+        "ao": true
+      }
+    },
+    {
+      "material": "v04_plate_carrier",
+      "checks": {
+        "basecolor": true,
+        "normal": true,
+        "orm": true,
+        "ao": true
+      }
+    },
+    {
+      "material": "v04_boot_leather",
+      "checks": {
+        "basecolor": true,
+        "normal": true,
+        "orm": true,
+        "ao": true
+      }
+    },
+    {
+      "material": "v04_patch_muted",
+      "checks": {
+        "basecolor": true,
+        "normal": true,
+        "orm": true,
+        "ao": true
+      }
+    }
+  ],
+  "new_images": [
+    {
+      "file": "v043_v04_boot_leather_basecolor.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 115351,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_boot_leather_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 290355,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_boot_leather_occlusion_roughness_metallic.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 92897,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_brushed_steel_basecolor.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 98005,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_brushed_steel_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 137695,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_brushed_steel_occlusion_roughness_metallic.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 92479,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_canvas_coyote_basecolor.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 84896,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_canvas_coyote_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 150197,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_canvas_coyote_occlusion_roughness_metallic.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 94796,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_coated_steel_basecolor.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 81410,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_coated_steel_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 168461,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_coated_steel_occlusion_roughness_metallic.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 197845,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_patch_muted_basecolor.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 71539,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_patch_muted_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 43366,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_patch_muted_occlusion_roughness_metallic.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 96690,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_plate_carrier_basecolor.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 67826,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_plate_carrier_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 156286,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_plate_carrier_occlusion_roughness_metallic.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 94959,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_polymer_graphite_basecolor.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 72805,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_polymer_graphite_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 210625,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_polymer_graphite_occlusion_roughness_metallic.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 95449,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_rubber_black_basecolor.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 76501,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_rubber_black_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 388323,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_rubber_black_occlusion_roughness_metallic.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 86464,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_trouser_olive_basecolor.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 69382,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_trouser_olive_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 46552,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_trouser_olive_occlusion_roughness_metallic.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 95211,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_uniform_olive_basecolor.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 78630,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_uniform_olive_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 158418,
+      "valid": true
+    },
+    {
+      "file": "v043_v04_uniform_olive_occlusion_roughness_metallic.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 95335,
+      "valid": true
+    }
+  ],
+  "status": "PASS \u2014 GLB material references, rig/animation preservation, and texture integrity; not a visual-runtime pass"
+}

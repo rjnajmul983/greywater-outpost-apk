@@ -1,0 +1,71 @@
+[
+  {
+    "asset": "World",
+    "clips": 33,
+    "sampled_poses": 297,
+    "blended_vertices": 800,
+    "bind_pose_max_error_m": 8.713345245325854e-08,
+    "structural_and_finite_skinning": "PASS",
+    "ground_penetration_flags": [
+      {
+        "clip": "World_CrouchWalk_Candidate",
+        "min_z_m": -0.207
+      },
+      {
+        "clip": "World_CrouchEnter_Candidate",
+        "min_z_m": -0.067
+      },
+      {
+        "clip": "World_CrouchExit_Candidate",
+        "min_z_m": -0.066
+      },
+      {
+        "clip": "World_ProneEnter_Candidate",
+        "min_z_m": -0.253
+      },
+      {
+        "clip": "World_ProneIdle_Candidate",
+        "min_z_m": -0.156
+      },
+      {
+        "clip": "World_ProneCrawl_Candidate",
+        "min_z_m": -0.234
+      },
+      {
+        "clip": "World_ProneExit_Candidate",
+        "min_z_m": -0.251
+      },
+      {
+        "clip": "World_SitEnter_Candidate",
+        "min_z_m": -0.087
+      },
+      {
+        "clip": "World_SitExit_Candidate",
+        "min_z_m": -0.087
+      },
+      {
+        "clip": "World_Stumble_Candidate",
+        "min_z_m": -0.146
+      },
+      {
+        "clip": "World_Fall_Candidate",
+        "min_z_m": -0.254
+      },
+      {
+        "clip": "World_GetUp_Candidate",
+        "min_z_m": -0.09
+      }
+    ],
+    "visual_quality": "NOT PASSED; no runtime or motion capture"
+  },
+  {
+    "asset": "FP_Arms",
+    "clips": 31,
+    "sampled_poses": 279,
+    "blended_vertices": 450,
+    "bind_pose_max_error_m": 1.8569349391484025e-08,
+    "structural_and_finite_skinning": "PASS",
+    "ground_penetration_flags": [],
+    "visual_quality": "NOT PASSED; no runtime or motion capture"
+  }
+]

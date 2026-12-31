@@ -1,0 +1,13 @@
+{
+  "javascript_animation_tests": {"passed": 25, "failed": 0, "scope": "controller state logic and mock Three.js adapter"},
+  "animation_clip_contract": {"world_clips": 43, "first_person_clips": 38, "channels": 623, "result": "PASS"},
+  "rigged_glb_validation": {"candidate_files": 6, "result": "PASS"},
+  "glb_integrity": {"glb_files": 29, "passed": 29, "textures": 54, "valid_textures": 54, "result": "PASS"},
+  "cpu_skin_pose_evaluation": {"world_samples": 387, "first_person_samples": 342, "ground_penetration_flags": 0, "bind_pose_max_error_m": 0.00000008713345, "result": "PASS"},
+  "mobile_hud_lab": {"result": "PASS", "scope": "standalone control lab, not gameplay"},
+  "photorealistic_asset_gate": "FAIL",
+  "threejs_runtime_playback": "NOT TESTED",
+  "physical_phone_gameplay": "NOT TESTED",
+  "fps": "NOT MEASURED",
+  "phase_3": "OPEN / FAIL"
+}

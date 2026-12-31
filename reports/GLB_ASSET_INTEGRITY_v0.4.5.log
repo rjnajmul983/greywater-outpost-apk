@@ -1,0 +1,22 @@
+{
+  "glb_count": 43,
+  "glb_integrity_passed": 43,
+  "texture_image_count": 186,
+  "texture_images_valid": 186,
+  "texture_jpg_count": 48,
+  "texture_png_count": 138,
+  "total_glb_bytes": 147523484,
+  "total_vertices": 926214,
+  "total_triangles": 1814660
+}
+quality_gate: {
+  "source_blend_files": "FAIL \u2014 Blender/bpy unavailable; no .blend source file exists",
+  "character_rig_and_skin_weights": "PARTIAL PASS \u2014 v0.4.5 world Operator A has a 46-bone skin, 38 clips and a reference-derived 54,722-vertex head mesh; CPU bind/weight checks pass. FP arms remain v0.4.1 29-bone candidate. Side/back facial projection, body/gear deformation and artist review remain unresolved.",
+  "animation_clips": "STRUCTURAL PASS / VISUAL BLOCKED \u2014 38 world and 31 FP clips; Node contracts, aliases and CPU head skin samples pass. Live Three.js AnimationMixer playback is untested.",
+  "weapon_grip_ik": "PARTIAL PASS \u2014 2-bone solver and socket alignment tests pass; not applied to a live Three.js skeleton.",
+  "photorealistic_quality": "FAIL \u2014 face uses a generated reference-derived albedo texture and procedural head mesh; side/back UV quality, anatomy, cloth and environment are below the photoreal production gate.",
+  "browser_engine_visual_validation": "BLOCKED \u2014 Three.js/WebGL2 runtime unavailable; a separate Canvas2D raycaster greybox test harness was browser-playtested.",
+  "gameplay_validation": "PARTIAL PASS \u2014 Playwright mobile-emulation touch playtest of the Canvas2D first-person greybox harness: movement, look, aim/fire, reload, grenade, crouch/prone; 8 checks PASS, no browser errors. This is not the full 3D game.",
+  "physical_phone_validation": "NOT RUN \u2014 no physical Android/iOS device test was performed.",
+  "fps_measurement": "NOT MEASURED \u2014 no production 3D renderer or physical-device performance run."
+}

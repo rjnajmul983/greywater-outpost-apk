@@ -1,0 +1,64 @@
+{
+  "build": "GREYWATER OUTPOST Mobile v0.4.5 First-Person Playtest Harness",
+  "tests": [
+    "Chromium mobile landscape launch + canvas: PASS",
+    "Match initialization: PASS",
+    "Real touch joystick movement: PASS (2.07 world units)",
+    "Touch aim + fire / ammo decrement: PASS",
+    "Touch reload + magazine refill: PASS",
+    "Touch grenade throw + inventory: PASS",
+    "Touch crouch/prone state transitions: PASS",
+    "Actual browser gameplay screenshot captured after touch play: PASS"
+  ],
+  "touch_moved_world_units": 2.07,
+  "player_final": {
+    "x": 4.869375484623605,
+    "y": 12.241393028910156,
+    "a": -0.3551254272460937,
+    "hp": 96,
+    "ammo": 30,
+    "reserve": 119,
+    "kills": 1,
+    "grenades": 1,
+    "stance": "stand",
+    "aim": false,
+    "reloading": false,
+    "flash": 0,
+    "recoil": 0,
+    "bob": 17.750984999999865,
+    "move": 0,
+    "alive": true
+  },
+  "enemies_final": [
+    {
+      "x": 7.30107183007573,
+      "y": 11.339603376566181,
+      "hp": 0,
+      "a": 2.786467079198878,
+      "state": "engage",
+      "t": 4.366500000000001
+    },
+    {
+      "x": 18.2,
+      "y": 12.8,
+      "hp": 100,
+      "a": -0.22358773392204442,
+      "state": "patrol",
+      "t": 6.849700000000019
+    },
+    {
+      "x": 8.8,
+      "y": 5.5,
+      "hp": 100,
+      "a": -0.535434707226868,
+      "state": "patrol",
+      "t": 7.74970000000002
+    }
+  ],
+  "browser_errors": [],
+  "screenshots": [
+    "screenshots/gameplay/GWO_v045_first_person_mobile_combat.png",
+    "screenshots/gameplay/GWO_v045_first_person_mobile_playtest.png"
+  ],
+  "scope": "Interactive Canvas 2D raycaster greybox test harness with mobile touch controls; not the full 3D game and not final art."
+}

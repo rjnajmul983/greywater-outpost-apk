@@ -1,0 +1,72 @@
+{
+  "build": "GREYWATER OUTPOST Mobile v0.4.4",
+  "platform": "Mobile phones only; landscape touch browser/PWA",
+  "gameplay_camera": "First-person only",
+  "secondary_motion": {
+    "groups": {
+      "backpack": 3,
+      "straps": 8,
+      "pouches": 7,
+      "flaps": 14,
+      "magazineFlaps": 5
+    },
+    "target_nodes": 37,
+    "target_nodes_found": 37,
+    "animation_track_conflicts": 0,
+    "fixed_step_seconds": 0.008333333333333333,
+    "max_substeps": 8,
+    "max_input_dt_seconds": 0.05,
+    "limits": "Per-group per-axis rotation clamps; angular velocity clamps",
+    "features": [
+      "inertial lag from player acceleration",
+      "gait-dependent motion",
+      "crouch/prone/sit damping",
+      "aim-down-sights damping",
+      "recoil and impact response",
+      "bind quaternion restore"
+    ]
+  },
+  "tests": {
+    "node_tests": {
+      "passed": 40,
+      "failed": 0,
+      "result": "PASS"
+    },
+    "glb_node_audit": {
+      "found": 37,
+      "missing": 0,
+      "conflicts": 0,
+      "world_animation_clips": 38,
+      "result": "PASS"
+    },
+    "glb_asset_integrity": {
+      "passed": 40,
+      "total": 40,
+      "result": "PASS"
+    },
+    "texture_integrity": {
+      "valid": 150,
+      "total": 150,
+      "result": "PASS"
+    },
+    "mobile_animation_contract": "PASS",
+    "animation_alias_validation": "PASS",
+    "mobile_hud_lab": "PASS",
+    "surface_material_contract": "PASS",
+    "cpu_skin_validation": "PASS (existing v0.4.2 candidate; not live visual proof)"
+  },
+  "evidence": [
+    "reports/secondary_motion_profile_v0.4.4.csv",
+    "screenshots/developer/secondary_motion_v044/gear_spring_response_simulation.png",
+    "reports/CHARACTER_SECONDARY_MOTION_REVIEW_v0.4.4.md"
+  ],
+  "limitations": [
+    "Spring motion rotates separate rigid gear nodes; it is not continuous cloth or soft-body simulation.",
+    "No live Three.js/WebGL2 playback was performed.",
+    "No physical-phone test or FPS measurement was performed.",
+    "Character remains below photorealistic production quality.",
+    "No Blender .blend source exists; Phase 3 remains OPEN / FAIL.",
+    "No playable game or gameplay screenshots are claimed."
+  ],
+  "phase_3_gate": "OPEN / FAIL"
+}

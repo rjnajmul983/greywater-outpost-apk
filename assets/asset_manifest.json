@@ -1,0 +1,336 @@
+{
+  "project": "BR-01 GREYWATER OUTPOST",
+  "generated_utc": "2026-12-31",
+  "pipeline": "Python + trimesh fallback (Blender unavailable)",
+  "warning": "All generated models are original procedural prototypes. They are not final photorealistic art; character models are not rigged or skinned.",
+  "assets": [
+    {
+      "file": "assets/models/WPN_Kestrel_C1_Prototype.glb",
+      "bytes": 1023516,
+      "mesh_count": 31,
+      "description": "Original fictional compact carbine with custom receiver profile, handguard, optic, barrel, muzzle device, ribbed magazine, grip, controls and material separation.",
+      "tags": [
+        "weapon",
+        "fictional",
+        "viewmodel-source-prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/WPN_Longview_DMR_Prototype.glb",
+      "bytes": 1023516,
+      "mesh_count": 31,
+      "description": "Original fictional precision rifle with extended handguard/barrel, custom stock, optic, magazine and metal/polymer details.",
+      "tags": [
+        "weapon",
+        "fictional",
+        "viewmodel-source-prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/G01_Pulse_Grenade_Prototype.glb",
+      "bytes": 825664,
+      "mesh_count": 19,
+      "description": "Original fictional grenade with profiled casing, textured grip ribs, top/bottom rims, lever, hinge and pin/ring detail.",
+      "tags": [
+        "grenade",
+        "fictional",
+        "throwable"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/CHR_OperatorA_World_Prototype.glb",
+      "bytes": 1275016,
+      "mesh_count": 45,
+      "description": "Original full-body operator prototype with layered tactical clothing, helmet, vest pouches, gloves/fingers, boots, knee pads and backpack. Separate named mesh parts allow procedural animation, but no skeleton/skin weights are present yet.",
+      "tags": [
+        "character",
+        "world-model",
+        "unrigged-prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/CHR_OperatorA_FP_Arms_Prototype.glb",
+      "bytes": 415120,
+      "mesh_count": 16,
+      "description": "Dedicated first-person upper arms, forearms, glove palms, articulated finger segments and thumbs. Separate named meshes for runtime procedural posing; not a final rigged animation asset.",
+      "tags": [
+        "character",
+        "first-person-viewmodel",
+        "unrigged-prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_001_Rural_House_Prototype.glb",
+      "bytes": 1410120,
+      "mesh_count": 37,
+      "description": "Original rural house kit with wall segments, entry, windows/glazing, trim, roof profile, rafters and foundation. Door/window openings are authored into the wall layout.",
+      "tags": [
+        "environment",
+        "building",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_002_Warehouse_Prototype.glb",
+      "bytes": 827348,
+      "mesh_count": 31,
+      "description": "Original warehouse shell with loading opening, concrete wall panels, truss beams, roof sheet and ribs.",
+      "tags": [
+        "environment",
+        "building",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_005_Watchtower_Prototype.glb",
+      "bytes": 620724,
+      "mesh_count": 36,
+      "description": "Original elevated watchtower with splayed legs, cross-braces, platform, rails and ladder.",
+      "tags": [
+        "environment",
+        "structure",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_013_Loot_Crate_Prototype.glb",
+      "bytes": 396552,
+      "mesh_count": 7,
+      "description": "Original loot crate with bevelled custom panels, reinforcing metal bands and wood braces.",
+      "tags": [
+        "environment",
+        "prop",
+        "loot"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_013_Weathered_Barrel_Prototype.glb",
+      "bytes": 616492,
+      "mesh_count": 8,
+      "description": "Original weathered barrel with rolled steel bands, lid and cap details.",
+      "tags": [
+        "environment",
+        "prop",
+        "cover"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_009_Woodland_Tree_Prototype.glb",
+      "bytes": 600236,
+      "mesh_count": 10,
+      "description": "Original tree prototype with tapered trunk, branching limbs and layered leaf canopy clusters.",
+      "tags": [
+        "environment",
+        "vegetation",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_Greywater_Terrain_Prototype.glb",
+      "bytes": 378240,
+      "mesh_count": 1,
+      "description": "300m x 300m custom heightfield terrain tile with low rolling relief and flatter central yard. No final map props/foliage included.",
+      "tags": [
+        "environment",
+        "terrain",
+        "greybox-support"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_003_Barracks_Prototype.glb",
+      "bytes": 1609356,
+      "mesh_count": 46,
+      "description": "Original barracks shell with openings, roof framing, bunks, mattresses and lockers.",
+      "tags": [
+        "environment",
+        "building",
+        "interior",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_004_Supply_Shed_Prototype.glb",
+      "bytes": 798436,
+      "mesh_count": 14,
+      "description": "Original small supply shed with timber wall panels, broad entry, pitched roof and exposed rafters.",
+      "tags": [
+        "environment",
+        "building",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_006_Roadside_Hut_Prototype.glb",
+      "bytes": 597116,
+      "mesh_count": 8,
+      "description": "Original small roadside hut with timber walls, entry and pitched roof.",
+      "tags": [
+        "environment",
+        "building",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_012_Fence_Straight_Prototype.glb",
+      "bytes": 203884,
+      "mesh_count": 22,
+      "description": "Original rural fence module with posts, rails and individually shaped pickets.",
+      "tags": [
+        "environment",
+        "prop",
+        "fence",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_012_Fence_Gate_Prototype.glb",
+      "bytes": 597008,
+      "mesh_count": 6,
+      "description": "Original hinged fence gate with timber leaf, metal braces and hinge hardware.",
+      "tags": [
+        "environment",
+        "prop",
+        "fence",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_011_Rock_Cluster_Prototype.glb",
+      "bytes": 250344,
+      "mesh_count": 3,
+      "description": "Original irregular multi-rock cluster with displaced faceted silhouettes and stone PBR material.",
+      "tags": [
+        "environment",
+        "rock",
+        "cover",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_010_Bush_Grass_Prototype.glb",
+      "bytes": 432744,
+      "mesh_count": 29,
+      "description": "Original bush foliage cluster and individual tapered grass blades.",
+      "tags": [
+        "environment",
+        "vegetation",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_014_Stream_Bank_Prototype.glb",
+      "bytes": 611416,
+      "mesh_count": 29,
+      "description": "Original shallow stream surface with irregular bank stones and reeds.",
+      "tags": [
+        "environment",
+        "water",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_007_Dirt_Road_Straight_Prototype.glb",
+      "bytes": 401344,
+      "mesh_count": 16,
+      "description": "Original straight dirt road segment with raised shoulder profile and repeated worn wheel-track patches.",
+      "tags": [
+        "environment",
+        "road",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_008_Asphalt_Patch_Prototype.glb",
+      "bytes": 412704,
+      "mesh_count": 19,
+      "description": "Original asphalt road patch with edge wear and branching crack details.",
+      "tags": [
+        "environment",
+        "road",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/ENV_015_Ridge_Terrain_Prototype.glb",
+      "bytes": 298744,
+      "mesh_count": 1,
+      "description": "Original 100m x 100m ridge heightfield with a central raised spine and small terrain undulations.",
+      "tags": [
+        "environment",
+        "terrain",
+        "prototype"
+      ],
+      "status": "PROCEDURAL PROTOTYPE \u2014 NOT FINAL PHOTOREAL ART"
+    },
+    {
+      "file": "assets/models/CHR_OperatorA_World_Rigged_CANDIDATE.glb",
+      "bytes": 1388756,
+      "mesh_count": 45,
+      "description": "Rigged candidate with 32 bones and blockout clips: A_Idle_Blockout, A_Walk_Blockout, A_Run_Blockout, A_Aim_Blockout, A_Fire_Blockout, A_Reload_Blockout, A_Grenade_Throw_Blockout.",
+      "tags": [
+        "candidate",
+        "skinned-glb",
+        "animation-blockout"
+      ],
+      "status": "CANDIDATE \u2014 rigid weights, not production rig"
+    },
+    {
+      "file": "assets/models/CHR_OperatorA_FP_Arms_Rigged_CANDIDATE.glb",
+      "bytes": 442084,
+      "mesh_count": 16,
+      "description": "Rigged candidate with 17 bones and blockout clips: FP_Idle_Blockout, FP_ADS_Enter_Blockout, FP_Fire_Recoil_Blockout, FP_Reload_Blockout, FP_Grenade_Throw_Blockout.",
+      "tags": [
+        "candidate",
+        "skinned-glb",
+        "animation-blockout"
+      ],
+      "status": "CANDIDATE \u2014 rigid weights, not production rig"
+    },
+    {
+      "file": "assets/models/WPN_Kestrel_C1_Viewmodel_Rigged_CANDIDATE.glb",
+      "bytes": 1052916,
+      "mesh_count": 31,
+      "description": "Rigged candidate with 3 bones and blockout clips: Weapon_Idle_Blockout, Weapon_Fire_Recoil_Blockout, Weapon_ADS_Blockout, Weapon_Reload_Blockout.",
+      "tags": [
+        "candidate",
+        "skinned-glb",
+        "animation-blockout"
+      ],
+      "status": "CANDIDATE \u2014 rigid weights, not production rig"
+    },
+    {
+      "file": "assets/models/WPN_Longview_DMR_Viewmodel_Rigged_CANDIDATE.glb",
+      "bytes": 1052916,
+      "mesh_count": 31,
+      "description": "Rigged candidate with 3 bones and blockout clips: Weapon_Idle_Blockout, Weapon_Fire_Recoil_Blockout, Weapon_ADS_Blockout, Weapon_Reload_Blockout.",
+      "tags": [
+        "candidate",
+        "skinned-glb",
+        "animation-blockout"
+      ],
+      "status": "CANDIDATE \u2014 rigid weights, not production rig"
+    }
+  ]
+}

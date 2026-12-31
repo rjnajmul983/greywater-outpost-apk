@@ -1,0 +1,1976 @@
+{
+  "test": "BR-01 GLB asset integrity validation",
+  "result": "PASS_WITH_ART_QUALITY_BLOCKERS",
+  "assets": [
+    {
+      "file": "CHR_OperatorA_FP_Arms_MobileV03_CANDIDATE.glb",
+      "bytes": 614316,
+      "meshes": 18,
+      "vertices": 2362,
+      "triangles": 4424,
+      "materials_on_meshes": 18,
+      "textured_meshes": 18,
+      "meshes_with_uvs": 18,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_FP_Arms_Prototype.glb",
+      "bytes": 415120,
+      "meshes": 16,
+      "vertices": 612,
+      "triangles": 1160,
+      "materials_on_meshes": 16,
+      "textured_meshes": 16,
+      "meshes_with_uvs": 16,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_FP_Arms_Rigged_CANDIDATE.glb",
+      "bytes": 442084,
+      "meshes": 16,
+      "vertices": 612,
+      "triangles": 1160,
+      "materials_on_meshes": 16,
+      "textured_meshes": 16,
+      "meshes_with_uvs": 16,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_FP_Arms_v04_Rigged_Candidate.glb",
+      "bytes": 1657396,
+      "meshes": 26,
+      "vertices": 4556,
+      "triangles": 8408,
+      "materials_on_meshes": 26,
+      "textured_meshes": 26,
+      "meshes_with_uvs": 26,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_FP_Arms_v04_Source.glb",
+      "bytes": 1453412,
+      "meshes": 26,
+      "vertices": 4556,
+      "triangles": 8408,
+      "materials_on_meshes": 26,
+      "textured_meshes": 26,
+      "meshes_with_uvs": 26,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_MobileV03_CANDIDATE.glb",
+      "bytes": 1992108,
+      "meshes": 49,
+      "vertices": 7060,
+      "triangles": 13468,
+      "materials_on_meshes": 49,
+      "textured_meshes": 49,
+      "meshes_with_uvs": 49,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_Prototype.glb",
+      "bytes": 1275016,
+      "meshes": 45,
+      "vertices": 3560,
+      "triangles": 6940,
+      "materials_on_meshes": 45,
+      "textured_meshes": 45,
+      "meshes_with_uvs": 45,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_Rigged_CANDIDATE.glb",
+      "bytes": 1388756,
+      "meshes": 45,
+      "vertices": 3560,
+      "triangles": 6940,
+      "materials_on_meshes": 45,
+      "textured_meshes": 45,
+      "meshes_with_uvs": 45,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_v042_Refined_Rigged_Candidate.glb",
+      "bytes": 13195964,
+      "meshes": 275,
+      "vertices": 96976,
+      "triangles": 190564,
+      "materials_on_meshes": 275,
+      "textured_meshes": 275,
+      "meshes_with_uvs": 275,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_v042_Refined_Source.glb",
+      "bytes": 10681140,
+      "meshes": 275,
+      "vertices": 96976,
+      "triangles": 190564,
+      "materials_on_meshes": 275,
+      "textured_meshes": 275,
+      "meshes_with_uvs": 275,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_v042_Rigged_Candidate.glb",
+      "bytes": 12783772,
+      "meshes": 363,
+      "vertices": 56006,
+      "triangles": 108300,
+      "materials_on_meshes": 363,
+      "textured_meshes": 363,
+      "meshes_with_uvs": 363,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_v042_Source.glb",
+      "bytes": 10973004,
+      "meshes": 363,
+      "vertices": 56006,
+      "triangles": 108300,
+      "materials_on_meshes": 363,
+      "textured_meshes": 363,
+      "meshes_with_uvs": 363,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_v043_Surface_Rigged_Candidate.glb",
+      "bytes": 16813180,
+      "meshes": 275,
+      "vertices": 96976,
+      "triangles": 190564,
+      "materials_on_meshes": 275,
+      "textured_meshes": 275,
+      "meshes_with_uvs": 275,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_v045_Face_Rigged_Candidate.glb",
+      "bytes": 13911700,
+      "meshes": 251,
+      "vertices": 131648,
+      "triangles": 260004,
+      "materials_on_meshes": 251,
+      "textured_meshes": 251,
+      "meshes_with_uvs": 251,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_v045_Face_Source.glb",
+      "bytes": 10573948,
+      "meshes": 251,
+      "vertices": 131648,
+      "triangles": 260004,
+      "materials_on_meshes": 251,
+      "textured_meshes": 251,
+      "meshes_with_uvs": 251,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_v045_Face_Surface_Rigged_Candidate.glb",
+      "bytes": 17528920,
+      "meshes": 251,
+      "vertices": 131648,
+      "triangles": 260004,
+      "materials_on_meshes": 251,
+      "textured_meshes": 251,
+      "meshes_with_uvs": 251,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_v046_Multiview_Face_Rigged_Candidate.glb",
+      "bytes": 15013012,
+      "meshes": 271,
+      "vertices": 175304,
+      "triangles": 347236,
+      "materials_on_meshes": 271,
+      "textured_meshes": 271,
+      "meshes_with_uvs": 271,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_v046_Multiview_Face_Source.glb",
+      "bytes": 10620276,
+      "meshes": 271,
+      "vertices": 175304,
+      "triangles": 347236,
+      "materials_on_meshes": 271,
+      "textured_meshes": 271,
+      "meshes_with_uvs": 271,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_v04_Rigged_Candidate.glb",
+      "bytes": 7531392,
+      "meshes": 247,
+      "vertices": 40366,
+      "triangles": 78312,
+      "materials_on_meshes": 247,
+      "textured_meshes": 247,
+      "meshes_with_uvs": 247,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "CHR_OperatorA_World_v04_Source.glb",
+      "bytes": 6198512,
+      "meshes": 247,
+      "vertices": 40366,
+      "triangles": 78312,
+      "materials_on_meshes": 247,
+      "textured_meshes": 247,
+      "meshes_with_uvs": 247,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_001_Rural_House_Prototype.glb",
+      "bytes": 1410120,
+      "meshes": 37,
+      "vertices": 614,
+      "triangles": 1080,
+      "materials_on_meshes": 37,
+      "textured_meshes": 37,
+      "meshes_with_uvs": 37,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_002_Warehouse_Prototype.glb",
+      "bytes": 827348,
+      "meshes": 31,
+      "vertices": 554,
+      "triangles": 984,
+      "materials_on_meshes": 31,
+      "textured_meshes": 31,
+      "meshes_with_uvs": 31,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_003_Barracks_Prototype.glb",
+      "bytes": 1609356,
+      "meshes": 46,
+      "vertices": 730,
+      "triangles": 1276,
+      "materials_on_meshes": 46,
+      "textured_meshes": 46,
+      "meshes_with_uvs": 46,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_004_Supply_Shed_Prototype.glb",
+      "bytes": 798436,
+      "meshes": 14,
+      "vertices": 218,
+      "triangles": 380,
+      "materials_on_meshes": 14,
+      "textured_meshes": 14,
+      "meshes_with_uvs": 14,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_005_Watchtower_Prototype.glb",
+      "bytes": 620724,
+      "meshes": 36,
+      "vertices": 616,
+      "triangles": 1088,
+      "materials_on_meshes": 36,
+      "textured_meshes": 36,
+      "meshes_with_uvs": 36,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_006_Roadside_Hut_Prototype.glb",
+      "bytes": 597116,
+      "meshes": 8,
+      "vertices": 122,
+      "triangles": 212,
+      "materials_on_meshes": 8,
+      "textured_meshes": 8,
+      "meshes_with_uvs": 8,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_007_Dirt_Road_Straight_Prototype.glb",
+      "bytes": 401344,
+      "meshes": 16,
+      "vertices": 248,
+      "triangles": 426,
+      "materials_on_meshes": 16,
+      "textured_meshes": 16,
+      "meshes_with_uvs": 16,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_008_Asphalt_Patch_Prototype.glb",
+      "bytes": 412704,
+      "meshes": 19,
+      "vertices": 232,
+      "triangles": 388,
+      "materials_on_meshes": 19,
+      "textured_meshes": 19,
+      "meshes_with_uvs": 19,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_009_Woodland_Tree_Prototype.glb",
+      "bytes": 600236,
+      "meshes": 10,
+      "vertices": 946,
+      "triangles": 1852,
+      "materials_on_meshes": 10,
+      "textured_meshes": 10,
+      "meshes_with_uvs": 10,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_010_Bush_Grass_Prototype.glb",
+      "bytes": 432744,
+      "meshes": 29,
+      "vertices": 1698,
+      "triangles": 3280,
+      "materials_on_meshes": 29,
+      "textured_meshes": 29,
+      "meshes_with_uvs": 29,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_011_Rock_Cluster_Prototype.glb",
+      "bytes": 250344,
+      "meshes": 3,
+      "vertices": 1926,
+      "triangles": 3840,
+      "materials_on_meshes": 3,
+      "textured_meshes": 3,
+      "meshes_with_uvs": 3,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_012_Fence_Gate_Prototype.glb",
+      "bytes": 597008,
+      "meshes": 6,
+      "vertices": 106,
+      "triangles": 188,
+      "materials_on_meshes": 6,
+      "textured_meshes": 6,
+      "meshes_with_uvs": 6,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_012_Fence_Straight_Prototype.glb",
+      "bytes": 203884,
+      "meshes": 22,
+      "vertices": 262,
+      "triangles": 436,
+      "materials_on_meshes": 22,
+      "textured_meshes": 22,
+      "meshes_with_uvs": 22,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_013_Loot_Crate_Prototype.glb",
+      "bytes": 396552,
+      "meshes": 7,
+      "vertices": 112,
+      "triangles": 196,
+      "materials_on_meshes": 7,
+      "textured_meshes": 7,
+      "meshes_with_uvs": 7,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_013_Weathered_Barrel_Prototype.glb",
+      "bytes": 616492,
+      "meshes": 8,
+      "vertices": 448,
+      "triangles": 864,
+      "materials_on_meshes": 8,
+      "textured_meshes": 8,
+      "meshes_with_uvs": 8,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_014_Stream_Bank_Prototype.glb",
+      "bytes": 611416,
+      "meshes": 29,
+      "vertices": 888,
+      "triangles": 1650,
+      "materials_on_meshes": 29,
+      "textured_meshes": 29,
+      "meshes_with_uvs": 29,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_015_Ridge_Terrain_Prototype.glb",
+      "bytes": 298744,
+      "meshes": 1,
+      "vertices": 2401,
+      "triangles": 4608,
+      "materials_on_meshes": 1,
+      "textured_meshes": 1,
+      "meshes_with_uvs": 1,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "ENV_Greywater_Terrain_Prototype.glb",
+      "bytes": 378240,
+      "meshes": 1,
+      "vertices": 4225,
+      "triangles": 8192,
+      "materials_on_meshes": 1,
+      "textured_meshes": 1,
+      "meshes_with_uvs": 1,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "G01_Pulse_Grenade_Prototype.glb",
+      "bytes": 825664,
+      "meshes": 19,
+      "vertices": 522,
+      "triangles": 924,
+      "materials_on_meshes": 19,
+      "textured_meshes": 19,
+      "meshes_with_uvs": 19,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "WPN_Kestrel_C1_FP_Viewmodel_v04.glb",
+      "bytes": 1026204,
+      "meshes": 31,
+      "vertices": 642,
+      "triangles": 1160,
+      "materials_on_meshes": 31,
+      "textured_meshes": 31,
+      "meshes_with_uvs": 31,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "WPN_Kestrel_C1_Prototype.glb",
+      "bytes": 1023516,
+      "meshes": 31,
+      "vertices": 642,
+      "triangles": 1160,
+      "materials_on_meshes": 31,
+      "textured_meshes": 31,
+      "meshes_with_uvs": 31,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "WPN_Kestrel_C1_Viewmodel_Rigged_CANDIDATE.glb",
+      "bytes": 1052916,
+      "meshes": 31,
+      "vertices": 642,
+      "triangles": 1160,
+      "materials_on_meshes": 31,
+      "textured_meshes": 31,
+      "meshes_with_uvs": 31,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "WPN_Longview_DMR_FP_Viewmodel_v04.glb",
+      "bytes": 1026204,
+      "meshes": 31,
+      "vertices": 642,
+      "triangles": 1160,
+      "materials_on_meshes": 31,
+      "textured_meshes": 31,
+      "meshes_with_uvs": 31,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "WPN_Longview_DMR_Prototype.glb",
+      "bytes": 1023516,
+      "meshes": 31,
+      "vertices": 642,
+      "triangles": 1160,
+      "materials_on_meshes": 31,
+      "textured_meshes": 31,
+      "meshes_with_uvs": 31,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    },
+    {
+      "file": "WPN_Longview_DMR_Viewmodel_Rigged_CANDIDATE.glb",
+      "bytes": 1052916,
+      "meshes": 31,
+      "vertices": 642,
+      "triangles": 1160,
+      "materials_on_meshes": 31,
+      "textured_meshes": 31,
+      "meshes_with_uvs": 31,
+      "checks": {
+        "round_trip_load": true,
+        "finite_bounds": true,
+        "has_faces": true,
+        "finite_vertices": true,
+        "uv_count_matches_vertices": true
+      },
+      "passed": true
+    }
+  ],
+  "texture_files": [
+    {
+      "file": "aged_concrete_basecolor.png",
+      "size": 71371,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "aged_concrete_metalrough.png",
+      "size": 758,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "aged_concrete_normal.png",
+      "size": 121516,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "aged_plaster_basecolor.png",
+      "size": 71288,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "aged_plaster_metalrough.png",
+      "size": 758,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "aged_plaster_normal.png",
+      "size": 121340,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "brushed_steel_basecolor.png",
+      "size": 74073,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "brushed_steel_metalrough.png",
+      "size": 761,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "brushed_steel_normal.png",
+      "size": 125773,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "canvas_basecolor.png",
+      "size": 71935,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "canvas_metalrough.png",
+      "size": 758,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "canvas_normal.png",
+      "size": 121648,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "coated_metal_basecolor.png",
+      "size": 74135,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "coated_metal_metalrough.png",
+      "size": 759,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "coated_metal_normal.png",
+      "size": 125656,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "dark_fabric_basecolor.png",
+      "size": 71657,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "dark_fabric_metalrough.png",
+      "size": 758,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "dark_fabric_normal.png",
+      "size": 121649,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "forest_leaf_basecolor.png",
+      "size": 71244,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "forest_leaf_metalrough.png",
+      "size": 758,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "forest_leaf_normal.png",
+      "size": 121295,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "matte_polymer_basecolor.png",
+      "size": 71416,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "matte_polymer_metalrough.png",
+      "size": 758,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "matte_polymer_normal.png",
+      "size": 121409,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "olive_fabric_basecolor.png",
+      "size": 72070,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "olive_fabric_metalrough.png",
+      "size": 758,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "olive_fabric_normal.png",
+      "size": 121612,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "olive_paint_basecolor.png",
+      "size": 73987,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "olive_paint_metalrough.png",
+      "size": 759,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "olive_paint_normal.png",
+      "size": 125568,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "optic_glass_basecolor.png",
+      "size": 71491,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "optic_glass_metalrough.png",
+      "size": 761,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "optic_glass_normal.png",
+      "size": 121308,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "packed_earth_basecolor.png",
+      "size": 71470,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "packed_earth_metalrough.png",
+      "size": 758,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "packed_earth_normal.png",
+      "size": 121675,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "rubber_basecolor.png",
+      "size": 71199,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "rubber_metalrough.png",
+      "size": 758,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "rubber_normal.png",
+      "size": 121477,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "stream_water_basecolor.png",
+      "size": 71441,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "stream_water_metalrough.png",
+      "size": 761,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "stream_water_normal.png",
+      "size": 121360,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "sunlit_leaf_basecolor.png",
+      "size": 71219,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "sunlit_leaf_metalrough.png",
+      "size": 758,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "sunlit_leaf_normal.png",
+      "size": 121638,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v042_skin_face_basecolor.jpg",
+      "size": 972551,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v042_skin_face_metalrough.png",
+      "size": 2436402,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v042_skin_face_normal.png",
+      "size": 4491758,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v042_skin_face_refined_basecolor.jpg",
+      "size": 971880,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v042_skin_face_refined_metalrough.png",
+      "size": 16910,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v042_skin_face_refined_normal.png",
+      "size": 2512297,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_boot_leather_basecolor.jpg",
+      "size": 115351,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_boot_leather_normal.png",
+      "size": 290355,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_boot_leather_occlusion_roughness_metallic.png",
+      "size": 92897,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_brushed_steel_basecolor.jpg",
+      "size": 98005,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_brushed_steel_normal.png",
+      "size": 137695,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_brushed_steel_occlusion_roughness_metallic.png",
+      "size": 92479,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_canvas_coyote_basecolor.jpg",
+      "size": 84896,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_canvas_coyote_normal.png",
+      "size": 150197,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_canvas_coyote_occlusion_roughness_metallic.png",
+      "size": 94796,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_coated_steel_basecolor.jpg",
+      "size": 81410,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_coated_steel_normal.png",
+      "size": 168461,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_coated_steel_occlusion_roughness_metallic.png",
+      "size": 197845,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_patch_muted_basecolor.jpg",
+      "size": 71539,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_patch_muted_normal.png",
+      "size": 43366,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_patch_muted_occlusion_roughness_metallic.png",
+      "size": 96690,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_plate_carrier_basecolor.jpg",
+      "size": 67826,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_plate_carrier_normal.png",
+      "size": 156286,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_plate_carrier_occlusion_roughness_metallic.png",
+      "size": 94959,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_polymer_graphite_basecolor.jpg",
+      "size": 72805,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_polymer_graphite_normal.png",
+      "size": 210625,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_polymer_graphite_occlusion_roughness_metallic.png",
+      "size": 95449,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_rubber_black_basecolor.jpg",
+      "size": 76501,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_rubber_black_normal.png",
+      "size": 388323,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_rubber_black_occlusion_roughness_metallic.png",
+      "size": 86464,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_trouser_olive_basecolor.jpg",
+      "size": 69382,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_trouser_olive_normal.png",
+      "size": 46552,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_trouser_olive_occlusion_roughness_metallic.png",
+      "size": 95211,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_uniform_olive_basecolor.jpg",
+      "size": 78630,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_uniform_olive_normal.png",
+      "size": 158418,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v043_v04_uniform_olive_occlusion_roughness_metallic.png",
+      "size": 95335,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_face_micro_normal_2048.png",
+      "size": 936591,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_face_micro_normal_4096x2048.png",
+      "size": 1636970,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_face_orm_2048.png",
+      "size": 156688,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_face_orm_4096x2048.png",
+      "size": 29399,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_face_reference_albedo_2048.jpg",
+      "size": 1022135,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_face_reference_albedo_4096x2048.jpg",
+      "size": 1671672,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_boot_leather_basecolor.jpg",
+      "size": 115351,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_boot_leather_normal.png",
+      "size": 290355,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_boot_leather_occlusion_roughness_metallic.png",
+      "size": 92897,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_brushed_steel_basecolor.jpg",
+      "size": 98005,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_brushed_steel_normal.png",
+      "size": 137695,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_brushed_steel_occlusion_roughness_metallic.png",
+      "size": 92479,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_canvas_coyote_basecolor.jpg",
+      "size": 84896,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_canvas_coyote_normal.png",
+      "size": 150197,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_canvas_coyote_occlusion_roughness_metallic.png",
+      "size": 94796,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_coated_steel_basecolor.jpg",
+      "size": 81410,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_coated_steel_normal.png",
+      "size": 168461,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_coated_steel_occlusion_roughness_metallic.png",
+      "size": 197845,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_patch_muted_basecolor.jpg",
+      "size": 71539,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_patch_muted_normal.png",
+      "size": 43366,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_patch_muted_occlusion_roughness_metallic.png",
+      "size": 96690,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_plate_carrier_basecolor.jpg",
+      "size": 67826,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_plate_carrier_normal.png",
+      "size": 156286,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_plate_carrier_occlusion_roughness_metallic.png",
+      "size": 94959,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_polymer_graphite_basecolor.jpg",
+      "size": 72805,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_polymer_graphite_normal.png",
+      "size": 210625,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_polymer_graphite_occlusion_roughness_metallic.png",
+      "size": 95449,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_rubber_black_basecolor.jpg",
+      "size": 76501,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_rubber_black_normal.png",
+      "size": 388323,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_rubber_black_occlusion_roughness_metallic.png",
+      "size": 86464,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_trouser_olive_basecolor.jpg",
+      "size": 69382,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_trouser_olive_normal.png",
+      "size": 46552,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_trouser_olive_occlusion_roughness_metallic.png",
+      "size": 95211,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_uniform_olive_basecolor.jpg",
+      "size": 78630,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_uniform_olive_normal.png",
+      "size": 158418,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v045_v04_uniform_olive_occlusion_roughness_metallic.png",
+      "size": 95335,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v046_face_multiview_albedo_2048.jpg",
+      "size": 686353,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v046_face_multiview_micro_normal.png",
+      "size": 164743,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v046_face_multiview_orm.png",
+      "size": 162564,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_boot_leather_basecolor.jpg",
+      "size": 182486,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_boot_leather_basecolor.png",
+      "size": 969058,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_boot_leather_metalrough.png",
+      "size": 4547,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_boot_leather_normal.jpg",
+      "size": 249506,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_boot_leather_normal.png",
+      "size": 1692248,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_brushed_steel_basecolor.jpg",
+      "size": 235556,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_brushed_steel_basecolor.png",
+      "size": 1032685,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_brushed_steel_metalrough.png",
+      "size": 4547,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_brushed_steel_normal.jpg",
+      "size": 367107,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_brushed_steel_normal.png",
+      "size": 1821698,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_canvas_coyote_basecolor.jpg",
+      "size": 195159,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_canvas_coyote_basecolor.png",
+      "size": 977428,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_canvas_coyote_metalrough.png",
+      "size": 4545,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_canvas_coyote_normal.jpg",
+      "size": 297846,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_canvas_coyote_normal.png",
+      "size": 1718526,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_coated_steel_basecolor.jpg",
+      "size": 235615,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_coated_steel_basecolor.png",
+      "size": 1032430,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_coated_steel_metalrough.png",
+      "size": 4546,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_coated_steel_normal.jpg",
+      "size": 366975,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_coated_steel_normal.png",
+      "size": 1821621,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_optic_glass_basecolor.jpg",
+      "size": 182232,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_optic_glass_basecolor.png",
+      "size": 969730,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_optic_glass_metalrough.png",
+      "size": 4547,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_optic_glass_normal.jpg",
+      "size": 248963,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_optic_glass_normal.png",
+      "size": 1692188,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_patch_muted_basecolor.jpg",
+      "size": 195177,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_patch_muted_basecolor.png",
+      "size": 977382,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_patch_muted_metalrough.png",
+      "size": 4545,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_patch_muted_normal.jpg",
+      "size": 298206,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_patch_muted_normal.png",
+      "size": 1718368,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_plate_carrier_basecolor.jpg",
+      "size": 195525,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_plate_carrier_basecolor.png",
+      "size": 975931,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_plate_carrier_metalrough.png",
+      "size": 4545,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_plate_carrier_normal.jpg",
+      "size": 298521,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_plate_carrier_normal.png",
+      "size": 1718846,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_polymer_graphite_basecolor.jpg",
+      "size": 182365,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_polymer_graphite_basecolor.png",
+      "size": 968892,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_polymer_graphite_metalrough.png",
+      "size": 4546,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_polymer_graphite_normal.jpg",
+      "size": 249208,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_polymer_graphite_normal.png",
+      "size": 1692115,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_rubber_black_basecolor.jpg",
+      "size": 182217,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_rubber_black_basecolor.png",
+      "size": 967446,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_rubber_black_metalrough.png",
+      "size": 4545,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_rubber_black_normal.jpg",
+      "size": 248852,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_rubber_black_normal.png",
+      "size": 1691306,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_skin_warm_basecolor.jpg",
+      "size": 202276,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_skin_warm_basecolor.png",
+      "size": 1005221,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_skin_warm_metalrough.png",
+      "size": 4545,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_skin_warm_normal.jpg",
+      "size": 303053,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_skin_warm_normal.png",
+      "size": 1762160,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_trouser_olive_basecolor.jpg",
+      "size": 195412,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_trouser_olive_basecolor.png",
+      "size": 977302,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_trouser_olive_metalrough.png",
+      "size": 4545,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_trouser_olive_normal.jpg",
+      "size": 298313,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_trouser_olive_normal.png",
+      "size": 1718702,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_uniform_olive_basecolor.jpg",
+      "size": 195149,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_uniform_olive_basecolor.png",
+      "size": 976672,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_uniform_olive_metalrough.png",
+      "size": 4545,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_uniform_olive_normal.jpg",
+      "size": 298004,
+      "format": "JPEG",
+      "valid_image": true
+    },
+    {
+      "file": "v04_uniform_olive_normal.png",
+      "size": 1718233,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "warm_skin_basecolor.png",
+      "size": 71320,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "warm_skin_metalrough.png",
+      "size": 758,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "warm_skin_normal.png",
+      "size": 121553,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "weathered_roof_basecolor.png",
+      "size": 74149,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "weathered_roof_metalrough.png",
+      "size": 761,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "weathered_roof_normal.png",
+      "size": 125722,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "weathered_wood_basecolor.png",
+      "size": 68811,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "weathered_wood_metalrough.png",
+      "size": 758,
+      "format": "PNG",
+      "valid_image": true
+    },
+    {
+      "file": "weathered_wood_normal.png",
+      "size": 117139,
+      "format": "PNG",
+      "valid_image": true
+    }
+  ],
+  "issues": [],
+  "summary": {
+    "glb_count": 45,
+    "glb_integrity_passed": 45,
+    "texture_image_count": 189,
+    "texture_images_valid": 189,
+    "texture_jpg_count": 49,
+    "texture_png_count": 140,
+    "total_glb_bytes": 173156772,
+    "total_vertices": 1276822,
+    "total_triangles": 2509132
+  },
+  "quality_gate": {
+    "source_blend_files": "FAIL \u2014 Blender/bpy unavailable; no .blend source file exists",
+    "character_rig_and_skin_weights": "PARTIAL PASS \u2014 v0.4.6 world Operator A has a 46-bone skin, 38 clips and a generated-reference multi-view 97,538-vertex head candidate; CPU bind/weight checks pass. FP arms remain a 29-bone candidate. Face projection artifacts, body/gear deformation and artist review remain unresolved.",
+    "animation_clips": "STRUCTURAL PASS / VISUAL BLOCKED \u2014 38 world and 31 FP clips; Node contracts, aliases and CPU head skin samples pass. Live Three.js AnimationMixer playback is untested.",
+    "weapon_grip_ik": "PARTIAL PASS \u2014 2-bone solver and socket alignment tests pass; not applied to a live Three.js skeleton.",
+    "photorealistic_quality": "FAIL \u2014 face uses generated multi-view reference projection on a procedural head mesh; side/profile projection artifacts, anatomy, cloth and environment are below the photoreal production gate.",
+    "browser_engine_visual_validation": "BLOCKED \u2014 Three.js/WebGL2 runtime unavailable; a separate Canvas2D raycaster greybox test harness was browser-playtested.",
+    "gameplay_validation": "PARTIAL PASS \u2014 Playwright mobile-emulation touch playtest of the Canvas2D first-person greybox harness: movement, look, aim/fire, reload, grenade, crouch/prone; 8 checks PASS, no browser errors. This is not the full 3D game.",
+    "physical_phone_validation": "NOT RUN \u2014 no physical Android/iOS device test was performed.",
+    "fps_measurement": "NOT MEASURED \u2014 no production 3D renderer or physical-device performance run.",
+    "blender_review": "GITHUB ACTIONS WORKFLOW PREPARED \u2014 Blender import/render workflow not yet executed; no .blend file is currently present."
+  }
+}

@@ -1,0 +1,250 @@
+TAP version 13
+# Subtest: defaults to first-person armed idle and uses mobile-safe camera output
+ok 1 - defaults to first-person armed idle and uses mobile-safe camera output
+  ---
+  duration_ms: 2.511677
+  type: 'test'
+  ...
+# Subtest: selects natural movement variants for walk, jog, sprint, backpedal and strafe
+ok 2 - selects natural movement variants for walk, jog, sprint, backpedal and strafe
+  ---
+  duration_ms: 1.020829
+  type: 'test'
+  ...
+# Subtest: stance transitions are interruptible by a new requested stance and settle correctly
+ok 3 - stance transitions are interruptible by a new requested stance and settle correctly
+  ---
+  duration_ms: 1.672388
+  type: 'test'
+  ...
+# Subtest: prone crawl and sit idle use distinct world states
+ok 4 - prone crawl and sit idle use distinct world states
+  ---
+  duration_ms: 1.900207
+  type: 'test'
+  ...
+# Subtest: reload markers fire once and in deterministic order
+ok 5 - reload markers fire once and in deterministic order
+  ---
+  duration_ms: 1.848521
+  type: 'test'
+  ...
+# Subtest: grenade release event is emitted after pin and before recovery
+ok 6 - grenade release event is emitted after pin and before recovery
+  ---
+  duration_ms: 0.391653
+  type: 'test'
+  ...
+# Subtest: action priority prevents reload from overriding grenade throw, while hit interrupts
+ok 7 - action priority prevents reload from overriding grenade throw, while hit interrupts
+  ---
+  duration_ms: 0.242071
+  type: 'test'
+  ...
+# Subtest: fall and landing are detected from grounded transitions
+ok 8 - fall and landing are detected from grounded transitions
+  ---
+  duration_ms: 0.785299
+  type: 'test'
+  ...
+# Subtest: aiming, recoil, IK weights and animation adapters are driven from one snapshot
+ok 9 - aiming, recoil, IK weights and animation adapters are driven from one snapshot
+  ---
+  duration_ms: 1.017804
+  type: 'test'
+  ...
+# Subtest: elimination locks out further actions
+ok 10 - elimination locks out further actions
+  ---
+  duration_ms: 1.184062
+  type: 'test'
+  ...
+# Subtest: directional fall and recovery select matching world and first-person clips
+ok 11 - directional fall and recovery select matching world and first-person clips
+  ---
+  duration_ms: 0.513514
+  type: 'test'
+  ...
+# Subtest: landing immediately interrupts an active fall animation
+ok 12 - landing immediately interrupts an active fall animation
+  ---
+  duration_ms: 0.263272
+  type: 'test'
+  ...
+# Subtest: empty reload uses its own synchronized clip and chamber event
+ok 13 - empty reload uses its own synchronized clip and chamber event
+  ---
+  duration_ms: 0.542437
+  type: 'test'
+  ...
+# Subtest: a damaging hit can interrupt a non-interruptible get-up action
+ok 14 - a damaging hit can interrupt a non-interruptible get-up action
+  ---
+  duration_ms: 0.926508
+  type: 'test'
+  ...
+# Subtest: walk locomotion emits a normalized four-way blend tree for diagonal mobile movement
+ok 15 - walk locomotion emits a normalized four-way blend tree for diagonal mobile movement
+  ---
+  duration_ms: 0.239206
+  type: 'test'
+  ...
+# Subtest: rapid-fire retrigger produces a new synchronized animation instance id
+ok 16 - rapid-fire retrigger produces a new synchronized animation instance id
+  ---
+  duration_ms: 0.126669
+  type: 'test'
+  ...
+# Subtest: secondary motion exposes all authored gear nodes
+ok 17 - secondary motion exposes all authored gear nodes
+  ---
+  duration_ms: 3.732874
+  type: 'test'
+  ...
+# Subtest: idle state settles close to neutral
+ok 18 - idle state settles close to neutral
+  ---
+  duration_ms: 56.087537
+  type: 'test'
+  ...
+# Subtest: sprint and acceleration produce bounded gear movement
+ok 19 - sprint and acceleration produce bounded gear movement
+  ---
+  duration_ms: 17.669913
+  type: 'test'
+  ...
+# Subtest: prone stance damps secondary motion versus standing sprint
+ok 20 - prone stance damps secondary motion versus standing sprint
+  ---
+  duration_ms: 18.086141
+  type: 'test'
+  ...
+# Subtest: large frame deltas are clamped and never destabilize springs
+ok 21 - large frame deltas are clamped and never destabilize springs
+  ---
+  duration_ms: 0.550148
+  type: 'test'
+  ...
+# Subtest: reset restores all springs to neutral
+ok 22 - reset restores all springs to neutral
+  ---
+  duration_ms: 5.172357
+  type: 'test'
+  ...
+# Subtest: Three adapter applies only matching nodes and can restore bind rotations
+ok 23 - Three adapter applies only matching nodes and can restore bind rotations
+  ---
+  duration_ms: 5.136022
+  type: 'test'
+  ...
+# Subtest: aiming damps gear sway compared with hip-fire movement
+ok 24 - aiming damps gear sway compared with hip-fire movement
+  ---
+  duration_ms: 14.357445
+  type: 'test'
+  ...
+# Subtest: runtime composes locomotion snapshot with secondary motion and gear adapter
+ok 25 - runtime composes locomotion snapshot with secondary motion and gear adapter
+  ---
+  duration_ms: 2.107335
+  type: 'test'
+  ...
+# Subtest: base clips fade and use repeat mode
+ok 26 - base clips fade and use repeat mode
+  ---
+  duration_ms: 3.877419
+  type: 'test'
+  ...
+# Subtest: stance transition crossfades base and one-shot transition
+ok 27 - stance transition crossfades base and one-shot transition
+  ---
+  duration_ms: 0.512683
+  type: 'test'
+  ...
+# Subtest: upper-body reload mask filters leg tracks and makes additive clip
+ok 28 - upper-body reload mask filters leg tracks and makes additive clip
+  ---
+  duration_ms: 1.286314
+  type: 'test'
+  ...
+# Subtest: first-person mask excludes unrelated tracks
+ok 29 - first-person mask excludes unrelated tracks
+  ---
+  duration_ms: 0.366746
+  type: 'test'
+  ...
+# Subtest: parameters are forwarded to the gameplay IK/camera layer
+ok 30 - parameters are forwarded to the gameplay IK/camera layer
+  ---
+  duration_ms: 0.414346
+  type: 'test'
+  ...
+# Subtest: full-body fall overlay takes over the base pose without double blending
+ok 31 - full-body fall overlay takes over the base pose without double blending
+  ---
+  duration_ms: 0.251384
+  type: 'test'
+  ...
+# Subtest: walk blend tree weights forward/back/strafe clips and clears them on idle
+ok 32 - walk blend tree weights forward/back/strafe clips and clears them on idle
+  ---
+  duration_ms: 0.580554
+  type: 'test'
+  ...
+# Subtest: retriggering the same action clip resets the mixer action using its instance id
+ok 33 - retriggering the same action clip resets the mixer action using its instance id
+  ---
+  duration_ms: 0.292596
+  type: 'test'
+  ...
+# Subtest: restarting the same stance transition resets its one-shot action
+ok 34 - restarting the same stance transition resets its one-shot action
+  ---
+  duration_ms: 0.851457
+  type: 'test'
+  ...
+# Subtest: v0.4 logical controller clip IDs resolve to real v0.4 GLB clip names
+ok 35 - v0.4 logical controller clip IDs resolve to real v0.4 GLB clip names
+  ---
+  duration_ms: 0.625982
+  type: 'test'
+  ...
+# Subtest: two-bone IK returns an elbow and wrist with segment lengths preserved
+ok 36 - two-bone IK returns an elbow and wrist with segment lengths preserved
+  ---
+  duration_ms: 1.245053
+  type: 'test'
+  ...
+# Subtest: unreachable support grip clamps to arm reach and reports stretch ratio
+ok 37 - unreachable support grip clamps to arm reach and reports stretch ratio
+  ---
+  duration_ms: 0.317993
+  type: 'test'
+  ...
+# Subtest: grip point transform respects translation and 90-degree yaw
+ok 38 - grip point transform respects translation and 90-degree yaw
+  ---
+  duration_ms: 1.341656
+  type: 'test'
+  ...
+# Subtest: weapon support hand solver targets the transformed support socket
+ok 39 - weapon support hand solver targets the transformed support socket
+  ---
+  duration_ms: 1.052887
+  type: 'test'
+  ...
+# Subtest: GREYWATER OUTPOST Kestrel FP support grip is reachable from the left arm bind pose
+ok 40 - GREYWATER OUTPOST Kestrel FP support grip is reachable from the left arm bind pose
+  ---
+  duration_ms: 0.307548
+  type: 'test'
+  ...
+1..40
+# tests 40
+# suites 0
+# pass 40
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 232.753489

@@ -1,0 +1,32 @@
+{
+  "build": "Mobile v0.4.4 \u2014 Gear Secondary Motion Runtime",
+  "date": "2026-12-31",
+  "platform": "MOBILE PHONES ONLY (landscape touch browser/PWA)",
+  "perspective": "FIRST-PERSON ONLY",
+  "phase_3": "OPEN / GATE FAIL",
+  "deliverables": [
+    "src/animation/CharacterSecondaryMotion.mjs",
+    "tests/js/character_secondary_motion.test.mjs",
+    "tests/js/validate_secondary_motion_glb.mjs",
+    "tools/sample_secondary_motion_v044.mjs",
+    "docs/CHARACTER_SECONDARY_MOTION_SPEC_v0.4.4.md",
+    "reports/CHARACTER_SECONDARY_MOTION_REVIEW_v0.4.4.md",
+    "reports/SECONDARY_MOTION_VALIDATION_v0.4.4.json",
+    "reports/secondary_motion_profile_v0.4.4.csv",
+    "screenshots/developer/secondary_motion_v044/gear_spring_response_simulation.png"
+  ],
+  "test_results": {
+    "node_tests": "40/40 PASS",
+    "secondary_motion_glb_audit": "37/37 targets; 0 conflicts PASS",
+    "glb_integrity": "40/40 PASS",
+    "texture_integrity": "150/150 PASS",
+    "mobile_hud_lab": "PASS"
+  },
+  "not_claimed": [
+    "photorealistic final asset",
+    "live Three.js playback",
+    "physical mobile gameplay",
+    "60 FPS",
+    "playable battle royale"
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "asset": "World",
+    "clips": 43,
+    "sampled_poses": 387,
+    "blended_vertices": 800,
+    "bind_pose_max_error_m": 8.713345245325854e-08,
+    "structural_and_finite_skinning": "PASS",
+    "ground_penetration_flags": [],
+    "visual_quality": "NOT PASSED; no runtime or motion capture"
+  },
+  {
+    "asset": "FP_Arms",
+    "clips": 38,
+    "sampled_poses": 342,
+    "blended_vertices": 450,
+    "bind_pose_max_error_m": 1.8569349391484025e-08,
+    "structural_and_finite_skinning": "PASS",
+    "ground_penetration_flags": [],
+    "visual_quality": "NOT PASSED; no runtime or motion capture"
+  }
+]

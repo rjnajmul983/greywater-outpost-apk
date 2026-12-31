@@ -1,0 +1,11 @@
+{
+  "file": "CHR_OperatorA_World_v042_Refined_Rigged_Candidate.glb",
+  "mesh_nodes": 275,
+  "bones": 46,
+  "clips": 38,
+  "bytes": 13195964,
+  "quality": "PROCEDURAL ART CANDIDATE \u2014 NOT PHOTOREAL",
+  "source": "CHR_OperatorA_World_v042_Refined_Source.glb",
+  "rigged": true,
+  "runtime_playback": "NOT TESTED"
+}

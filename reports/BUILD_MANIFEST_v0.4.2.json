@@ -1,0 +1,65 @@
+{
+  "project": "GREYWATER OUTPOST",
+  "build": "Mobile v0.4.2",
+  "platform": "mobile phones only; landscape; touch-first; first-person gameplay only",
+  "phase_3_gate": "OPEN / FAIL",
+  "files": [
+    {
+      "path": "assets/models/CHR_OperatorA_World_v042_Refined_Source.glb",
+      "bytes": 10681140
+    },
+    {
+      "path": "assets/models/CHR_OperatorA_World_v042_Refined_Rigged_Candidate.glb",
+      "bytes": 13195964
+    },
+    {
+      "path": "assets/models/CHR_OperatorA_FP_Arms_v04_Rigged_Candidate.glb",
+      "bytes": 1657396
+    },
+    {
+      "path": "assets/models/WPN_Kestrel_C1_FP_Viewmodel_v04.glb",
+      "bytes": 1026204
+    },
+    {
+      "path": "assets/models/WPN_Longview_DMR_FP_Viewmodel_v04.glb",
+      "bytes": 1026204
+    },
+    {
+      "path": "assets/textures/v042_skin_face_refined_basecolor.jpg",
+      "bytes": 971880
+    },
+    {
+      "path": "assets/textures/v042_skin_face_refined_normal.png",
+      "bytes": 2512297
+    },
+    {
+      "path": "assets/textures/v042_skin_face_refined_metalrough.png",
+      "bytes": 16910
+    },
+    {
+      "path": "screenshots/developer/character_v042/operator_v042_refined_texture_contact_sheet.jpg",
+      "bytes": 132106
+    },
+    {
+      "path": "screenshots/developer/character_v042/OperatorA_v042_refined_face_closeup_texture.png",
+      "bytes": 656851
+    },
+    {
+      "path": "reports/CHARACTER_PRODUCTION_REVIEW_v0.4.2.md",
+      "bytes": 3284
+    },
+    {
+      "path": "reports/CHARACTER_V042_REFINED_CPU_SKIN_VALIDATION.json",
+      "bytes": 13789
+    }
+  ],
+  "tests": {
+    "node": "31/31 PASS",
+    "world_glb_cpu_skin": "PASS",
+    "world_ground_contact": "PASS",
+    "live_threejs": "NOT TESTED",
+    "physical_phone": "NOT TESTED",
+    "fps": "NOT MEASURED"
+  },
+  "honesty_note": "This build is an improved procedural art candidate, not a photoreal final character or playable game."
+}

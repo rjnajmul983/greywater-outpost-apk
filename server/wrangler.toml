@@ -1,0 +1,21 @@
+name = "greywater-outpost-match"
+main = "src/worker.mjs"
+compatibility_date = "2026-12-31"
+
+[vars]
+ALLOWED_ORIGIN = "https://greywater-outpost.pages.dev"
+
+[[durable_objects.bindings]]
+name = "MATCH_ROOMS"
+class_name = "MatchRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["MatchRoom"]
+
+[[r2_buckets]]
+binding = "GWO_ASSETS"
+bucket_name = "greywater-outpost-assets"
+
+# No Cloudflare account, zone, bucket or secrets are configured in this repository.
+# Set ALLOWED_ORIGIN to the final Pages domain before deployment.

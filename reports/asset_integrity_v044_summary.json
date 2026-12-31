@@ -1,0 +1,8 @@
+{
+  "glb_count": 40,
+  "glb_integrity_passed": 40,
+  "texture_image_count": 150,
+  "texture_images_valid": 150,
+  "total_glb_bytes": 105508916,
+  "scope": "Geometry/UV/finite-data round-trip and texture decoding; not visual quality or runtime proof"
+}

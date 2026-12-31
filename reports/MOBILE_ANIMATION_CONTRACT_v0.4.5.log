@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "file": "CHR_OperatorA_World_MobileV03_CANDIDATE.glb",
+      "clip_count": 43,
+      "required_clip_count": 43,
+      "missing_required_clips": [],
+      "channel_count": 558,
+      "key_count": 4655,
+      "structural_errors": [],
+      "result": "PASS"
+    },
+    {
+      "file": "CHR_OperatorA_FP_Arms_MobileV03_CANDIDATE.glb",
+      "clip_count": 38,
+      "required_clip_count": 38,
+      "missing_required_clips": [],
+      "channel_count": 65,
+      "key_count": 393,
+      "structural_errors": [],
+      "result": "PASS"
+    }
+  ],
+  "overall": "PASS",
+  "scope": "GLB structure, clip coverage, key monotonicity, finite data and normalized rotation quaternions; no visual/runtime quality claim"
+}

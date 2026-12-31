@@ -1,0 +1,22 @@
+{
+  "glb_count": 35,
+  "glb_integrity_passed": 35,
+  "texture_image_count": 114,
+  "texture_images_valid": 114,
+  "texture_jpg_count": 24,
+  "texture_png_count": 90,
+  "total_glb_bytes": 41061856,
+  "total_vertices": 128330,
+  "total_triangles": 246356
+}
+quality_gate: {
+  "source_blend_files": "FAIL \u2014 no .blend source files; Blender unavailable",
+  "character_rig_and_skin_weights": "PARTIAL PASS \u2014 v0.4.1 world 46-bone and FP 29-bone candidate skins pass CPU bind/weight checks; rigid gear and production deformation review remain",
+  "animation_clips": "PARTIAL PASS \u2014 v0.4.1 has 38 world + 31 FP clips; CPU skin and alias checks pass, but live playback is untested",
+  "weapon_grip_ik": "PARTIAL PASS \u2014 2-bone solver unit tests and weapon support socket alignment pass; not yet applied to live Three.js skeleton",
+  "photorealistic_quality": "FAIL \u2014 current 3D character/environment geometry remains procedural and below concept reference",
+  "browser_engine_visual_validation": "BLOCKED \u2014 Three.js/WebGL2 runtime playback not validated in current environment",
+  "gameplay_validation": "NOT RUN \u2014 no playable game runtime exists yet",
+  "physical_phone_validation": "NOT RUN \u2014 no device playtest was performed",
+  "fps_measurement": "NOT MEASURED"
+}

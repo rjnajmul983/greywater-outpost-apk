@@ -1,0 +1,135 @@
+{
+  "project": "GREYWATER OUTPOST",
+  "build": "Mobile v0.4.5",
+  "created_utc": "2026-12-31",
+  "platform": "Mobile phones only; landscape; touch-first; first-person gameplay only",
+  "phase3_gate": "OPEN / FAIL \u2014 photoreal production assets not yet achieved",
+  "gameplay_evidence_scope": "Playwright mobile-emulation screenshot from a separate Canvas2D raycaster greybox harness; not the full 3D game",
+  "tests": {
+    "node_js": "40/40 PASS",
+    "glb_integrity": "43/43 PASS",
+    "texture_integrity": "186/186 PASS",
+    "face_cpu_skin": "PASS structural; 54,722 head vertices, 46-bone skin, 38 world clips",
+    "mobile_hud": "PASS",
+    "playwright_touch_harness": "8/8 PASS; zero browser errors",
+    "physical_phone": "NOT TESTED",
+    "fps": "NOT MEASURED"
+  },
+  "files": [
+    {
+      "path": "assets/models/CHR_OperatorA_World_v045_Face_Source.glb",
+      "bytes": 10573948,
+      "sha256": "e45023bfdc383cc93f351dc0b4b42c97017cb93156ece8508d35b7a572303842"
+    },
+    {
+      "path": "assets/models/CHR_OperatorA_World_v045_Face_Rigged_Candidate.glb",
+      "bytes": 13911700,
+      "sha256": "15cff672257fa4e1a3a087781d1b99d3628900567f23d5361ebc95c91564c77e"
+    },
+    {
+      "path": "assets/models/CHR_OperatorA_World_v045_Face_Surface_Rigged_Candidate.glb",
+      "bytes": 17528920,
+      "sha256": "825a35492b9cc230ed8c2ccbd42f3aec31c2444bd3357133c575d80469902039"
+    },
+    {
+      "path": "assets/textures/v045_face_reference_albedo_2048.jpg",
+      "bytes": 1022135,
+      "sha256": "e50c78738b1c421622927675eeb0777d4267d01b9b3a9c3b095bfe57373e39d5"
+    },
+    {
+      "path": "assets/textures/v045_face_micro_normal_2048.png",
+      "bytes": 936591,
+      "sha256": "ca647e092ff9a0758c2f916e837f74535a54b758cae98d9e263b5dc3452fa3d4"
+    },
+    {
+      "path": "assets/textures/v045_face_orm_2048.png",
+      "bytes": 156688,
+      "sha256": "b2ea47c1fb512c963947630292dbf637abf0ad478ddd1ddc29fc7c1989cfc0a7"
+    },
+    {
+      "path": "assets/references/Operator_A_face_turnaround_reference_v045.png",
+      "bytes": 2578138,
+      "sha256": "d15f52fdb47b1d885eadd630c753b4f528c199f6fb1c6d8ec48fdd273ed28eaf"
+    },
+    {
+      "path": "tools/first_person_playtest/index.html",
+      "bytes": 3432,
+      "sha256": "91e1c7de6c2950d594cf2f766b7d08e5f420e50c500d1d7010049f2942808a20"
+    },
+    {
+      "path": "tools/first_person_playtest/style.css",
+      "bytes": 7348,
+      "sha256": "00d7c30c71e5d91da93cf3789673f4d3910892181703f0afc441228d4f355cd7"
+    },
+    {
+      "path": "tools/first_person_playtest/playtest.js",
+      "bytes": 19297,
+      "sha256": "efedf6e23527b7cb48a9092276646b262cfc6619ac67bca393fd7561fff67e78"
+    },
+    {
+      "path": "tools/first_person_playtest/run_playtest.py",
+      "bytes": 6282,
+      "sha256": "66c28d34842e9f58c5b6300ead33c65d3b0358dd333b86c68f696da5e427a972"
+    },
+    {
+      "path": "tests/validate_character_v045_face_fast.py",
+      "bytes": 5629,
+      "sha256": "b46e7f523c1e8f02e96cb30d9626ae521476a322b6c94c192bed5085a84ac2b3"
+    },
+    {
+      "path": "reports/CHARACTER_V045_FACE_FAST_VALIDATION.json",
+      "bytes": 1231,
+      "sha256": "83fe33ea851a20879fd35a1314002adc40efc176206311b5def52dc45c121ceb"
+    },
+    {
+      "path": "reports/MOBILE_FIRST_PERSON_PLAYTEST_v0.4.5.json",
+      "bytes": 1717,
+      "sha256": "ce05a2f4e2c6ee006daf2f441c7e15e0c36a1d29b011ca530dcddbd6fcb1f24a"
+    },
+    {
+      "path": "reports/asset_integrity_report.json",
+      "bytes": 47004,
+      "sha256": "cc0be6db86763c589ac766a8f759f2ebee69305338d6fbe718f97c3434cbcd55"
+    },
+    {
+      "path": "docs/PHASE_3_GATE_REVIEW_v0.4.5.md",
+      "bytes": 3556,
+      "sha256": "73cd73d1c87ba15554b3e128cb03b06ddaee104625faa9405fc6cab59ad4850f"
+    },
+    {
+      "path": "docs/FIRST_PERSON_PLAYTEST_HARNESS_v0.4.5.md",
+      "bytes": 1432,
+      "sha256": "ae66c6df66188473b86de3736b5d964f4151e70d6105eb7d0b69715be835c768"
+    },
+    {
+      "path": "docs/PHASE_TRACKER.md",
+      "bytes": 11711,
+      "sha256": "31d192453f900ddb70644060758d269f6c82efb119f0f9f45e487b706c161589"
+    },
+    {
+      "path": "screenshots/developer/character_v045/OperatorA_v045_face_closeup.png",
+      "bytes": 577765,
+      "sha256": "6c5a12dc83cff64694351ba7636c03d866fe8caf777289eecc59e0a072c331f0"
+    },
+    {
+      "path": "screenshots/developer/character_v045/operator_v045_six_angle_contact.jpg",
+      "bytes": 119130,
+      "sha256": "14b2782589c3b6e90cceede76921ece971296a8ecd6ddd3d6df2f45de9601e7d"
+    },
+    {
+      "path": "screenshots/developer/character_v045/face_only/face_five_angle_contact.jpg",
+      "bytes": 82326,
+      "sha256": "013de7ac07a834cc55edbee685ff9c07253566489425e9eba9d9db43431aef1b"
+    },
+    {
+      "path": "screenshots/gameplay/GWO_v045_first_person_mobile_combat.png",
+      "bytes": 176313,
+      "sha256": "1aed2527603f2d2568d4e0256783f7e62a6f4e82c787fb2f6966a296b9847a2b"
+    },
+    {
+      "path": "screenshots/gameplay/GWO_v045_first_person_mobile_playtest.png",
+      "bytes": 173116,
+      "sha256": "ac74931d9c322425a43d90a8485bbeb52d49946268c28187b5724aa45eadc291"
+    }
+  ]
+}

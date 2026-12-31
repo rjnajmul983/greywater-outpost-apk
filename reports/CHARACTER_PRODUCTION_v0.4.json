@@ -1,0 +1,260 @@
+{
+  "project": "GREYWATER OUTPOST",
+  "build": "Mobile v0.4",
+  "date": "2026-12-31",
+  "scope": [
+    "high-detail world operator mesh",
+    "facial landmarks",
+    "tactical equipment and cloth detail",
+    "weighted glTF skin",
+    "world animation clips",
+    "dedicated first-person arms and animation clips"
+  ],
+  "world": {
+    "file": "CHR_OperatorA_World_v04_Rigged_Candidate.glb",
+    "mesh_nodes": 247,
+    "bones": 46,
+    "clips": 38,
+    "bytes": 7348932
+  },
+  "world_texture_compression": {
+    "file": "CHR_OperatorA_World_v04_Rigged_Candidate.glb",
+    "converted": 22,
+    "bytes_before": 7348932,
+    "bytes_after": 7531392,
+    "saved_bytes": -182460,
+    "image_details": [
+      {
+        "image_index": 0,
+        "old_bytes": 189404,
+        "new_bytes": 195645
+      },
+      {
+        "image_index": 1,
+        "old_bytes": 261168,
+        "new_bytes": 271055
+      },
+      {
+        "image_index": 3,
+        "old_bytes": 189124,
+        "new_bytes": 195359
+      },
+      {
+        "image_index": 4,
+        "old_bytes": 260906,
+        "new_bytes": 270883
+      },
+      {
+        "image_index": 6,
+        "old_bytes": 195211,
+        "new_bytes": 202418
+      },
+      {
+        "image_index": 7,
+        "old_bytes": 269421,
+        "new_bytes": 279969
+      },
+      {
+        "image_index": 9,
+        "old_bytes": 188969,
+        "new_bytes": 195336
+      },
+      {
+        "image_index": 10,
+        "old_bytes": 260764,
+        "new_bytes": 270588
+      },
+      {
+        "image_index": 12,
+        "old_bytes": 175333,
+        "new_bytes": 182871
+      },
+      {
+        "image_index": 13,
+        "old_bytes": 222312,
+        "new_bytes": 232466
+      },
+      {
+        "image_index": 15,
+        "old_bytes": 175254,
+        "new_bytes": 182774
+      },
+      {
+        "image_index": 16,
+        "old_bytes": 221749,
+        "new_bytes": 231909
+      },
+      {
+        "image_index": 18,
+        "old_bytes": 230177,
+        "new_bytes": 235596
+      },
+      {
+        "image_index": 19,
+        "old_bytes": 327666,
+        "new_bytes": 337930
+      },
+      {
+        "image_index": 21,
+        "old_bytes": 230471,
+        "new_bytes": 235520
+      },
+      {
+        "image_index": 22,
+        "old_bytes": 327501,
+        "new_bytes": 337530
+      },
+      {
+        "image_index": 24,
+        "old_bytes": 189442,
+        "new_bytes": 195689
+      },
+      {
+        "image_index": 25,
+        "old_bytes": 261501,
+        "new_bytes": 271203
+      },
+      {
+        "image_index": 27,
+        "old_bytes": 175481,
+        "new_bytes": 183036
+      },
+      {
+        "image_index": 28,
+        "old_bytes": 222215,
+        "new_bytes": 232479
+      },
+      {
+        "image_index": 30,
+        "old_bytes": 188983,
+        "new_bytes": 195365
+      },
+      {
+        "image_index": 31,
+        "old_bytes": 261153,
+        "new_bytes": 271050
+      }
+    ]
+  },
+  "first_person_arms": {
+    "file": "CHR_OperatorA_FP_Arms_v04_Rigged_Candidate.glb",
+    "mesh_nodes": 26,
+    "bones": 29,
+    "clips": 31,
+    "bytes": 1607556
+  },
+  "first_person_texture_compression": {
+    "file": "CHR_OperatorA_FP_Arms_v04_Rigged_Candidate.glb",
+    "converted": 6,
+    "bytes_before": 1607556,
+    "bytes_after": 1657396,
+    "saved_bytes": -49840,
+    "image_details": [
+      {
+        "image_index": 0,
+        "old_bytes": 189124,
+        "new_bytes": 195359
+      },
+      {
+        "image_index": 1,
+        "old_bytes": 260906,
+        "new_bytes": 270883
+      },
+      {
+        "image_index": 3,
+        "old_bytes": 189442,
+        "new_bytes": 195689
+      },
+      {
+        "image_index": 4,
+        "old_bytes": 261501,
+        "new_bytes": 271203
+      },
+      {
+        "image_index": 6,
+        "old_bytes": 175254,
+        "new_bytes": 182774
+      },
+      {
+        "image_index": 7,
+        "old_bytes": 221749,
+        "new_bytes": 231909
+      }
+    ]
+  },
+  "materials": {
+    "uniform": {
+      "basecolor": "v04_uniform_olive_basecolor.jpg",
+      "normal": "v04_uniform_olive_normal.jpg",
+      "metalrough": "v04_uniform_olive_metalrough.png"
+    },
+    "pants": {
+      "basecolor": "v04_trouser_olive_basecolor.jpg",
+      "normal": "v04_trouser_olive_normal.jpg",
+      "metalrough": "v04_trouser_olive_metalrough.png"
+    },
+    "vest": {
+      "basecolor": "v04_plate_carrier_basecolor.jpg",
+      "normal": "v04_plate_carrier_normal.jpg",
+      "metalrough": "v04_plate_carrier_metalrough.png"
+    },
+    "canvas": {
+      "basecolor": "v04_canvas_coyote_basecolor.jpg",
+      "normal": "v04_canvas_coyote_normal.jpg",
+      "metalrough": "v04_canvas_coyote_metalrough.png"
+    },
+    "skin": {
+      "basecolor": "v04_skin_warm_basecolor.jpg",
+      "normal": "v04_skin_warm_normal.jpg",
+      "metalrough": "v04_skin_warm_metalrough.png"
+    },
+    "rubber": {
+      "basecolor": "v04_rubber_black_basecolor.jpg",
+      "normal": "v04_rubber_black_normal.jpg",
+      "metalrough": "v04_rubber_black_metalrough.png"
+    },
+    "polymer": {
+      "basecolor": "v04_polymer_graphite_basecolor.jpg",
+      "normal": "v04_polymer_graphite_normal.jpg",
+      "metalrough": "v04_polymer_graphite_metalrough.png"
+    },
+    "metal": {
+      "basecolor": "v04_coated_steel_basecolor.jpg",
+      "normal": "v04_coated_steel_normal.jpg",
+      "metalrough": "v04_coated_steel_metalrough.png"
+    },
+    "steel": {
+      "basecolor": "v04_brushed_steel_basecolor.jpg",
+      "normal": "v04_brushed_steel_normal.jpg",
+      "metalrough": "v04_brushed_steel_metalrough.png"
+    },
+    "leather": {
+      "basecolor": "v04_boot_leather_basecolor.jpg",
+      "normal": "v04_boot_leather_normal.jpg",
+      "metalrough": "v04_boot_leather_metalrough.png"
+    },
+    "patch": {
+      "basecolor": "v04_patch_muted_basecolor.jpg",
+      "normal": "v04_patch_muted_normal.jpg",
+      "metalrough": "v04_patch_muted_metalrough.png"
+    },
+    "glass": {
+      "basecolor": "v04_optic_glass_basecolor.jpg",
+      "normal": "v04_optic_glass_normal.jpg",
+      "metalrough": "v04_optic_glass_metalrough.png"
+    }
+  },
+  "quality_gate": {
+    "source_mesh": "HIGH-DETAIL PROCEDURAL CANDIDATE",
+    "skin_weights": "4-influence glTF vertex weights generated; not artist-painted",
+    "animation": "glTF clips generated; not played in target Three.js runtime",
+    "photorealism": "NOT PASSED",
+    "blender_source": "NOT GENERATED \u2014 Blender unavailable",
+    "mobile_runtime": "NOT TESTED"
+  },
+  "limitations": [
+    "No Blender executable or bpy module in environment",
+    "No actual Three.js/WebGL2 gameplay runtime validation",
+    "Procedural geometry and texture detail cannot substitute for hand-sculpted photoreal asset production"
+  ]
+}

@@ -1,0 +1,515 @@
+[
+  {
+    "file": "CHR_OperatorA_World_v042_Refined_Rigged_Candidate.glb",
+    "bytes": 13195964,
+    "mesh_nodes": 275,
+    "vertices": 96976,
+    "bones": 46,
+    "clips": 38,
+    "bind_pose_max_error_m": 1.0594146640112626e-07,
+    "max_weight_sum_error": 4.936009645462036e-08,
+    "roundtrip_meshes": 275,
+    "ground_contact_pass": true,
+    "clip_results": [
+      {
+        "name": "A_Idle_Combat_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.005,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Walk_RifleReady_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.2034,
+        "min_z_m": 0.0248,
+        "max_abs_coordinate_m": 2.0681
+      },
+      {
+        "name": "A_Jog_RifleReady_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.3283,
+        "min_z_m": 0.0643,
+        "max_abs_coordinate_m": 2.0666
+      },
+      {
+        "name": "A_Sprint_RifleReady_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.4261,
+        "min_z_m": 0.1162,
+        "max_abs_coordinate_m": 2.0585
+      },
+      {
+        "name": "A_Walk_Backpedal_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.1986,
+        "min_z_m": 0.0219,
+        "max_abs_coordinate_m": 2.0681
+      },
+      {
+        "name": "A_Walk_StrafeLeft_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.1852,
+        "min_z_m": 0.0044,
+        "max_abs_coordinate_m": 2.088
+      },
+      {
+        "name": "A_Walk_StrafeRight_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.1852,
+        "min_z_m": 0.0044,
+        "max_abs_coordinate_m": 2.088
+      },
+      {
+        "name": "A_Crouch_Walk_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.2729,
+        "min_z_m": 0.0306,
+        "max_abs_coordinate_m": 2.0632
+      },
+      {
+        "name": "A_Prone_Crawl_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 1.8618,
+        "min_z_m": 0.0276,
+        "max_abs_coordinate_m": 1.0847
+      },
+      {
+        "name": "A_Jump_Air_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.3903,
+        "min_z_m": 0.0122,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Land_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.3364,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Crouch_Exit_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.2373,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Prone_Exit_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 1.8618,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Sit_Exit_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.6011,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Weapon_Switch_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.1595,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Hit_Back_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.2511,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Crouch_Enter_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.2373,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Crouch_Idle_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.2254,
+        "min_z_m": 0.0591,
+        "max_abs_coordinate_m": 2.0721
+      },
+      {
+        "name": "A_Prone_Enter_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 1.8618,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Prone_Idle_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 1.9229,
+        "min_z_m": 0.0057,
+        "max_abs_coordinate_m": 1.085
+      },
+      {
+        "name": "A_Sit_Enter_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.5269,
+        "min_z_m": 0.0009,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Sit_Idle_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.6021,
+        "min_z_m": 0.0068,
+        "max_abs_coordinate_m": 1.8361
+      },
+      {
+        "name": "A_Fall_Forward_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 1.9021,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Fall_Backward_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 1.8534,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Fall_Left_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 1.7729,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Fall_Right_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 1.7729,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_GetUp_Front_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 1.8433,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_GetUp_Back_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 1.7884,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Aim_Rifle_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.3971,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Fire_Recoil_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.0449,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Reload_Tactical_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.2172,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Reload_Empty_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.2315,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Grenade_Throw_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.7596,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Jump_Land_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.4108,
+        "min_z_m": 0.021,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Hit_Front_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.2939,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Hit_Left_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.3313,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      },
+      {
+        "name": "A_Heal_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.1061,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.069
+      },
+      {
+        "name": "A_Interact_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.3035,
+        "min_z_m": 0.002,
+        "max_abs_coordinate_m": 2.068
+      }
+    ],
+    "status": "STRUCTURAL + CPU SKIN + GROUND CONTACT PASS; NOT VISUAL RUNTIME PASS"
+  },
+  {
+    "file": "CHR_OperatorA_FP_Arms_v04_Rigged_Candidate.glb",
+    "bytes": 1657396,
+    "mesh_nodes": 26,
+    "vertices": 4556,
+    "bones": 29,
+    "clips": 31,
+    "bind_pose_max_error_m": 5.311175318369731e-08,
+    "max_weight_sum_error": 2.9802322387695312e-08,
+    "roundtrip_meshes": 26,
+    "ground_contact_pass": true,
+    "clip_results": [
+      {
+        "name": "FP_Idle_WeaponReady_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.0139,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0815
+      },
+      {
+        "name": "FP_ADS_Enter_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.0806,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0924
+      },
+      {
+        "name": "FP_Fire_Recoil_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.065,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0785
+      },
+      {
+        "name": "FP_Reload_Tactical_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.2935,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.1145
+      },
+      {
+        "name": "FP_Reload_Empty_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.5907,
+        "min_z_m": -0.6453,
+        "max_abs_coordinate_m": 1.0785
+      },
+      {
+        "name": "FP_Grenade_Throw_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.6444,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0785
+      },
+      {
+        "name": "FP_Weapon_Switch_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.2187,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.1337
+      },
+      {
+        "name": "FP_Walk_Sway_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.0259,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0877
+      },
+      {
+        "name": "FP_Backpedal_Sway_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.0251,
+        "min_z_m": -0.493,
+        "max_abs_coordinate_m": 1.0785
+      },
+      {
+        "name": "FP_StrafeLeft_Sway_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.0322,
+        "min_z_m": -0.493,
+        "max_abs_coordinate_m": 1.091
+      },
+      {
+        "name": "FP_StrafeRight_Sway_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.032,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0785
+      },
+      {
+        "name": "FP_Jog_Sway_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.0399,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0918
+      },
+      {
+        "name": "FP_Sprint_Sway_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.064,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0987
+      },
+      {
+        "name": "FP_Crouch_Walk_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.0283,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0896
+      },
+      {
+        "name": "FP_Prone_Crawl_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.116,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.1112
+      },
+      {
+        "name": "FP_Jump_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.0964,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.1062
+      },
+      {
+        "name": "FP_Fall_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.3333,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.1374
+      },
+      {
+        "name": "FP_Land_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.0865,
+        "min_z_m": -0.495,
+        "max_abs_coordinate_m": 1.0785
+      },
+      {
+        "name": "FP_Crouch_Enter_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.0399,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0918
+      },
+      {
+        "name": "FP_Crouch_Exit_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.0402,
+        "min_z_m": -0.4937,
+        "max_abs_coordinate_m": 1.0785
+      },
+      {
+        "name": "FP_Prone_Enter_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.1743,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.1235
+      },
+      {
+        "name": "FP_Prone_Exit_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.116,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.1112
+      },
+      {
+        "name": "FP_Sit_Enter_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.0942,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.1036
+      },
+      {
+        "name": "FP_Sit_Exit_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.0951,
+        "min_z_m": -0.4956,
+        "max_abs_coordinate_m": 1.0785
+      },
+      {
+        "name": "FP_HitReact_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.1498,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0785
+      },
+      {
+        "name": "FP_GetUp_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.1034,
+        "min_z_m": -0.4956,
+        "max_abs_coordinate_m": 1.1062
+      },
+      {
+        "name": "FP_Heal_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.4589,
+        "min_z_m": -0.5019,
+        "max_abs_coordinate_m": 1.0821
+      },
+      {
+        "name": "FP_Interact_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.3382,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0785
+      },
+      {
+        "name": "FP_Rifle_Grip_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.044,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0785
+      },
+      {
+        "name": "FP_Magazine_Manipulation_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.1696,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0898
+      },
+      {
+        "name": "FP_Charging_Handle_v04",
+        "samples": 3,
+        "max_vertex_displacement_m": 0.1037,
+        "min_z_m": -0.4922,
+        "max_abs_coordinate_m": 1.0785
+      }
+    ],
+    "status": "STRUCTURAL + CPU SKIN + GROUND CONTACT PASS; NOT VISUAL RUNTIME PASS"
+  }
+]

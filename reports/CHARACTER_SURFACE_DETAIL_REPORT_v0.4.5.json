@@ -1,0 +1,231 @@
+{
+  "build": "Mobile v0.4.5",
+  "source": "CHR_OperatorA_World_v045_Face_Rigged_Candidate.glb",
+  "output": "CHR_OperatorA_World_v045_Face_Surface_Rigged_Candidate.glb",
+  "output_bytes": 17528920,
+  "source_animation_count": 38,
+  "patched_animation_count": 38,
+  "source_skin_count": 1,
+  "patched_skin_count": 1,
+  "materials": [
+    {
+      "material": "v04_trouser_olive",
+      "basecolor": "v045_v04_trouser_olive_basecolor.jpg",
+      "normal": "v045_v04_trouser_olive_normal.png",
+      "orm": "v045_v04_trouser_olive_occlusion_roughness_metallic.png",
+      "basecolor_bytes": 69382,
+      "normal_bytes": 46552,
+      "orm_bytes": 95211,
+      "basecolor_resolution": [
+        1024,
+        1024
+      ],
+      "normal_resolution": [
+        1024,
+        1024
+      ],
+      "orm_resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "material": "v04_uniform_olive",
+      "basecolor": "v045_v04_uniform_olive_basecolor.jpg",
+      "normal": "v045_v04_uniform_olive_normal.png",
+      "orm": "v045_v04_uniform_olive_occlusion_roughness_metallic.png",
+      "basecolor_bytes": 78630,
+      "normal_bytes": 158418,
+      "orm_bytes": 95335,
+      "basecolor_resolution": [
+        1024,
+        1024
+      ],
+      "normal_resolution": [
+        1024,
+        1024
+      ],
+      "orm_resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "material": "v04_canvas_coyote",
+      "basecolor": "v045_v04_canvas_coyote_basecolor.jpg",
+      "normal": "v045_v04_canvas_coyote_normal.png",
+      "orm": "v045_v04_canvas_coyote_occlusion_roughness_metallic.png",
+      "basecolor_bytes": 84896,
+      "normal_bytes": 150197,
+      "orm_bytes": 94796,
+      "basecolor_resolution": [
+        1024,
+        1024
+      ],
+      "normal_resolution": [
+        1024,
+        1024
+      ],
+      "orm_resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "material": "v04_polymer_graphite",
+      "basecolor": "v045_v04_polymer_graphite_basecolor.jpg",
+      "normal": "v045_v04_polymer_graphite_normal.png",
+      "orm": "v045_v04_polymer_graphite_occlusion_roughness_metallic.png",
+      "basecolor_bytes": 72805,
+      "normal_bytes": 210625,
+      "orm_bytes": 95449,
+      "basecolor_resolution": [
+        1024,
+        1024
+      ],
+      "normal_resolution": [
+        1024,
+        1024
+      ],
+      "orm_resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "material": "v04_rubber_black",
+      "basecolor": "v045_v04_rubber_black_basecolor.jpg",
+      "normal": "v045_v04_rubber_black_normal.png",
+      "orm": "v045_v04_rubber_black_occlusion_roughness_metallic.png",
+      "basecolor_bytes": 76501,
+      "normal_bytes": 388323,
+      "orm_bytes": 86464,
+      "basecolor_resolution": [
+        1024,
+        1024
+      ],
+      "normal_resolution": [
+        1024,
+        1024
+      ],
+      "orm_resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "material": "v04_coated_steel",
+      "basecolor": "v045_v04_coated_steel_basecolor.jpg",
+      "normal": "v045_v04_coated_steel_normal.png",
+      "orm": "v045_v04_coated_steel_occlusion_roughness_metallic.png",
+      "basecolor_bytes": 81410,
+      "normal_bytes": 168461,
+      "orm_bytes": 197845,
+      "basecolor_resolution": [
+        1024,
+        1024
+      ],
+      "normal_resolution": [
+        1024,
+        1024
+      ],
+      "orm_resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "material": "v04_brushed_steel",
+      "basecolor": "v045_v04_brushed_steel_basecolor.jpg",
+      "normal": "v045_v04_brushed_steel_normal.png",
+      "orm": "v045_v04_brushed_steel_occlusion_roughness_metallic.png",
+      "basecolor_bytes": 98005,
+      "normal_bytes": 137695,
+      "orm_bytes": 92479,
+      "basecolor_resolution": [
+        1024,
+        1024
+      ],
+      "normal_resolution": [
+        1024,
+        1024
+      ],
+      "orm_resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "material": "v04_plate_carrier",
+      "basecolor": "v045_v04_plate_carrier_basecolor.jpg",
+      "normal": "v045_v04_plate_carrier_normal.png",
+      "orm": "v045_v04_plate_carrier_occlusion_roughness_metallic.png",
+      "basecolor_bytes": 67826,
+      "normal_bytes": 156286,
+      "orm_bytes": 94959,
+      "basecolor_resolution": [
+        1024,
+        1024
+      ],
+      "normal_resolution": [
+        1024,
+        1024
+      ],
+      "orm_resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "material": "v04_boot_leather",
+      "basecolor": "v045_v04_boot_leather_basecolor.jpg",
+      "normal": "v045_v04_boot_leather_normal.png",
+      "orm": "v045_v04_boot_leather_occlusion_roughness_metallic.png",
+      "basecolor_bytes": 115351,
+      "normal_bytes": 290355,
+      "orm_bytes": 92897,
+      "basecolor_resolution": [
+        1024,
+        1024
+      ],
+      "normal_resolution": [
+        1024,
+        1024
+      ],
+      "orm_resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "material": "v04_patch_muted",
+      "basecolor": "v045_v04_patch_muted_basecolor.jpg",
+      "normal": "v045_v04_patch_muted_normal.png",
+      "orm": "v045_v04_patch_muted_occlusion_roughness_metallic.png",
+      "basecolor_bytes": 71539,
+      "normal_bytes": 43366,
+      "orm_bytes": 96690,
+      "basecolor_resolution": [
+        1024,
+        1024
+      ],
+      "normal_resolution": [
+        1024,
+        1024
+      ],
+      "orm_resolution": [
+        512,
+        512
+      ]
+    }
+  ],
+  "material_count": 10,
+  "new_images": 30,
+  "new_textures": 30,
+  "mobile_budget_note": "Base colour 1024px JPEG; normal 1024px PNG; packed AO/roughness/metallic 512px PNG.",
+  "limitations": [
+    "Procedural microdetail is not scanned or hand-authored material art.",
+    "No live Three.js PBR shader or physical phone review was performed.",
+    "This does not make the character photorealistic; it is a material candidate."
+  ]
+}

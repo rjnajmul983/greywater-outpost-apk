@@ -1,0 +1,78 @@
+{
+  "results": [
+    {
+      "file": "CHR_OperatorA_World_Rigged_CANDIDATE.glb",
+      "bones": 32,
+      "mesh_nodes": 45,
+      "primitives": 45,
+      "vertices": 3560,
+      "vertices_with_multiple_bone_weights": 0,
+      "animations": 7,
+      "channels": 19,
+      "keys": 57,
+      "result": "PASS"
+    },
+    {
+      "file": "CHR_OperatorA_FP_Arms_Rigged_CANDIDATE.glb",
+      "bones": 17,
+      "mesh_nodes": 16,
+      "primitives": 16,
+      "vertices": 612,
+      "vertices_with_multiple_bone_weights": 0,
+      "animations": 5,
+      "channels": 10,
+      "keys": 30,
+      "result": "PASS"
+    },
+    {
+      "file": "WPN_Kestrel_C1_Viewmodel_Rigged_CANDIDATE.glb",
+      "bones": 3,
+      "mesh_nodes": 31,
+      "primitives": 31,
+      "vertices": 642,
+      "vertices_with_multiple_bone_weights": 0,
+      "animations": 4,
+      "channels": 4,
+      "keys": 12,
+      "result": "PASS"
+    },
+    {
+      "file": "WPN_Longview_DMR_Viewmodel_Rigged_CANDIDATE.glb",
+      "bones": 3,
+      "mesh_nodes": 31,
+      "primitives": 31,
+      "vertices": 642,
+      "vertices_with_multiple_bone_weights": 0,
+      "animations": 4,
+      "channels": 4,
+      "keys": 12,
+      "result": "PASS"
+    },
+    {
+      "file": "CHR_OperatorA_World_MobileV03_CANDIDATE.glb",
+      "bones": 32,
+      "mesh_nodes": 41,
+      "primitives": 41,
+      "vertices": 6820,
+      "vertices_with_multiple_bone_weights": 800,
+      "animations": 43,
+      "channels": 558,
+      "keys": 4655,
+      "result": "PASS"
+    },
+    {
+      "file": "CHR_OperatorA_FP_Arms_MobileV03_CANDIDATE.glb",
+      "bones": 17,
+      "mesh_nodes": 14,
+      "primitives": 14,
+      "vertices": 2234,
+      "vertices_with_multiple_bone_weights": 450,
+      "animations": 38,
+      "channels": 65,
+      "keys": 393,
+      "result": "PASS"
+    }
+  ],
+  "overall": "PASS",
+  "scope": "GLB skin structure, weights, inverse bind matrices and animation channels; not visual or runtime proof"
+}

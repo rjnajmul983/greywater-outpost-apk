@@ -1,0 +1,1533 @@
+{
+  "project": "GREYWATER OUTPOST",
+  "build": "Mobile v0.4.1",
+  "date": "2026-12-31",
+  "platform": "phone-only landscape touch browser/PWA",
+  "perspective": "first-person only",
+  "world_character": {
+    "file": "CHR_OperatorA_World_v04_Rigged_Candidate.glb",
+    "size_bytes": 7531392,
+    "size_mb": 7.182,
+    "mesh_nodes": 247,
+    "vertices": 40366,
+    "bones": 46,
+    "clips": 38,
+    "embedded_images": 33,
+    "image_mime_types": [
+      "image/jpeg",
+      "image/png"
+    ],
+    "multi_weight_summary": {
+      "total_vertices": 40366,
+      "vertices_with_multiple_bone_weights": 25746,
+      "multiple_weight_ratio": 0.6378
+    },
+    "clip_list": [
+      {
+        "name": "A_Idle_Combat_v04",
+        "duration_s": 2.0,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "A_Walk_RifleReady_v04",
+        "duration_s": 1.05,
+        "events": [],
+        "channels": 9
+      },
+      {
+        "name": "A_Jog_RifleReady_v04",
+        "duration_s": 0.82,
+        "events": [],
+        "channels": 9
+      },
+      {
+        "name": "A_Sprint_RifleReady_v04",
+        "duration_s": 0.68,
+        "events": [],
+        "channels": 9
+      },
+      {
+        "name": "A_Walk_Backpedal_v04",
+        "duration_s": 1.05,
+        "events": [],
+        "channels": 7
+      },
+      {
+        "name": "A_Walk_StrafeLeft_v04",
+        "duration_s": 1.0,
+        "events": [],
+        "channels": 8
+      },
+      {
+        "name": "A_Walk_StrafeRight_v04",
+        "duration_s": 1.0,
+        "events": [],
+        "channels": 8
+      },
+      {
+        "name": "A_Crouch_Walk_v04",
+        "duration_s": 1.0,
+        "events": [],
+        "channels": 8
+      },
+      {
+        "name": "A_Prone_Crawl_v04",
+        "duration_s": 1.2,
+        "events": [],
+        "channels": 8
+      },
+      {
+        "name": "A_Jump_Air_v04",
+        "duration_s": 0.55,
+        "events": [],
+        "channels": 7
+      },
+      {
+        "name": "A_Land_v04",
+        "duration_s": 0.42,
+        "events": [],
+        "channels": 7
+      },
+      {
+        "name": "A_Crouch_Exit_v04",
+        "duration_s": 0.55,
+        "events": [],
+        "channels": 6
+      },
+      {
+        "name": "A_Prone_Exit_v04",
+        "duration_s": 0.95,
+        "events": [],
+        "channels": 5
+      },
+      {
+        "name": "A_Sit_Exit_v04",
+        "duration_s": 0.8,
+        "events": [],
+        "channels": 8
+      },
+      {
+        "name": "A_Weapon_Switch_v04",
+        "duration_s": 0.72,
+        "events": [
+          {
+            "time": 0.252,
+            "name": "weapon_holster"
+          },
+          {
+            "time": 0.5184,
+            "name": "weapon_equip"
+          }
+        ],
+        "channels": 3
+      },
+      {
+        "name": "A_Hit_Back_v04",
+        "duration_s": 0.45,
+        "events": [],
+        "channels": 4
+      },
+      {
+        "name": "A_Crouch_Enter_v04",
+        "duration_s": 0.55,
+        "events": [],
+        "channels": 7
+      },
+      {
+        "name": "A_Crouch_Idle_v04",
+        "duration_s": 1.5,
+        "events": [],
+        "channels": 9
+      },
+      {
+        "name": "A_Prone_Enter_v04",
+        "duration_s": 0.9,
+        "events": [],
+        "channels": 7
+      },
+      {
+        "name": "A_Prone_Idle_v04",
+        "duration_s": 1.4,
+        "events": [],
+        "channels": 5
+      },
+      {
+        "name": "A_Sit_Enter_v04",
+        "duration_s": 0.8,
+        "events": [],
+        "channels": 7
+      },
+      {
+        "name": "A_Sit_Idle_v04",
+        "duration_s": 1.5,
+        "events": [],
+        "channels": 8
+      },
+      {
+        "name": "A_Fall_Forward_v04",
+        "duration_s": 0.85,
+        "events": [],
+        "channels": 7
+      },
+      {
+        "name": "A_Fall_Backward_v04",
+        "duration_s": 0.9,
+        "events": [],
+        "channels": 7
+      },
+      {
+        "name": "A_Fall_Left_v04",
+        "duration_s": 0.85,
+        "events": [],
+        "channels": 4
+      },
+      {
+        "name": "A_Fall_Right_v04",
+        "duration_s": 0.85,
+        "events": [],
+        "channels": 4
+      },
+      {
+        "name": "A_GetUp_Front_v04",
+        "duration_s": 1.25,
+        "events": [],
+        "channels": 7
+      },
+      {
+        "name": "A_GetUp_Back_v04",
+        "duration_s": 1.3,
+        "events": [],
+        "channels": 7
+      },
+      {
+        "name": "A_Aim_Rifle_v04",
+        "duration_s": 0.35,
+        "events": [],
+        "channels": 5
+      },
+      {
+        "name": "A_Fire_Recoil_v04",
+        "duration_s": 0.22,
+        "events": [
+          {
+            "time": 0.077,
+            "name": "muzzle_flash"
+          }
+        ],
+        "channels": 3
+      },
+      {
+        "name": "A_Reload_Tactical_v04",
+        "duration_s": 1.8,
+        "events": [
+          {
+            "time": 0.396,
+            "name": "mag_release"
+          },
+          {
+            "time": 1.0080000000000002,
+            "name": "mag_insert"
+          },
+          {
+            "time": 1.476,
+            "name": "bolt_release"
+          }
+        ],
+        "channels": 3
+      },
+      {
+        "name": "A_Reload_Empty_v04",
+        "duration_s": 2.15,
+        "events": [
+          {
+            "time": 0.43,
+            "name": "mag_release"
+          },
+          {
+            "time": 1.1179999999999999,
+            "name": "mag_insert"
+          },
+          {
+            "time": 1.677,
+            "name": "charging_handle"
+          }
+        ],
+        "channels": 3
+      },
+      {
+        "name": "A_Grenade_Throw_v04",
+        "duration_s": 1.15,
+        "events": [
+          {
+            "time": 0.322,
+            "name": "pin_pull"
+          },
+          {
+            "time": 0.6669999999999999,
+            "name": "projectile_release"
+          }
+        ],
+        "channels": 3
+      },
+      {
+        "name": "A_Jump_Land_v04",
+        "duration_s": 0.65,
+        "events": [],
+        "channels": 8
+      },
+      {
+        "name": "A_Hit_Front_v04",
+        "duration_s": 0.45,
+        "events": [],
+        "channels": 4
+      },
+      {
+        "name": "A_Hit_Left_v04",
+        "duration_s": 0.45,
+        "events": [],
+        "channels": 3
+      },
+      {
+        "name": "A_Heal_v04",
+        "duration_s": 1.5,
+        "events": [
+          {
+            "time": 0.63,
+            "name": "medical_apply"
+          }
+        ],
+        "channels": 3
+      },
+      {
+        "name": "A_Interact_v04",
+        "duration_s": 0.9,
+        "events": [
+          {
+            "time": 0.378,
+            "name": "interaction_contact"
+          }
+        ],
+        "channels": 2
+      }
+    ],
+    "asset_extras": {
+      "quality": "HIGH_DETAIL_PROCEDURAL_CANDIDATE \u2014 weighted glTF skin; not photoreal final art; requires Blender/Three.js validation"
+    }
+  },
+  "first_person_arms": {
+    "file": "CHR_OperatorA_FP_Arms_v04_Rigged_Candidate.glb",
+    "size_bytes": 1657396,
+    "size_mb": 1.581,
+    "mesh_nodes": 26,
+    "vertices": 4556,
+    "bones": 29,
+    "clips": 31,
+    "embedded_images": 9,
+    "image_mime_types": [
+      "image/jpeg",
+      "image/png"
+    ],
+    "multi_weight_summary": {
+      "total_vertices": 4556,
+      "vertices_with_multiple_bone_weights": 512,
+      "multiple_weight_ratio": 0.1124
+    },
+    "clip_list": [
+      {
+        "name": "FP_Idle_WeaponReady_v04",
+        "duration_s": 1.2,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_ADS_Enter_v04",
+        "duration_s": 0.32,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Fire_Recoil_v04",
+        "duration_s": 0.2,
+        "events": [
+          {
+            "time": 0.07700000000000001,
+            "name": "muzzle_flash"
+          }
+        ],
+        "channels": 2
+      },
+      {
+        "name": "FP_Reload_Tactical_v04",
+        "duration_s": 1.6,
+        "events": [
+          {
+            "time": 0.396,
+            "name": "mag_release"
+          },
+          {
+            "time": 1.008,
+            "name": "mag_insert"
+          },
+          {
+            "time": 1.476,
+            "name": "bolt_release"
+          }
+        ],
+        "channels": 3
+      },
+      {
+        "name": "FP_Reload_Empty_v04",
+        "duration_s": 1.9,
+        "events": [
+          {
+            "time": 0.43000002,
+            "name": "mag_release"
+          },
+          {
+            "time": 1.11800009,
+            "name": "mag_insert"
+          },
+          {
+            "time": 1.6770000399999998,
+            "name": "charging_handle"
+          }
+        ],
+        "channels": 2
+      },
+      {
+        "name": "FP_Grenade_Throw_v04",
+        "duration_s": 1.05,
+        "events": [
+          {
+            "time": 0.322000035,
+            "name": "pin_pull"
+          },
+          {
+            "time": 0.667000005,
+            "name": "projectile_release"
+          }
+        ],
+        "channels": 2
+      },
+      {
+        "name": "FP_Weapon_Switch_v04",
+        "duration_s": 0.65,
+        "events": [
+          {
+            "time": 0.251999995,
+            "name": "weapon_holster"
+          },
+          {
+            "time": 0.518000015,
+            "name": "weapon_equip"
+          }
+        ],
+        "channels": 2
+      },
+      {
+        "name": "FP_Walk_Sway_v04",
+        "duration_s": 1.05,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Backpedal_Sway_v04",
+        "duration_s": 1.05,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_StrafeLeft_Sway_v04",
+        "duration_s": 1.0,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_StrafeRight_Sway_v04",
+        "duration_s": 1.0,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Jog_Sway_v04",
+        "duration_s": 0.82,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Sprint_Sway_v04",
+        "duration_s": 0.68,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Crouch_Walk_v04",
+        "duration_s": 1.0,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Prone_Crawl_v04",
+        "duration_s": 1.2,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Jump_v04",
+        "duration_s": 0.55,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Fall_v04",
+        "duration_s": 0.85,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Land_v04",
+        "duration_s": 0.42,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Crouch_Enter_v04",
+        "duration_s": 0.55,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Crouch_Exit_v04",
+        "duration_s": 0.55,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Prone_Enter_v04",
+        "duration_s": 0.9,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Prone_Exit_v04",
+        "duration_s": 0.95,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Sit_Enter_v04",
+        "duration_s": 0.8,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Sit_Exit_v04",
+        "duration_s": 0.8,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_HitReact_v04",
+        "duration_s": 0.45,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_GetUp_v04",
+        "duration_s": 1.25,
+        "events": [],
+        "channels": 2
+      },
+      {
+        "name": "FP_Heal_v04",
+        "duration_s": 1.5,
+        "events": [
+          {
+            "time": 0.63,
+            "name": "heal_apply"
+          }
+        ],
+        "channels": 2
+      },
+      {
+        "name": "FP_Interact_v04",
+        "duration_s": 0.9,
+        "events": [
+          {
+            "time": 0.378,
+            "name": "interaction_contact"
+          }
+        ],
+        "channels": 2
+      },
+      {
+        "name": "FP_Rifle_Grip_v04",
+        "duration_s": 0.35,
+        "events": [],
+        "channels": 10
+      },
+      {
+        "name": "FP_Magazine_Manipulation_v04",
+        "duration_s": 1.15,
+        "events": [],
+        "channels": 9
+      },
+      {
+        "name": "FP_Charging_Handle_v04",
+        "duration_s": 0.55,
+        "events": [],
+        "channels": 5
+      }
+    ],
+    "asset_extras": {
+      "quality": "CANDIDATE \u2014 separate FP arms rig; requires weapon grip IK and actual runtime validation"
+    }
+  },
+  "weapon_viewmodels": [
+    {
+      "file": "WPN_Kestrel_C1_FP_Viewmodel_v04.glb",
+      "size_bytes": 1026204,
+      "size_mb": 0.979,
+      "mesh_nodes": 0,
+      "vertices": 0,
+      "bones": 0,
+      "clips": 0,
+      "embedded_images": 15,
+      "image_mime_types": [
+        "image/png"
+      ],
+      "multi_weight_summary": {
+        "total_vertices": 0,
+        "vertices_with_multiple_bone_weights": 0,
+        "multiple_weight_ratio": 0
+      },
+      "clip_list": [],
+      "asset_extras": {
+        "weaponViewmodelProfile": {
+          "coordinate_space": "weapon grip-centered local metres; muzzle points -Y; up +Z",
+          "uniform_scale_from_source": 0.32,
+          "source_grip_center": [
+            -0.23000000044703484,
+            0.0,
+            -0.41499999165534973
+          ],
+          "right_hand_grip_local": [
+            0,
+            0,
+            0
+          ],
+          "support_hand_grip_local": [
+            -0.09599999999999999,
+            -0.24960000014305117,
+            0.036799997329711925
+          ],
+          "muzzle_socket_local": [
+            3.291850596984021e-17,
+            -0.5376000001430511,
+            0.13119999732971194
+          ],
+          "optic_socket_local": [
+            5.290474181075923e-18,
+            -0.08640000014305116,
+            0.25119999732971193
+          ],
+          "magazine_socket_local": [
+            5.094530693212346e-18,
+            -0.08320000014305115,
+            -0.027200002670288076
+          ],
+          "forward_axis": [
+            0,
+            -1,
+            0
+          ],
+          "up_axis": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "file": "WPN_Longview_DMR_FP_Viewmodel_v04.glb",
+      "size_bytes": 1026204,
+      "size_mb": 0.979,
+      "mesh_nodes": 0,
+      "vertices": 0,
+      "bones": 0,
+      "clips": 0,
+      "embedded_images": 15,
+      "image_mime_types": [
+        "image/png"
+      ],
+      "multi_weight_summary": {
+        "total_vertices": 0,
+        "vertices_with_multiple_bone_weights": 0,
+        "multiple_weight_ratio": 0
+      },
+      "clip_list": [],
+      "asset_extras": {
+        "weaponViewmodelProfile": {
+          "coordinate_space": "weapon grip-centered local metres; muzzle points -Y; up +Z",
+          "uniform_scale_from_source": 0.32,
+          "source_grip_center": [
+            -0.23000000044703484,
+            0.0,
+            -0.41499999165534973
+          ],
+          "right_hand_grip_local": [
+            0,
+            0,
+            0
+          ],
+          "support_hand_grip_local": [
+            -0.09599999999999999,
+            -0.24960000014305117,
+            0.036799997329711925
+          ],
+          "muzzle_socket_local": [
+            3.291850596984021e-17,
+            -0.5376000001430511,
+            0.13119999732971194
+          ],
+          "optic_socket_local": [
+            5.290474181075923e-18,
+            -0.08640000014305116,
+            0.25119999732971193
+          ],
+          "magazine_socket_local": [
+            5.094530693212346e-18,
+            -0.08320000014305115,
+            -0.027200002670288076
+          ],
+          "forward_axis": [
+            0,
+            -1,
+            0
+          ],
+          "up_axis": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    }
+  ],
+  "cpu_skin_validation": [
+    {
+      "file": "CHR_OperatorA_World_v04_Rigged_Candidate.glb",
+      "bytes": 7531392,
+      "mesh_nodes": 247,
+      "vertices": 40366,
+      "bones": 46,
+      "clips": 38,
+      "bind_pose_max_error_m": 1.029444270462477e-07,
+      "max_weight_sum_error": 4.470348358154297e-08,
+      "roundtrip_meshes": 247,
+      "ground_contact_pass": true,
+      "clip_results": [
+        {
+          "name": "A_Idle_Combat_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.005,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Walk_RifleReady_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.2034,
+          "min_z_m": 0.0353,
+          "max_abs_coordinate_m": 2.0681
+        },
+        {
+          "name": "A_Jog_RifleReady_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.3283,
+          "min_z_m": 0.0748,
+          "max_abs_coordinate_m": 2.0666
+        },
+        {
+          "name": "A_Sprint_RifleReady_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.4261,
+          "min_z_m": 0.1267,
+          "max_abs_coordinate_m": 2.0585
+        },
+        {
+          "name": "A_Walk_Backpedal_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.1986,
+          "min_z_m": 0.0324,
+          "max_abs_coordinate_m": 2.0681
+        },
+        {
+          "name": "A_Walk_StrafeLeft_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.1828,
+          "min_z_m": 0.002,
+          "max_abs_coordinate_m": 2.078
+        },
+        {
+          "name": "A_Walk_StrafeRight_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.1828,
+          "min_z_m": 0.002,
+          "max_abs_coordinate_m": 2.078
+        },
+        {
+          "name": "A_Crouch_Walk_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.2729,
+          "min_z_m": 0.0367,
+          "max_abs_coordinate_m": 2.0632
+        },
+        {
+          "name": "A_Prone_Crawl_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 1.8618,
+          "min_z_m": 0.0123,
+          "max_abs_coordinate_m": 1.0847
+        },
+        {
+          "name": "A_Jump_Air_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.3896,
+          "min_z_m": 0.0131,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Land_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.3394,
+          "min_z_m": 0.0113,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Crouch_Exit_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.2373,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Prone_Exit_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 1.8618,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Sit_Exit_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.6011,
+          "min_z_m": 0.0088,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Weapon_Switch_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.1601,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Hit_Back_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.2525,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Crouch_Enter_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.2373,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Crouch_Idle_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.2254,
+          "min_z_m": 0.0644,
+          "max_abs_coordinate_m": 2.0721
+        },
+        {
+          "name": "A_Prone_Enter_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 1.8618,
+          "min_z_m": 0.0102,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Prone_Idle_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 1.9229,
+          "min_z_m": 0.0036,
+          "max_abs_coordinate_m": 1.085
+        },
+        {
+          "name": "A_Sit_Enter_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.5269,
+          "min_z_m": 0.0009,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Sit_Idle_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.6021,
+          "min_z_m": 0.0068,
+          "max_abs_coordinate_m": 1.8361
+        },
+        {
+          "name": "A_Fall_Forward_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 1.9021,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Fall_Backward_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 1.8534,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Fall_Left_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 1.7729,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Fall_Right_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 1.7729,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_GetUp_Front_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 1.8433,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_GetUp_Back_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 1.7884,
+          "min_z_m": 0.0042,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Aim_Rifle_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.399,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Fire_Recoil_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.0449,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Reload_Tactical_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.2179,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Reload_Empty_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.2322,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Grenade_Throw_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.7636,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Jump_Land_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.4108,
+          "min_z_m": 0.0315,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Hit_Front_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.2952,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Hit_Left_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.3313,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        },
+        {
+          "name": "A_Heal_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.1061,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.069
+        },
+        {
+          "name": "A_Interact_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.3053,
+          "min_z_m": 0.0125,
+          "max_abs_coordinate_m": 2.068
+        }
+      ],
+      "status": "STRUCTURAL + CPU SKIN + GROUND CONTACT PASS; NOT VISUAL RUNTIME PASS"
+    },
+    {
+      "file": "CHR_OperatorA_FP_Arms_v04_Rigged_Candidate.glb",
+      "bytes": 1657396,
+      "mesh_nodes": 26,
+      "vertices": 4556,
+      "bones": 29,
+      "clips": 31,
+      "bind_pose_max_error_m": 5.311175318369731e-08,
+      "max_weight_sum_error": 2.9802322387695312e-08,
+      "roundtrip_meshes": 26,
+      "ground_contact_pass": true,
+      "clip_results": [
+        {
+          "name": "FP_Idle_WeaponReady_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.0139,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0815
+        },
+        {
+          "name": "FP_ADS_Enter_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.0806,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0924
+        },
+        {
+          "name": "FP_Fire_Recoil_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.065,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0785
+        },
+        {
+          "name": "FP_Reload_Tactical_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.2935,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.1145
+        },
+        {
+          "name": "FP_Reload_Empty_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.5907,
+          "min_z_m": -0.6453,
+          "max_abs_coordinate_m": 1.0785
+        },
+        {
+          "name": "FP_Grenade_Throw_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.6444,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0785
+        },
+        {
+          "name": "FP_Weapon_Switch_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.2187,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.1337
+        },
+        {
+          "name": "FP_Walk_Sway_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.0259,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0877
+        },
+        {
+          "name": "FP_Backpedal_Sway_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.0251,
+          "min_z_m": -0.493,
+          "max_abs_coordinate_m": 1.0785
+        },
+        {
+          "name": "FP_StrafeLeft_Sway_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.0322,
+          "min_z_m": -0.493,
+          "max_abs_coordinate_m": 1.091
+        },
+        {
+          "name": "FP_StrafeRight_Sway_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.032,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0785
+        },
+        {
+          "name": "FP_Jog_Sway_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.0399,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0918
+        },
+        {
+          "name": "FP_Sprint_Sway_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.064,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0987
+        },
+        {
+          "name": "FP_Crouch_Walk_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.0283,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0896
+        },
+        {
+          "name": "FP_Prone_Crawl_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.116,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.1112
+        },
+        {
+          "name": "FP_Jump_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.0964,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.1062
+        },
+        {
+          "name": "FP_Fall_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.3333,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.1374
+        },
+        {
+          "name": "FP_Land_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.0865,
+          "min_z_m": -0.495,
+          "max_abs_coordinate_m": 1.0785
+        },
+        {
+          "name": "FP_Crouch_Enter_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.0399,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0918
+        },
+        {
+          "name": "FP_Crouch_Exit_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.0402,
+          "min_z_m": -0.4937,
+          "max_abs_coordinate_m": 1.0785
+        },
+        {
+          "name": "FP_Prone_Enter_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.1743,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.1235
+        },
+        {
+          "name": "FP_Prone_Exit_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.116,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.1112
+        },
+        {
+          "name": "FP_Sit_Enter_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.0942,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.1036
+        },
+        {
+          "name": "FP_Sit_Exit_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.0951,
+          "min_z_m": -0.4956,
+          "max_abs_coordinate_m": 1.0785
+        },
+        {
+          "name": "FP_HitReact_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.1498,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0785
+        },
+        {
+          "name": "FP_GetUp_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.1034,
+          "min_z_m": -0.4956,
+          "max_abs_coordinate_m": 1.1062
+        },
+        {
+          "name": "FP_Heal_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.4589,
+          "min_z_m": -0.5019,
+          "max_abs_coordinate_m": 1.0821
+        },
+        {
+          "name": "FP_Interact_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.3382,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0785
+        },
+        {
+          "name": "FP_Rifle_Grip_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.044,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0785
+        },
+        {
+          "name": "FP_Magazine_Manipulation_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.1696,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0898
+        },
+        {
+          "name": "FP_Charging_Handle_v04",
+          "samples": 3,
+          "max_vertex_displacement_m": 0.1037,
+          "min_z_m": -0.4922,
+          "max_abs_coordinate_m": 1.0785
+        }
+      ],
+      "status": "STRUCTURAL + CPU SKIN + GROUND CONTACT PASS; NOT VISUAL RUNTIME PASS"
+    }
+  ],
+  "weapon_grip_validation": [
+    {
+      "weapon": "WPN_Kestrel_C1_FP_Viewmodel_v04.glb",
+      "right_hand_socket_world": [
+        0.17,
+        -0.72,
+        -0.07
+      ],
+      "support_hand_target_world": [
+        0.07400000000000002,
+        -0.9696000001430511,
+        -0.03320000267028808
+      ],
+      "left_hand_bind_world": [
+        0.074,
+        -0.97,
+        -0.033
+      ],
+      "support_hand_alignment_error_m": 0.0004472146617469583,
+      "upper_arm_length_m": 0.3518522417151836,
+      "forearm_length_m": 0.42563482000419095,
+      "target_distance_m": 0.7752253858583592,
+      "arm_reachable": true,
+      "status": "PASS"
+    },
+    {
+      "weapon": "WPN_Longview_DMR_FP_Viewmodel_v04.glb",
+      "right_hand_socket_world": [
+        0.17,
+        -0.72,
+        -0.07
+      ],
+      "support_hand_target_world": [
+        0.07400000000000002,
+        -0.9696000001430511,
+        -0.03320000267028808
+      ],
+      "left_hand_bind_world": [
+        0.074,
+        -0.97,
+        -0.033
+      ],
+      "support_hand_alignment_error_m": 0.0004472146617469583,
+      "upper_arm_length_m": 0.3518522417151836,
+      "forearm_length_m": 0.42563482000419095,
+      "target_distance_m": 0.7752253858583592,
+      "arm_reachable": true,
+      "status": "PASS"
+    }
+  ],
+  "clip_alias_validation": {
+    "world_aliases": 36,
+    "fp_aliases": 36,
+    "missing_targets": [],
+    "result": "PASS"
+  },
+  "texture_files": [
+    {
+      "file": "assets/textures/v04_boot_leather_basecolor.jpg",
+      "size_bytes": 182486
+    },
+    {
+      "file": "assets/textures/v04_boot_leather_basecolor.png",
+      "size_bytes": 969058
+    },
+    {
+      "file": "assets/textures/v04_boot_leather_metalrough.png",
+      "size_bytes": 4547
+    },
+    {
+      "file": "assets/textures/v04_boot_leather_normal.jpg",
+      "size_bytes": 249506
+    },
+    {
+      "file": "assets/textures/v04_boot_leather_normal.png",
+      "size_bytes": 1692248
+    },
+    {
+      "file": "assets/textures/v04_brushed_steel_basecolor.jpg",
+      "size_bytes": 235556
+    },
+    {
+      "file": "assets/textures/v04_brushed_steel_basecolor.png",
+      "size_bytes": 1032685
+    },
+    {
+      "file": "assets/textures/v04_brushed_steel_metalrough.png",
+      "size_bytes": 4547
+    },
+    {
+      "file": "assets/textures/v04_brushed_steel_normal.jpg",
+      "size_bytes": 367107
+    },
+    {
+      "file": "assets/textures/v04_brushed_steel_normal.png",
+      "size_bytes": 1821698
+    },
+    {
+      "file": "assets/textures/v04_canvas_coyote_basecolor.jpg",
+      "size_bytes": 195159
+    },
+    {
+      "file": "assets/textures/v04_canvas_coyote_basecolor.png",
+      "size_bytes": 977428
+    },
+    {
+      "file": "assets/textures/v04_canvas_coyote_metalrough.png",
+      "size_bytes": 4545
+    },
+    {
+      "file": "assets/textures/v04_canvas_coyote_normal.jpg",
+      "size_bytes": 297846
+    },
+    {
+      "file": "assets/textures/v04_canvas_coyote_normal.png",
+      "size_bytes": 1718526
+    },
+    {
+      "file": "assets/textures/v04_coated_steel_basecolor.jpg",
+      "size_bytes": 235615
+    },
+    {
+      "file": "assets/textures/v04_coated_steel_basecolor.png",
+      "size_bytes": 1032430
+    },
+    {
+      "file": "assets/textures/v04_coated_steel_metalrough.png",
+      "size_bytes": 4546
+    },
+    {
+      "file": "assets/textures/v04_coated_steel_normal.jpg",
+      "size_bytes": 366975
+    },
+    {
+      "file": "assets/textures/v04_coated_steel_normal.png",
+      "size_bytes": 1821621
+    },
+    {
+      "file": "assets/textures/v04_optic_glass_basecolor.jpg",
+      "size_bytes": 182232
+    },
+    {
+      "file": "assets/textures/v04_optic_glass_basecolor.png",
+      "size_bytes": 969730
+    },
+    {
+      "file": "assets/textures/v04_optic_glass_metalrough.png",
+      "size_bytes": 4547
+    },
+    {
+      "file": "assets/textures/v04_optic_glass_normal.jpg",
+      "size_bytes": 248963
+    },
+    {
+      "file": "assets/textures/v04_optic_glass_normal.png",
+      "size_bytes": 1692188
+    },
+    {
+      "file": "assets/textures/v04_patch_muted_basecolor.jpg",
+      "size_bytes": 195177
+    },
+    {
+      "file": "assets/textures/v04_patch_muted_basecolor.png",
+      "size_bytes": 977382
+    },
+    {
+      "file": "assets/textures/v04_patch_muted_metalrough.png",
+      "size_bytes": 4545
+    },
+    {
+      "file": "assets/textures/v04_patch_muted_normal.jpg",
+      "size_bytes": 298206
+    },
+    {
+      "file": "assets/textures/v04_patch_muted_normal.png",
+      "size_bytes": 1718368
+    },
+    {
+      "file": "assets/textures/v04_plate_carrier_basecolor.jpg",
+      "size_bytes": 195525
+    },
+    {
+      "file": "assets/textures/v04_plate_carrier_basecolor.png",
+      "size_bytes": 975931
+    },
+    {
+      "file": "assets/textures/v04_plate_carrier_metalrough.png",
+      "size_bytes": 4545
+    },
+    {
+      "file": "assets/textures/v04_plate_carrier_normal.jpg",
+      "size_bytes": 298521
+    },
+    {
+      "file": "assets/textures/v04_plate_carrier_normal.png",
+      "size_bytes": 1718846
+    },
+    {
+      "file": "assets/textures/v04_polymer_graphite_basecolor.jpg",
+      "size_bytes": 182365
+    },
+    {
+      "file": "assets/textures/v04_polymer_graphite_basecolor.png",
+      "size_bytes": 968892
+    },
+    {
+      "file": "assets/textures/v04_polymer_graphite_metalrough.png",
+      "size_bytes": 4546
+    },
+    {
+      "file": "assets/textures/v04_polymer_graphite_normal.jpg",
+      "size_bytes": 249208
+    },
+    {
+      "file": "assets/textures/v04_polymer_graphite_normal.png",
+      "size_bytes": 1692115
+    },
+    {
+      "file": "assets/textures/v04_rubber_black_basecolor.jpg",
+      "size_bytes": 182217
+    },
+    {
+      "file": "assets/textures/v04_rubber_black_basecolor.png",
+      "size_bytes": 967446
+    },
+    {
+      "file": "assets/textures/v04_rubber_black_metalrough.png",
+      "size_bytes": 4545
+    },
+    {
+      "file": "assets/textures/v04_rubber_black_normal.jpg",
+      "size_bytes": 248852
+    },
+    {
+      "file": "assets/textures/v04_rubber_black_normal.png",
+      "size_bytes": 1691306
+    },
+    {
+      "file": "assets/textures/v04_skin_warm_basecolor.jpg",
+      "size_bytes": 202276
+    },
+    {
+      "file": "assets/textures/v04_skin_warm_basecolor.png",
+      "size_bytes": 1005221
+    },
+    {
+      "file": "assets/textures/v04_skin_warm_metalrough.png",
+      "size_bytes": 4545
+    },
+    {
+      "file": "assets/textures/v04_skin_warm_normal.jpg",
+      "size_bytes": 303053
+    },
+    {
+      "file": "assets/textures/v04_skin_warm_normal.png",
+      "size_bytes": 1762160
+    },
+    {
+      "file": "assets/textures/v04_trouser_olive_basecolor.jpg",
+      "size_bytes": 195412
+    },
+    {
+      "file": "assets/textures/v04_trouser_olive_basecolor.png",
+      "size_bytes": 977302
+    },
+    {
+      "file": "assets/textures/v04_trouser_olive_metalrough.png",
+      "size_bytes": 4545
+    },
+    {
+      "file": "assets/textures/v04_trouser_olive_normal.jpg",
+      "size_bytes": 298313
+    },
+    {
+      "file": "assets/textures/v04_trouser_olive_normal.png",
+      "size_bytes": 1718702
+    },
+    {
+      "file": "assets/textures/v04_uniform_olive_basecolor.jpg",
+      "size_bytes": 195149
+    },
+    {
+      "file": "assets/textures/v04_uniform_olive_basecolor.png",
+      "size_bytes": 976672
+    },
+    {
+      "file": "assets/textures/v04_uniform_olive_metalrough.png",
+      "size_bytes": 4545
+    },
+    {
+      "file": "assets/textures/v04_uniform_olive_normal.jpg",
+      "size_bytes": 298004
+    },
+    {
+      "file": "assets/textures/v04_uniform_olive_normal.png",
+      "size_bytes": 1718233
+    }
+  ],
+  "phase3_gate": "FAIL \u2014 procedural candidate only; not photoreal; no Blender/Three.js runtime or physical-phone validation"
+}

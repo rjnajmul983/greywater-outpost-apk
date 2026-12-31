@@ -1,0 +1,41 @@
+{
+  "project": "GREYWATER OUTPOST",
+  "build": "Mobile v0.4.3",
+  "platform": "mobile phones only; landscape; touch-first; first-person gameplay only",
+  "phase_3_gate": "OPEN / FAIL",
+  "primary_candidate": {
+    "path": "assets/models/CHR_OperatorA_World_v043_Surface_Rigged_Candidate.glb",
+    "bytes": 16813180,
+    "mesh_nodes": 275,
+    "vertices": 96976,
+    "bones": 46,
+    "animation_clips": 38
+  },
+  "material_update": {
+    "material_families": 10,
+    "new_texture_images": 30,
+    "base_color": "1024x1024 JPEG",
+    "normal": "1024x1024 PNG",
+    "packed_orm": "512x512 PNG; R=AO, G=roughness, B=metallic"
+  },
+  "preservation": {
+    "nodes_unchanged": true,
+    "meshes_unchanged": true,
+    "skins_unchanged": true,
+    "animations_unchanged": true,
+    "original_binary_prefix_unchanged": true
+  },
+  "tests": {
+    "node_animation_and_ik": "31/31 PASS",
+    "project_glb_integrity": "40/40 PASS",
+    "project_texture_integrity": "150/150 PASS",
+    "surface_material_contract": "10/10 full PBR material families PASS",
+    "new_texture_files": "30/30 valid",
+    "world_cpu_skin": "PASS",
+    "world_ground_contact": "PASS",
+    "live_threejs_pbr": "NOT TESTED",
+    "physical_phone": "NOT TESTED",
+    "fps": "NOT MEASURED"
+  },
+  "honesty_note": "Procedural PBR material candidate only. Character remains visibly procedural/stylized, not photoreal. No playable game is delivered by this update."
+}

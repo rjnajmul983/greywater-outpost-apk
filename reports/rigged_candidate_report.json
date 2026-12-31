@@ -1,0 +1,70 @@
+[
+  {
+    "source": "CHR_OperatorA_World_Prototype.glb",
+    "output": "CHR_OperatorA_World_Rigged_CANDIDATE.glb",
+    "mesh_nodes": 45,
+    "bones": 32,
+    "animations": [
+      "A_Idle_Blockout",
+      "A_Walk_Blockout",
+      "A_Run_Blockout",
+      "A_Aim_Blockout",
+      "A_Fire_Blockout",
+      "A_Reload_Blockout",
+      "A_Grenade_Throw_Blockout"
+    ],
+    "bytes": 1388756,
+    "roundtrip_meshes": 45,
+    "skin_count": 1,
+    "status": "CANDIDATE \u2014 rigid weights, not production rig"
+  },
+  {
+    "source": "CHR_OperatorA_FP_Arms_Prototype.glb",
+    "output": "CHR_OperatorA_FP_Arms_Rigged_CANDIDATE.glb",
+    "mesh_nodes": 16,
+    "bones": 17,
+    "animations": [
+      "FP_Idle_Blockout",
+      "FP_ADS_Enter_Blockout",
+      "FP_Fire_Recoil_Blockout",
+      "FP_Reload_Blockout",
+      "FP_Grenade_Throw_Blockout"
+    ],
+    "bytes": 442084,
+    "roundtrip_meshes": 16,
+    "skin_count": 1,
+    "status": "CANDIDATE \u2014 rigid weights, not production rig"
+  },
+  {
+    "source": "WPN_Kestrel_C1_Prototype.glb",
+    "output": "WPN_Kestrel_C1_Viewmodel_Rigged_CANDIDATE.glb",
+    "mesh_nodes": 31,
+    "bones": 3,
+    "animations": [
+      "Weapon_Idle_Blockout",
+      "Weapon_Fire_Recoil_Blockout",
+      "Weapon_ADS_Blockout",
+      "Weapon_Reload_Blockout"
+    ],
+    "bytes": 1052916,
+    "roundtrip_meshes": 31,
+    "skin_count": 1,
+    "status": "CANDIDATE \u2014 rigid weights, not production rig"
+  },
+  {
+    "source": "WPN_Longview_DMR_Prototype.glb",
+    "output": "WPN_Longview_DMR_Viewmodel_Rigged_CANDIDATE.glb",
+    "mesh_nodes": 31,
+    "bones": 3,
+    "animations": [
+      "Weapon_Idle_Blockout",
+      "Weapon_Fire_Recoil_Blockout",
+      "Weapon_ADS_Blockout",
+      "Weapon_Reload_Blockout"
+    ],
+    "bytes": 1052916,
+    "roundtrip_meshes": 31,
+    "skin_count": 1,
+    "status": "CANDIDATE \u2014 rigid weights, not production rig"
+  }
+]

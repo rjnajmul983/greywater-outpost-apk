@@ -1,0 +1,20 @@
+
+> validate:secondary-motion
+> node tests/js/validate_secondary_motion_glb.mjs
+
+{
+  "asset": "CHR_OperatorA_World_v043_Surface_Rigged_Candidate.glb",
+  "nodes": 413,
+  "animationClips": 38,
+  "secondaryMotionTargets": 37,
+  "targetNodesFound": 37,
+  "animationTrackConflicts": 0,
+  "groups": {
+    "backpack": 3,
+    "straps": 8,
+    "pouches": 7,
+    "flaps": 14,
+    "magazineFlaps": 5
+  },
+  "result": "PASS"
+}

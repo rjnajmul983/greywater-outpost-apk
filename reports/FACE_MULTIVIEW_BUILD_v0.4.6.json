@@ -1,0 +1,61 @@
+{
+  "build": "v0.4.6",
+  "source": "CHR_OperatorA_World_v042_Refined_Source.glb",
+  "output": "CHR_OperatorA_World_v046_Multiview_Face_Source.glb",
+  "bytes": 10620276,
+  "head_vertices": 97538,
+  "head_triangles": 195072,
+  "uv_min": [
+    0.0,
+    0.0
+  ],
+  "uv_max": [
+    0.9999999999999998,
+    0.9999810275287079
+  ],
+  "atlas_regions": [
+    {
+      "name": "front",
+      "x": 0,
+      "y": 0,
+      "size": [
+        512,
+        1024
+      ]
+    },
+    {
+      "name": "left_profile",
+      "x": 512,
+      "y": 0,
+      "size": [
+        512,
+        1024
+      ]
+    },
+    {
+      "name": "back",
+      "x": 0,
+      "y": 1024,
+      "size": [
+        512,
+        1024
+      ]
+    },
+    {
+      "name": "right_profile",
+      "x": 512,
+      "y": 1024,
+      "size": [
+        512,
+        1024
+      ]
+    }
+  ],
+  "maps": [
+    "v046_face_multiview_albedo_2048.jpg",
+    "v046_face_multiview_micro_normal.png",
+    "v046_face_multiview_orm.png"
+  ],
+  "reference": "a_hyper_realistic_studio_composite_portrait_sheet.png",
+  "quality_gate": "PROCEDURAL MULTI-VIEW UV CANDIDATE; NOT PHOTOREAL; REQUIRES LIVE PBR AND ARTIST SCULPT REVIEW"
+}

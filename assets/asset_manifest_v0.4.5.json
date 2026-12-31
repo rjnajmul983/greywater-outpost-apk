@@ -1,0 +1,31 @@
+{
+  "build": "v0.4.5",
+  "assets": [
+    {
+      "name": "Operator A world face candidate",
+      "file": "assets/models/CHR_OperatorA_World_v045_Face_Surface_Rigged_Candidate.glb",
+      "bones": 46,
+      "clips": 38,
+      "head_vertices": 54722,
+      "head_triangles": 109440,
+      "status": "candidate; not photoreal pass"
+    },
+    {
+      "name": "Operator A FP arms",
+      "file": "assets/models/CHR_OperatorA_FP_Arms_Rigged_Candidate.glb",
+      "bones": 29,
+      "clips": 31,
+      "status": "previous candidate retained"
+    },
+    {
+      "name": "Kestrel C1 FP viewmodel",
+      "file": "assets/models/WPN_Kestrel_C1_FP_Viewmodel_v04.glb",
+      "status": "prototype candidate"
+    },
+    {
+      "name": "Longview DMR FP viewmodel",
+      "file": "assets/models/WPN_Longview_DMR_FP_Viewmodel_v04.glb",
+      "status": "prototype candidate"
+    }
+  ]
+}

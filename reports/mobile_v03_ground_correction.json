@@ -1,0 +1,122 @@
+[
+  {
+    "clip": "World_Walk_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_Jog_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_Sprint_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_CrouchWalk_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_Backpedal_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_StrafeLeft_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_StrafeRight_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_CrouchEnter_Candidate",
+    "max_lift_m": 0.0001
+  },
+  {
+    "clip": "World_CrouchExit_Candidate",
+    "max_lift_m": 0.0001
+  },
+  {
+    "clip": "World_ProneEnter_Candidate",
+    "max_lift_m": 0.0001
+  },
+  {
+    "clip": "World_ProneIdle_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_ProneCrawl_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_ProneExit_Candidate",
+    "max_lift_m": 0.0002
+  },
+  {
+    "clip": "World_SitEnter_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_SitExit_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_Jump_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_Land_Candidate",
+    "max_lift_m": 0.0003
+  },
+  {
+    "clip": "World_Stumble_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_Fall_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_GetUp_Candidate",
+    "max_lift_m": 0.0001
+  },
+  {
+    "clip": "World_HitReact_Candidate",
+    "max_lift_m": 0.0
+  },
+  {
+    "clip": "World_FallForward_Candidate",
+    "max_lift_m": 0.0002
+  },
+  {
+    "clip": "World_FallBackward_Candidate",
+    "max_lift_m": 0.0004
+  },
+  {
+    "clip": "World_GetUpFront_Candidate",
+    "max_lift_m": 0.0004
+  },
+  {
+    "clip": "World_GetUpBack_Candidate",
+    "max_lift_m": 0.0001
+  },
+  {
+    "clip": "World_StumbleBackward_Candidate",
+    "max_lift_m": 0.0002
+  },
+  {
+    "clip": "World_FallLeft_Candidate",
+    "max_lift_m": 0.3179
+  },
+  {
+    "clip": "World_FallRight_Candidate",
+    "max_lift_m": 0.3179
+  },
+  {
+    "clip": "World_StumbleLeft_Candidate",
+    "max_lift_m": 0.065
+  },
+  {
+    "clip": "World_StumbleRight_Candidate",
+    "max_lift_m": 0.065
+  }
+]

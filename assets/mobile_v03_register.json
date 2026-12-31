@@ -1,0 +1,22 @@
+[
+  {
+    "path": "assets/models/CHR_OperatorA_World_MobileV03_CANDIDATE.glb",
+    "sha256": "08c7da3c5984105d78dc65536c89e96be63276de3f4bcab74b9cd8f910967926",
+    "status": "engineering candidate"
+  },
+  {
+    "path": "assets/models/CHR_OperatorA_FP_Arms_MobileV03_CANDIDATE.glb",
+    "sha256": "d7567522ef9043f9c1d60a9f0a66aa542c9a6830c43c621c698e930c95b29c50",
+    "status": "engineering candidate"
+  },
+  {
+    "path": "assets/references/Operator_A_primary_concept.png",
+    "sha256": "cd821fdc945faf1a720eebc68d64eeaa6cf7290514b82d586198a0afa7635b97",
+    "status": "concept only"
+  },
+  {
+    "path": "assets/references/Operator_A_secondary_concept.png",
+    "sha256": "4b66334ab47351e110bec648557a4285806cbde7abff11b37ca9a4c2131e8faf",
+    "status": "concept only"
+  }
+]

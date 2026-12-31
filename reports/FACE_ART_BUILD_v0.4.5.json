@@ -1,0 +1,18 @@
+{
+  "build": "GREYWATER OUTPOST Mobile v0.4.5 face art",
+  "source": "CHR_OperatorA_World_v042_Refined_Source.glb",
+  "output": "CHR_OperatorA_World_v045_Face_Source.glb",
+  "geometry_count": 251,
+  "vertices": 131648,
+  "faces": 260004,
+  "new_face_components": [
+    "Head_Sculpt_v045_ReferenceDerived"
+  ],
+  "face_texture_maps": [
+    "v045_face_reference_albedo_2048.jpg",
+    "v045_face_micro_normal_2048.png",
+    "v045_face_orm_2048.png"
+  ],
+  "reference": "a_hyper_realistic_studio_composite_portrait_sheet.png",
+  "status": "FACE_DETAIL_SOURCE_CANDIDATE; NEEDS RIGGING, LIVE RUNTIME AND ARTIST VISUAL REVIEW; NOT PHOTOREAL PASS"
+}

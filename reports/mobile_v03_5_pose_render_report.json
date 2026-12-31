@@ -1,0 +1,135 @@
+[
+  {
+    "asset": "World",
+    "clip": "World_FallForward_Candidate",
+    "sample_time": 0.492,
+    "views": [
+      "side",
+      "front"
+    ],
+    "render": "CPU skin-evaluated GLB candidate; not gameplay"
+  },
+  {
+    "asset": "World",
+    "clip": "World_FallBackward_Candidate",
+    "sample_time": 0.492,
+    "views": [
+      "side",
+      "front"
+    ],
+    "render": "CPU skin-evaluated GLB candidate; not gameplay"
+  },
+  {
+    "asset": "World",
+    "clip": "World_FallLeft_Candidate",
+    "sample_time": 0.492,
+    "views": [
+      "side",
+      "front"
+    ],
+    "render": "CPU skin-evaluated GLB candidate; not gameplay"
+  },
+  {
+    "asset": "World",
+    "clip": "World_FallRight_Candidate",
+    "sample_time": 0.492,
+    "views": [
+      "side",
+      "front"
+    ],
+    "render": "CPU skin-evaluated GLB candidate; not gameplay"
+  },
+  {
+    "asset": "World",
+    "clip": "World_GetUpFront_Candidate",
+    "sample_time": 0.708,
+    "views": [
+      "side",
+      "front"
+    ],
+    "render": "CPU skin-evaluated GLB candidate; not gameplay"
+  },
+  {
+    "asset": "World",
+    "clip": "World_GetUpBack_Candidate",
+    "sample_time": 0.732,
+    "views": [
+      "side",
+      "front"
+    ],
+    "render": "CPU skin-evaluated GLB candidate; not gameplay"
+  },
+  {
+    "asset": "World",
+    "clip": "World_ReloadEmpty_Candidate",
+    "sample_time": 1.29,
+    "views": [
+      "side",
+      "front"
+    ],
+    "render": "CPU skin-evaluated GLB candidate; not gameplay"
+  },
+  {
+    "asset": "FP_Arms",
+    "clip": "FP_FallForward_Candidate",
+    "sample_time": 0.492,
+    "views": [
+      "side"
+    ],
+    "render": "CPU skin-evaluated GLB candidate; not gameplay"
+  },
+  {
+    "asset": "FP_Arms",
+    "clip": "FP_FallBackward_Candidate",
+    "sample_time": 0.492,
+    "views": [
+      "side"
+    ],
+    "render": "CPU skin-evaluated GLB candidate; not gameplay"
+  },
+  {
+    "asset": "FP_Arms",
+    "clip": "FP_FallLeft_Candidate",
+    "sample_time": 0.492,
+    "views": [
+      "side"
+    ],
+    "render": "CPU skin-evaluated GLB candidate; not gameplay"
+  },
+  {
+    "asset": "FP_Arms",
+    "clip": "FP_FallRight_Candidate",
+    "sample_time": 0.492,
+    "views": [
+      "side"
+    ],
+    "render": "CPU skin-evaluated GLB candidate; not gameplay"
+  },
+  {
+    "asset": "FP_Arms",
+    "clip": "FP_GetUpFront_Candidate",
+    "sample_time": 0.732,
+    "views": [
+      "side"
+    ],
+    "render": "CPU skin-evaluated GLB candidate; not gameplay"
+  },
+  {
+    "asset": "FP_Arms",
+    "clip": "FP_GetUpBack_Candidate",
+    "sample_time": 0.732,
+    "views": [
+      "side"
+    ],
+    "render": "CPU skin-evaluated GLB candidate; not gameplay"
+  },
+  {
+    "asset": "FP_Arms",
+    "clip": "FP_ReloadEmpty_Candidate",
+    "sample_time": 1.29,
+    "views": [
+      "side"
+    ],
+    "render": "CPU skin-evaluated GLB candidate; not gameplay"
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "file": "WPN_Kestrel_C1_FP_Viewmodel_v04.glb",
+    "bytes": 1026204,
+    "mesh_count": 31,
+    "sockets": {
+      "coordinate_space": "weapon grip-centered local metres; muzzle points -Y; up +Z",
+      "uniform_scale_from_source": 0.32,
+      "source_grip_center": [
+        -0.23000000044703484,
+        0.0,
+        -0.41499999165534973
+      ],
+      "right_hand_grip_local": [
+        0,
+        0,
+        0
+      ],
+      "support_hand_grip_local": [
+        -0.09599999999999999,
+        -0.24960000014305117,
+        0.036799997329711925
+      ],
+      "muzzle_socket_local": [
+        3.291850596984021e-17,
+        -0.5376000001430511,
+        0.13119999732971194
+      ],
+      "optic_socket_local": [
+        5.290474181075923e-18,
+        -0.08640000014305116,
+        0.25119999732971193
+      ],
+      "magazine_socket_local": [
+        5.094530693212346e-18,
+        -0.08320000014305115,
+        -0.027200002670288076
+      ],
+      "forward_axis": [
+        0,
+        -1,
+        0
+      ],
+      "up_axis": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "file": "WPN_Longview_DMR_FP_Viewmodel_v04.glb",
+    "bytes": 1026204,
+    "mesh_count": 31,
+    "sockets": {
+      "coordinate_space": "weapon grip-centered local metres; muzzle points -Y; up +Z",
+      "uniform_scale_from_source": 0.32,
+      "source_grip_center": [
+        -0.23000000044703484,
+        0.0,
+        -0.41499999165534973
+      ],
+      "right_hand_grip_local": [
+        0,
+        0,
+        0
+      ],
+      "support_hand_grip_local": [
+        -0.09599999999999999,
+        -0.24960000014305117,
+        0.036799997329711925
+      ],
+      "muzzle_socket_local": [
+        3.291850596984021e-17,
+        -0.5376000001430511,
+        0.13119999732971194
+      ],
+      "optic_socket_local": [
+        5.290474181075923e-18,
+        -0.08640000014305116,
+        0.25119999732971193
+      ],
+      "magazine_socket_local": [
+        5.094530693212346e-18,
+        -0.08320000014305115,
+        -0.027200002670288076
+      ],
+      "forward_axis": [
+        0,
+        -1,
+        0
+      ],
+      "up_axis": [
+        0,
+        0,
+        1
+      ]
+    }
+  }
+]

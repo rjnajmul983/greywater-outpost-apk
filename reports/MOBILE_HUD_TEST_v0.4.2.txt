@@ -1,0 +1,7 @@
+Simultaneous joystick + fire and release PASS
+10 action touch taps and stance/aim/slot toggles PASS
+Touch look delta PASS
+Settings open, sensitivity and reset PASS
+Four landscape viewport bounds, 44px touch targets and no overlapping action bounds PASS
+Portrait rotate prompt PASS
+No page JS errors PASS

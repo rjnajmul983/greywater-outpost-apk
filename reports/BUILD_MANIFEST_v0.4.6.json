@@ -1,0 +1,175 @@
+{
+  "project": "GREYWATER OUTPOST",
+  "build": "Mobile v0.4.6",
+  "date": "2026-12-31",
+  "platform": "Mobile phones only; landscape browser/PWA",
+  "perspective": "First-person only",
+  "modes": "Offline AI plus future Online Friends via Cloudflare",
+  "phase_3": "OPEN / FAIL \u2014 photoreal production quality not achieved",
+  "multiplayer": "Cloudflare Worker/Durable Object/R2 scaffold; not deployed; no live friends match",
+  "tests": {
+    "node_tests": 54,
+    "node_passed": 54,
+    "node_failed": 0,
+    "glb_integrity": "45/45",
+    "texture_integrity": "189/189",
+    "face_head_vertices": 97538,
+    "face_head_triangles": 195072,
+    "world_bones": 46,
+    "world_clips": 38,
+    "mobile_touch_harness": "8/8; Canvas2D greybox only",
+    "wrangler_toml": "parse PASS"
+  },
+  "files": [
+    {
+      "path": "assets/models/CHR_OperatorA_World_v046_Multiview_Face_Source.glb",
+      "bytes": 10620276,
+      "sha256": "78e0d1a05e140762df6fe77703b796e5426441c6a1660833e76e1b1e1e92b338"
+    },
+    {
+      "path": "assets/models/CHR_OperatorA_World_v046_Multiview_Face_Rigged_Candidate.glb",
+      "bytes": 15013012,
+      "sha256": "c1c2400ac8ad51a829ff914af5c71f95e06b35df3f9d99a7775cda055d117209"
+    },
+    {
+      "path": "assets/textures/v046_face_multiview_albedo_2048.jpg",
+      "bytes": 686353,
+      "sha256": "791904b9203f955a19346a705ec3c875fa446b10fdb8559a7497f126e74144c6"
+    },
+    {
+      "path": "assets/textures/v046_face_multiview_micro_normal.png",
+      "bytes": 164743,
+      "sha256": "d7fc4ed33e9ad7c36f118eaa579b4dce5f5cae393c5dcf26ae6874f1ad2c20ea"
+    },
+    {
+      "path": "assets/textures/v046_face_multiview_orm.png",
+      "bytes": 162564,
+      "sha256": "ff334416c2dce2dfbd65a7d5e7f769c0ed40f62549deb29ce781c9b75c44dda4"
+    },
+    {
+      "path": "src/network/protocol.mjs",
+      "bytes": 2302,
+      "sha256": "1eb8b8da4d84ada987a87a358758ddde14f41b2309eb8f5c5270dcf783de3c58"
+    },
+    {
+      "path": "src/network/authoritative-simulation.mjs",
+      "bytes": 6536,
+      "sha256": "c6212d474e581256df2bc5b427a5b039c12905785422058d15e1333c584ecaf7"
+    },
+    {
+      "path": "src/network/CloudflareRoomTransport.mjs",
+      "bytes": 1790,
+      "sha256": "57f934ea85d0be1de136b8e3c3041e1a99fbf35fa90f238ff3b45393ed43725b"
+    },
+    {
+      "path": "server/src/worker.mjs",
+      "bytes": 3338,
+      "sha256": "6b3befc0bd59a547142ede6d10a67da3cc7993fda533397b604b38281dd2c674"
+    },
+    {
+      "path": "server/src/match-room.mjs",
+      "bytes": 4900,
+      "sha256": "1e514ab67379b268b6b01071c4a7dec500bbd90e949d62797439071e2faa385a"
+    },
+    {
+      "path": "server/wrangler.toml",
+      "bytes": 523,
+      "sha256": "6e66a1f04f09cae9b0172b35c45b805c374335cfaa0c136da73e1e89f12c8ed5"
+    },
+    {
+      "path": "server/test/network.test.mjs",
+      "bytes": 4300,
+      "sha256": "90dafe6145feee3283f3f1ca28a32ff6bf3f0974a4bf92082a490dc8430df89a"
+    },
+    {
+      "path": "server/test/worker.test.mjs",
+      "bytes": 2006,
+      "sha256": "980a06280d0afea17304f4dc3d3141c141b9b2d0d7eac33f7fea3a03bdf428cb"
+    },
+    {
+      "path": "docs/CLOUDFLARE_MULTIPLAYER_ARCHITECTURE_v0.4.6.md",
+      "bytes": 5085,
+      "sha256": "f46dbacfab1ded8840094ff370cbc7a68dd4442976e637dda50a1acad7a8542f"
+    },
+    {
+      "path": "docs/ONLINE_OFFLINE_MODE_POLICY_v0.4.6.md",
+      "bytes": 616,
+      "sha256": "521101daf3a45355b1375f571da765bcd1c814d561b6592f9a069e2d1df857ae"
+    },
+    {
+      "path": "docs/PHASE_3_GATE_REVIEW_v0.4.6.md",
+      "bytes": 2431,
+      "sha256": "c989ba5eb680cc06e41666866c973cacdaf0a6ba751a45291d4dc057926bd2a8"
+    },
+    {
+      "path": "docs/PHASE_TRACKER.md",
+      "bytes": 2800,
+      "sha256": "10a454e1d73ae36edbd3eb5e152231ce43619d3f678651d4cbf8d17307294dfb"
+    },
+    {
+      "path": "reports/MULTIPLAYER_SCAFFOLD_REVIEW_v0.4.6.md",
+      "bytes": 1660,
+      "sha256": "1000de75b2e3c0912d815e0574f730d0ef52089fed05d0f64e7515cae9c94cdc"
+    },
+    {
+      "path": "reports/CHARACTER_V046_MULTIVIEW_FACE_VALIDATION.json",
+      "bytes": 1244,
+      "sha256": "96d9a0c9519d573c0595b7abcb19d0545472303803eb0bcdab774c008bd0509a"
+    },
+    {
+      "path": "reports/MOBILE_TOUCH_HARNESS_REVIEW_v0.4.6.json",
+      "bytes": 2018,
+      "sha256": "e767ca388a5a2fc8b0557b9cde5b28e530526a6e6afb4fa03da2cfb4358845a6"
+    },
+    {
+      "path": "reports/TEST_SUITE_v0.4.6.log",
+      "bytes": 10605,
+      "sha256": "b1068e0ae665256b955404db598f36b57e20518d0c364e2fc6eae3813593e4d8"
+    },
+    {
+      "path": "reports/ASSET_INTEGRITY_v0.4.6.log",
+      "bytes": 2037,
+      "sha256": "71f687d3ab1f4743074691648f028c28832a6661852d56340d5e6ec63eab8604"
+    },
+    {
+      "path": "tools/blender/prepare_v046_artist_review.py",
+      "bytes": 4837,
+      "sha256": "f51b767cd491053ffab9d2f5b923c8f73f7dad6a7f0d73ebd1e53d283d2293f0"
+    },
+    {
+      "path": ".github/workflows/quality-gate.yml",
+      "bytes": 842,
+      "sha256": "5156dfb3ad8f6ec31e8356a6bcb9523e99e690ffb573491cadcc0dfdfe373fa3"
+    },
+    {
+      "path": ".github/workflows/blender-artist-review.yml",
+      "bytes": 1029,
+      "sha256": "5069349b4fbd28c7fa3bad690f74caf72ae3111210d2f59aa92ac725cc5f06c6"
+    },
+    {
+      "path": "screenshots/developer/character_v046/face_only_v046_five_angle_contact.jpg",
+      "bytes": 93507,
+      "sha256": "996ad000876ee4770112df1768c05b54b8c2b696ad94ff508ec59699e722fe1a"
+    },
+    {
+      "path": "screenshots/developer/character_v046/operator_v046_multiview_face_contact_sheet.jpg",
+      "bytes": 130803,
+      "sha256": "bbcb992fd2c0cd05b9c32e944e449c7c33b6e40ef2343fafd48bc72bfa087002"
+    },
+    {
+      "path": "screenshots/developer/character_v046/CLOUDFLARE_ONLINE_ARCHITECTURE_v046.png",
+      "bytes": 119803,
+      "sha256": "aede703be053e0ee570364fab6c36dab7e742d913f83764ba66fd1d2cc304ec0"
+    },
+    {
+      "path": "screenshots/gameplay/GWO_v046_touch_harness_combat.png",
+      "bytes": 176338,
+      "sha256": "8a822fabd1a6180c09fdb7396ad236fb42ff7d36e09d7a77149ef366f5607602"
+    },
+    {
+      "path": "screenshots/gameplay/GWO_v046_touch_harness_after_actions.png",
+      "bytes": 172985,
+      "sha256": "f0602db03ae1ee6195f61080c10090ee824ef111f473fcb9f0f532270b67d0a2"
+    }
+  ]
+}

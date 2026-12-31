@@ -1,0 +1,36 @@
+{
+  "build": "GREYWATER OUTPOST Mobile v0.4.2",
+  "input": "CHR_OperatorA_World_v042_Source.glb",
+  "output_source": "CHR_OperatorA_World_v042_Refined_Source.glb",
+  "output_rigged": "CHR_OperatorA_World_v042_Refined_Rigged_Candidate.glb",
+  "geometry_count": 275,
+  "vertices": 97618,
+  "faces": 190564,
+  "bones": 46,
+  "clips": 38,
+  "face_texture": "2048x2048 reference-derived crop; not scan/photogrammetry",
+  "changes": [
+    "custom UV face map and refined head volume",
+    "removed separate placeholder eyes/nose/mouth/raised stubble and cheek artifacts",
+    "tapered curved arm sleeves and forearms",
+    "tapered bent trouser volumes",
+    "refined palm, glove and boot proportions",
+    "retained and rigged 46-bone world skeleton and 38 clips"
+  ],
+  "validation": {
+    "node_tests": "31/31 PASS",
+    "world_bind_pose_error_m": 1.0594146640112626e-07,
+    "world_weight_sum_error": 4.936009645462036e-08,
+    "world_ground_contact": "PASS",
+    "minimum_sampled_world_z_m": 0.0009,
+    "world_roundtrip_meshes": 275,
+    "fp_arms_bind_pose_error_m": 5.311175318369731e-08,
+    "fp_arms_weight_sum_error": 2.9802322387695312e-08
+  },
+  "visual_quality": "NOT PHOTOREAL \u2014 visible procedural/stylized defects remain",
+  "live_threejs_playback": "NOT TESTED",
+  "blender_source": "NOT AVAILABLE",
+  "physical_phone_test": "NOT TESTED",
+  "fps": "NOT MEASURED",
+  "phase_3_gate": "OPEN / FAIL"
+}

@@ -1,0 +1,11 @@
+{
+  "file": "CHR_OperatorA_World_v046_Multiview_Face_Rigged_Candidate.glb",
+  "mesh_nodes": 271,
+  "bones": 46,
+  "clips": 38,
+  "bytes": 15013012,
+  "quality": "MULTI-VIEW UV FACE CANDIDATE; NOT PHOTOREAL",
+  "source": "CHR_OperatorA_World_v046_Multiview_Face_Source.glb",
+  "rigged": true,
+  "runtime_playback": "NOT TESTED"
+}

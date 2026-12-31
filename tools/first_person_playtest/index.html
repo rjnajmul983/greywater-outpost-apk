@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#101814"><title>GREYWATER OUTPOST — First Person Playtest</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main id="game"><canvas id="view" aria-label="First-person battle royale playtest"></canvas>
+<div id="hud">
+  <div class="top-left"><div class="brand">GREYWATER <b>OUTPOST</b><small>FIRST-PERSON / MOBILE PLAYTEST</small></div><div class="match"><span id="alive">04</span><small>ALIVE</small><i></i><span id="kills">00</span><small>ELIMS</small></div></div>
+  <div class="compass" id="compass">N  ·  NE  ·  E</div>
+  <div class="top-right"><div class="mapbox"><canvas id="minimap" width="140" height="140"></canvas><small>GREYWATER / SECTOR 04</small></div><button id="pause" class="hudicon" aria-label="Pause">Ⅱ</button></div>
+  <div class="zone" id="zone"><b>SAFE ZONE</b><span>SHRINKING IN <strong id="zoneTime">01:24</strong></span></div>
+  <div class="crosshair"><i></i><b></b><i></i></div>
+  <div class="hitmarker" id="hitmarker">✕</div>
+  <div class="feed" id="feed">OPERATOR A — DEPLOYED</div>
+  <div class="bottom-left"><div class="healthline"><span>HP</span><b id="hpText">100</b><div><i id="hpBar"></i></div></div><div class="statusline" id="status">READY / RIFLE EQUIPPED</div></div>
+  <div class="weaponbar"><div class="slot active"><b>30</b><small>KESTREL C1</small><em>120</em></div><div class="slot"><b>12</b><small>SIDEARM</small><em>48</em></div><div class="slot grenade"><b id="grenades">2</b><small>G-01</small></div></div>
+  <div class="ammo"><b id="ammo">30</b><span>/ 120</span></div>
+  <div class="touch-look" id="look" aria-label="Look area"></div>
+  <div class="joystick" id="joystick"><div class="joy-ring"></div><div class="joy-knob" id="joyKnob"></div><small>MOVE</small></div>
+  <div class="touch-actions">
+    <button data-action="reload" class="small action-reload"><span>↻</span><small>RELOAD</small></button>
+    <button data-action="jump" class="small action-jump"><span>↟</span><small>JUMP</small></button>
+    <button data-action="crouch" class="small action-crouch"><span>▱</span><small>CROUCH</small></button>
+    <button data-action="prone" class="small action-prone"><span>━</span><small>PRONE</small></button>
+    <button data-action="grenade" class="small action-grenade"><span>◉</span><small>NADE</small></button>
+    <button data-action="aim" class="small action-aim"><span>◎</span><small>AIM</small></button>
+    <button data-action="fire" class="fire"><span>●</span><small>FIRE</small></button>
+    <button data-action="sprint" class="small action-sprint"><span>»</span><small>SPRINT</small></button>
+  </div>
+  <div class="rotate">ROTATE DEVICE TO LANDSCAPE</div>
+  <div class="start" id="start"><div class="start-card"><div class="start-logo">GREYWATER OUTPOST</div><h1>FIRST-PERSON<br>BATTLE ROYALE</h1><p>Offline AI · Touch Controls · Greybox QA Build</p><button id="deploy">DEPLOY TO GREYWATER</button><small>Internal gameplay test — temporary greybox environment, not final art.</small></div></div>
+  <div class="pause-panel" id="pausePanel" hidden><h2>PAUSED</h2><button id="resume">RESUME MATCH</button><small>QA BUILD / FIRST-PERSON ONLY</small></div>
+</div></main><script src="playtest.js"></script></body></html>

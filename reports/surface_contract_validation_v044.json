@@ -1,0 +1,15 @@
+{
+  "mesh_count": 275,
+  "bones": 46,
+  "clips": 38,
+  "materials_with_full_pbr": 10,
+  "new_texture_files": 30,
+  "preservation": {
+    "nodes_unchanged": true,
+    "meshes_unchanged": true,
+    "skins_unchanged": true,
+    "animations_unchanged": true,
+    "original_binary_prefix_unchanged": true
+  },
+  "candidate_bytes": 16813180
+}

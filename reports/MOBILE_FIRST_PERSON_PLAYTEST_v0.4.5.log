@@ -1,0 +1,8 @@
+Chromium mobile landscape launch + canvas: PASS
+Match initialization: PASS
+Real touch joystick movement: PASS (2.07 world units)
+Touch aim + fire / ammo decrement: PASS
+Touch reload + magazine refill: PASS
+Touch grenade throw + inventory: PASS
+Touch crouch/prone state transitions: PASS
+Actual browser gameplay screenshot captured after touch play: PASS

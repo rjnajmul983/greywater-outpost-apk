@@ -1,0 +1,11 @@
+{
+  "file": "CHR_OperatorA_World_v045_Face_Rigged_Candidate.glb",
+  "mesh_nodes": 251,
+  "bones": 46,
+  "clips": 38,
+  "bytes": 13911700,
+  "quality": "REFERENCE-DERIVED FACE DETAIL CANDIDATE; NOT PHOTOREAL",
+  "source": "CHR_OperatorA_World_v045_Face_Source.glb",
+  "rigged": true,
+  "runtime_playback": "NOT TESTED"
+}

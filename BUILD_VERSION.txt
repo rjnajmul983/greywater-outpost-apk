@@ -1,0 +1,7 @@
+GREYWATER OUTPOST
+Build: Mobile v0.4.4 — Gear Secondary Motion Runtime
+Date: 2026-12-31
+Gameplay perspective: FIRST-PERSON ONLY
+Platform: MOBILE PHONES ONLY (landscape touch browser/PWA)
+Phase 3: OPEN / GATE FAIL
+No playable game, live runtime playback, physical-phone test, or gameplay screenshot claimed.

@@ -1,0 +1,12 @@
+{
+  "name": "greywater-outpost-mobile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:animation": "node --test tests/js/*.test.mjs",
+    "validate:secondary-motion": "node tests/js/validate_secondary_motion_glb.mjs",
+    "sample:secondary-motion": "node tools/sample_secondary_motion_v044.mjs",
+    "test:network": "node --test server/test/*.test.mjs",
+    "test:all": "node --test tests/js/*.test.mjs server/test/*.test.mjs"
+  }
+}

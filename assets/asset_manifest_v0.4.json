@@ -1,0 +1,494 @@
+{
+  "project": "GREYWATER OUTPOST",
+  "build": "Mobile v0.4.2",
+  "platform": "mobile phones only, landscape, first-person",
+  "assets": [
+    {
+      "path": "assets/models/CHR_OperatorA_World_v04_Rigged_Candidate.glb",
+      "type": "GLB",
+      "size_bytes": 7531392,
+      "role": "world character rig"
+    },
+    {
+      "path": "assets/models/CHR_OperatorA_FP_Arms_v04_Rigged_Candidate.glb",
+      "type": "GLB",
+      "size_bytes": 1657396,
+      "role": "first-person arms rig"
+    },
+    {
+      "path": "assets/models/WPN_Kestrel_C1_FP_Viewmodel_v04.glb",
+      "type": "GLB",
+      "size_bytes": 1026204,
+      "role": "first-person weapon viewmodel"
+    },
+    {
+      "path": "assets/models/WPN_Longview_DMR_FP_Viewmodel_v04.glb",
+      "type": "GLB",
+      "size_bytes": 1026204,
+      "role": "first-person weapon viewmodel"
+    },
+    {
+      "path": "assets/references/Operator_A_primary_concept.png",
+      "type": "reference_image",
+      "size_bytes": 2591330,
+      "role": "visual target only; not a 3D asset"
+    },
+    {
+      "path": "assets/references/Operator_A_secondary_concept.png",
+      "type": "reference_image",
+      "size_bytes": 2723874,
+      "role": "visual target only; not a 3D asset"
+    },
+    {
+      "path": "assets/textures/v04_boot_leather_basecolor.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 182486,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_boot_leather_basecolor.png",
+      "type": "PBR_texture",
+      "size_bytes": 969058,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_boot_leather_metalrough.png",
+      "type": "PBR_texture",
+      "size_bytes": 4547,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_boot_leather_normal.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 249506,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_boot_leather_normal.png",
+      "type": "PBR_texture",
+      "size_bytes": 1692248,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_brushed_steel_basecolor.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 235556,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_brushed_steel_basecolor.png",
+      "type": "PBR_texture",
+      "size_bytes": 1032685,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_brushed_steel_metalrough.png",
+      "type": "PBR_texture",
+      "size_bytes": 4547,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_brushed_steel_normal.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 367107,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_brushed_steel_normal.png",
+      "type": "PBR_texture",
+      "size_bytes": 1821698,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_canvas_coyote_basecolor.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 195159,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_canvas_coyote_basecolor.png",
+      "type": "PBR_texture",
+      "size_bytes": 977428,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_canvas_coyote_metalrough.png",
+      "type": "PBR_texture",
+      "size_bytes": 4545,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_canvas_coyote_normal.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 297846,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_canvas_coyote_normal.png",
+      "type": "PBR_texture",
+      "size_bytes": 1718526,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_coated_steel_basecolor.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 235615,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_coated_steel_basecolor.png",
+      "type": "PBR_texture",
+      "size_bytes": 1032430,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_coated_steel_metalrough.png",
+      "type": "PBR_texture",
+      "size_bytes": 4546,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_coated_steel_normal.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 366975,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_coated_steel_normal.png",
+      "type": "PBR_texture",
+      "size_bytes": 1821621,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_optic_glass_basecolor.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 182232,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_optic_glass_basecolor.png",
+      "type": "PBR_texture",
+      "size_bytes": 969730,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_optic_glass_metalrough.png",
+      "type": "PBR_texture",
+      "size_bytes": 4547,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_optic_glass_normal.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 248963,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_optic_glass_normal.png",
+      "type": "PBR_texture",
+      "size_bytes": 1692188,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_patch_muted_basecolor.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 195177,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_patch_muted_basecolor.png",
+      "type": "PBR_texture",
+      "size_bytes": 977382,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_patch_muted_metalrough.png",
+      "type": "PBR_texture",
+      "size_bytes": 4545,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_patch_muted_normal.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 298206,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_patch_muted_normal.png",
+      "type": "PBR_texture",
+      "size_bytes": 1718368,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_plate_carrier_basecolor.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 195525,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_plate_carrier_basecolor.png",
+      "type": "PBR_texture",
+      "size_bytes": 975931,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_plate_carrier_metalrough.png",
+      "type": "PBR_texture",
+      "size_bytes": 4545,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_plate_carrier_normal.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 298521,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_plate_carrier_normal.png",
+      "type": "PBR_texture",
+      "size_bytes": 1718846,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_polymer_graphite_basecolor.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 182365,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_polymer_graphite_basecolor.png",
+      "type": "PBR_texture",
+      "size_bytes": 968892,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_polymer_graphite_metalrough.png",
+      "type": "PBR_texture",
+      "size_bytes": 4546,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_polymer_graphite_normal.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 249208,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_polymer_graphite_normal.png",
+      "type": "PBR_texture",
+      "size_bytes": 1692115,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_rubber_black_basecolor.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 182217,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_rubber_black_basecolor.png",
+      "type": "PBR_texture",
+      "size_bytes": 967446,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_rubber_black_metalrough.png",
+      "type": "PBR_texture",
+      "size_bytes": 4545,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_rubber_black_normal.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 248852,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_rubber_black_normal.png",
+      "type": "PBR_texture",
+      "size_bytes": 1691306,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_skin_warm_basecolor.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 202276,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_skin_warm_basecolor.png",
+      "type": "PBR_texture",
+      "size_bytes": 1005221,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_skin_warm_metalrough.png",
+      "type": "PBR_texture",
+      "size_bytes": 4545,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_skin_warm_normal.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 303053,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_skin_warm_normal.png",
+      "type": "PBR_texture",
+      "size_bytes": 1762160,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_trouser_olive_basecolor.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 195412,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_trouser_olive_basecolor.png",
+      "type": "PBR_texture",
+      "size_bytes": 977302,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_trouser_olive_metalrough.png",
+      "type": "PBR_texture",
+      "size_bytes": 4545,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_trouser_olive_normal.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 298313,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_trouser_olive_normal.png",
+      "type": "PBR_texture",
+      "size_bytes": 1718702,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_uniform_olive_basecolor.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 195149,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_uniform_olive_basecolor.png",
+      "type": "PBR_texture",
+      "size_bytes": 976672,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_uniform_olive_metalrough.png",
+      "type": "PBR_texture",
+      "size_bytes": 4545,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_uniform_olive_normal.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 298004,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "assets/textures/v04_uniform_olive_normal.png",
+      "type": "PBR_texture",
+      "size_bytes": 1718233,
+      "role": "procedural material candidate"
+    },
+    {
+      "path": "src/animation/WeaponGripIK.mjs",
+      "type": "source",
+      "size_bytes": 2820,
+      "role": "build or runtime source"
+    },
+    {
+      "path": "src/animation/ThreeMixerAdapter.mjs",
+      "type": "source",
+      "size_bytes": 11696,
+      "role": "build or runtime source"
+    },
+    {
+      "path": "src/animation/CharacterAnimationController.mjs",
+      "type": "source",
+      "size_bytes": 17268,
+      "role": "build or runtime source"
+    },
+    {
+      "path": "tools/build_character_v04.py",
+      "type": "source",
+      "size_bytes": 59584,
+      "role": "build or runtime source"
+    },
+    {
+      "path": "tools/build_weapon_viewmodels_v04.py",
+      "type": "source",
+      "size_bytes": 3527,
+      "role": "build or runtime source"
+    },
+    {
+      "path": "tools/validate_character_v04.py",
+      "type": "source",
+      "size_bytes": 6154,
+      "role": "build or runtime source"
+    },
+    {
+      "path": "tools/validate_weapon_grip_alignment.py",
+      "type": "source",
+      "size_bytes": 1505,
+      "role": "build or runtime source"
+    },
+    {
+      "path": "tools/blender/prepare_v04_artist_review.py",
+      "type": "source",
+      "size_bytes": 3760,
+      "role": "build or runtime source"
+    },
+    {
+      "path": "assets/models/CHR_OperatorA_World_v042_Refined_Source.glb",
+      "type": "GLB",
+      "size_bytes": 10681140,
+      "role": "refined world character source candidate; unrigged source"
+    },
+    {
+      "path": "assets/models/CHR_OperatorA_World_v042_Refined_Rigged_Candidate.glb",
+      "type": "GLB",
+      "size_bytes": 13195964,
+      "role": "refined world character rig candidate; 46 bones and 38 clips; not photoreal final"
+    },
+    {
+      "path": "assets/textures/v042_skin_face_refined_basecolor.jpg",
+      "type": "PBR_texture",
+      "size_bytes": 971880,
+      "role": "reference-derived face albedo candidate; not facial scan"
+    },
+    {
+      "path": "assets/textures/v042_skin_face_refined_normal.png",
+      "type": "PBR_texture",
+      "size_bytes": 2512297,
+      "role": "subtle face normal map candidate"
+    },
+    {
+      "path": "assets/textures/v042_skin_face_refined_metalrough.png",
+      "type": "PBR_texture",
+      "size_bytes": 16910,
+      "role": "face roughness/metallic map candidate"
+    },
+    {
+      "path": "assets/references/Operator_A_detail_reference_v042.png",
+      "type": "reference_image",
+      "size_bytes": 2844420,
+      "role": "generated visual reference only; not a game asset or screenshot"
+    },
+    {
+      "path": "assets/references/Operator_A_face_texture_reference_v042.png",
+      "type": "reference_image",
+      "size_bytes": 37333,
+      "role": "generated face crop used as reference-derived UV texture; not a scan"
+    }
+  ],
+  "quality_gate": "OPEN / FAIL \u2014 procedural candidate, not photoreal; no live mobile runtime validation"
+}

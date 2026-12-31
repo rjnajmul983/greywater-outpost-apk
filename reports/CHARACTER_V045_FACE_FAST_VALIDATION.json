@@ -1,0 +1,46 @@
+{
+  "file": "CHR_OperatorA_World_v045_Face_Surface_Rigged_Candidate.glb",
+  "bytes": 17528920,
+  "head_mesh_vertices": 54722,
+  "head_mesh_triangles": 109440,
+  "world_bones": 46,
+  "world_animation_clips": 38,
+  "head_bind_pose_max_error_m": 1.1348816671831569e-07,
+  "head_weight_sum_max_error": 4.470348358154297e-08,
+  "head_uv_range": [
+    0.0,
+    1.0
+  ],
+  "face_albedo_resolution": [
+    2048,
+    2048
+  ],
+  "sampled_clips": [
+    {
+      "clip": "A_Idle_Combat_v04",
+      "median_time": 1.0,
+      "head_max_displacement_m": 0.004897262942117189
+    },
+    {
+      "clip": "A_Walk_RifleReady_v04",
+      "median_time": 0.5249999761581421,
+      "head_max_displacement_m": 0.01637457395995482
+    },
+    {
+      "clip": "A_Sprint_RifleReady_v04",
+      "median_time": 0.3400000035762787,
+      "head_max_displacement_m": 0.10468826184651765
+    },
+    {
+      "clip": "A_Prone_Idle_v04",
+      "median_time": 0.699999988079071,
+      "head_max_displacement_m": 1.797634299276548
+    },
+    {
+      "clip": "A_Reload_Tactical_v04",
+      "median_time": 1.0440000295639038,
+      "head_max_displacement_m": 1.1348816671831569e-07
+    }
+  ],
+  "result": "PASS_STRUCTURAL_CPU_SKIN_FACE; VISUAL_PHOTOREAL_GATE_NOT_PASSED"
+}
