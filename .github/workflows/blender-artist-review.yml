@@ -24,7 +24,6 @@ jobs:
           sudo apt-get install -y blender
           blender --version
 
-          # Ask Blender itself for its embedded Python ABI.
           blender --background --python-expr \
             "import sys, json; open('/tmp/gwo_blender_python.json','w').write(json.dumps({'version': '%d.%d' % sys.version_info[:2], 'abi': 'cp%d%d' % sys.version_info[:2]}))"
 
@@ -53,11 +52,8 @@ jobs:
             --abi "$GWO_BLENDER_ABI" \
             "numpy<3"
 
-          # Persist the exact directory for later workflow steps.
           echo "GWO_BLENDER_SITE=$BLENDER_SITE" >> "$GITHUB_ENV"
 
-          # Important: test by explicitly adding this directory to Blender's
-          # sys.path. Do not rely on PYTHONPATH being inherited by Blender.
           blender --background --python-expr \
             "import sys; sys.path.insert(0, r'$BLENDER_SITE'); import numpy; print('GWO_NUMPY_IMPORT_OK=' + numpy.__version__)"
 
@@ -76,20 +72,54 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          # Explicitly inject NumPy into this Blender process before the
-          # existing review script invokes the glTF importer.
           blender --background \
             --python-expr "import sys; sys.path.insert(0, r'${GWO_BLENDER_SITE}'); import numpy; print('GWO_NUMPY_READY=' + numpy.__version__)" \
             --python tools/blender/prepare_v04_artist_review.py
 
           test -f art_source/blender/GREYWATER_OUTPOST_v0.4.1_ArtistReview.blend
 
-      - name: Render review image
+      - name: Render review image and normalize Blender frame filename
         shell: bash
         run: |
           set -euo pipefail
-          blender --background art_source/blender/GREYWATER_OUTPOST_v0.4.1_ArtistReview.blend --render-frame 1
-          test -f art_source/blender/OperatorA_ArtistReview.png
+          SCENE="art_source/blender/GREYWATER_OUTPOST_v0.4.1_ArtistReview.blend"
+          OUTDIR="art_source/blender"
+          TARGET="$OUTDIR/OperatorA_ArtistReview.png"
+
+          test -f "$SCENE"
+          blender --background "$SCENE" --render-frame 1
+
+          # Blender may append the frame number after an existing .png suffix,
+          # producing OperatorA_ArtistReview.png0001.png. Find the real render
+          # and copy it to the stable filename expected by the artifact step.
+          python3 - <<'PY'
+          from pathlib import Path
+          import shutil
+
+          outdir = Path("art_source/blender")
+          target = outdir / "OperatorA_ArtistReview.png"
+
+          if not target.exists():
+              candidates = sorted(
+                  p for p in outdir.glob("OperatorA_ArtistReview*.png")
+                  if p.is_file() and p != target
+              )
+              if not candidates:
+                  raise SystemExit(
+                      "Render command finished but no OperatorA_ArtistReview PNG was found."
+                  )
+              source = candidates[-1]
+              shutil.copy2(source, target)
+              print(f"Normalized render filename: {source.name} -> {target.name}")
+          else:
+              print(f"Render already has expected filename: {target}")
+
+          if target.stat().st_size == 0:
+              raise SystemExit("Rendered PNG exists but is empty.")
+          print(f"RENDER_IMAGE_OK={target} ({target.stat().st_size} bytes)")
+          PY
+
+          test -s "$TARGET"
 
       - name: Upload Blender scene and render
         if: always()
@@ -101,7 +131,7 @@ jobs:
             art_source/blender/**/*.png
             art_source/blender/*.blend
             art_source/blender/*.png
-          if-no-files-found: warn
+          if-no-files-found: error
           retention-days: 14
 
       - name: Record workflow summary
@@ -111,7 +141,8 @@ jobs:
             echo "## GREYWATER OUTPOST Blender Artist Review"
             echo "- Commit: $GITHUB_SHA"
             echo "- Blender Python: $GWO_BLENDER_PYVER ($GWO_BLENDER_ABI)"
-            echo "- NumPy is installed into a temporary folder and explicitly added to Blender sys.path."
+            echo "- NumPy import was verified inside Blender."
+            echo "- Render filename is normalized before artifact upload."
             echo "- Job result: ${{ job.status }}"
             echo "- A successful render is an inspection artifact, not proof of photorealism."
           } >> "$GITHUB_STEP_SUMMARY"
