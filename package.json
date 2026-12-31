@@ -2,11 +2,25 @@
   "name": "greywater-outpost-mobile",
   "private": true,
   "type": "module",
+  "version": "0.5.0",
   "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build && node scripts/copy-game-assets.mjs",
+    "preview": "vite preview --host 0.0.0.0",
     "test:animation": "node --test tests/js/*.test.mjs",
+    "test:network": "node --test server/test/*.test.mjs",
+    "test:game": "node --test tests/js/gameplay-systems.test.mjs",
     "validate:secondary-motion": "node tests/js/validate_secondary_motion_glb.mjs",
     "sample:secondary-motion": "node tools/sample_secondary_motion_v044.mjs",
-    "test:network": "node --test server/test/*.test.mjs",
     "test:all": "node --test tests/js/*.test.mjs server/test/*.test.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "vite": "^6.3.5"
   }
 }

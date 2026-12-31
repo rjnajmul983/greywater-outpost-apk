@@ -1,0 +1,17 @@
+{
+  "name": "GREYWATER OUTPOST",
+  "short_name": "GREYWATER",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#101a1b",
+  "theme_color": "#111b1b",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

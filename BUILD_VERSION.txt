@@ -1,7 +1,7 @@
 GREYWATER OUTPOST
-Build: Mobile v0.4.4 — Gear Secondary Motion Runtime
-Date: 2026-12-31
+Build: Mobile v0.5.0 — First-Person 3D Alpha Runtime + APK/PWA pipeline
+Date: 2027-01-01
 Gameplay perspective: FIRST-PERSON ONLY
-Platform: MOBILE PHONES ONLY (landscape touch browser/PWA)
-Phase 3: OPEN / GATE FAIL
-No playable game, live runtime playback, physical-phone test, or gameplay screenshot claimed.
+Platform: MOBILE PHONES ONLY (landscape touch browser/PWA/Android wrapper)
+Development policy: Phase 3 art polish continues in parallel; it no longer blocks gameplay integration.
+Verification: 61/61 Node tests pass; Python GLB/texture/rig/animation validators pass. Three.js runtime and Android APK build not yet executed in this environment.

@@ -1,0 +1,13 @@
+GREYWATER OUTPOST Mobile Alpha v0.5.0 — apply instructions
+
+1. In GitHub, add the supplied workflow file `apply-mobile-alpha-patch.yml` at:
+   `.github/workflows/apply-mobile-alpha-patch.yml`
+2. Upload `GWO_MOBILE_ALPHA_v0.5.0_PATCH.zip` to the repository root (not a Release).
+3. The ZIP upload triggers the workflow automatically. You can also run:
+   Actions → Apply GREYWATER OUTPOST Mobile Alpha Patch and Build APK → Run workflow.
+4. The workflow applies the patch, runs Node/GLB checks, builds the PWA and Android debug APK, uploads both artifacts, then commits the tested source patch to `main`.
+5. Download the APK from the workflow run's Artifacts section.
+
+If the workflow cannot push to main, check repository Settings → Actions → General → Workflow permissions and allow read/write permissions. Branch protection may also block the automated commit.
+
+This workflow does not deploy Cloudflare multiplayer. Online Friends remains disabled until the server is deployed and secured.
