@@ -1,3 +1,4 @@
+\
 name: GREYWATER OUTPOST - Blender Artist Review
 
 on:
@@ -10,54 +11,61 @@ jobs:
   blender-review:
     name: Build Blender review scene and render
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 40
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Install Blender
+      - name: Install Blender and inspect its Python
+        shell: bash
         run: |
+          set -euo pipefail
           sudo apt-get update
           sudo apt-get install -y blender
           blender --version
 
-      - name: Detect Blender Python and install matching NumPy wheel
+          # Ask Blender itself for its embedded Python ABI.
+          blender --background --python-expr \
+            "import sys, json; open('/tmp/gwo_blender_python.json','w').write(json.dumps({'version': '%d.%d' % sys.version_info[:2], 'abi': 'cp%d%d' % sys.version_info[:2]}))"
+
+          PYVER="$(python3 -c "import json; print(json.load(open('/tmp/gwo_blender_python.json'))['version'])")"
+          ABI="$(python3 -c "import json; print(json.load(open('/tmp/gwo_blender_python.json'))['abi'])")"
+
+          echo "Detected Blender Python: $PYVER ($ABI)"
+          echo "GWO_BLENDER_PYVER=$PYVER" >> "$GITHUB_ENV"
+          echo "GWO_BLENDER_ABI=$ABI" >> "$GITHUB_ENV"
+
+      - name: Install NumPy for Blender's exact Python ABI
         shell: bash
         run: |
           set -euo pipefail
-
-          INFO="$(blender --background --python-expr 'import sys; print("GWO_PY_VERSION=%d.%d" % (sys.version_info.major, sys.version_info.minor)); print("GWO_PY_ABI=cp%d%d" % (sys.version_info.major, sys.version_info.minor))' 2>&1)"
-          printf '%s\n' "$INFO"
-
-          PYVER="$(printf '%s\n' "$INFO" | sed -n 's/^GWO_PY_VERSION=//p' | tail -n 1)"
-          ABI="$(printf '%s\n' "$INFO" | sed -n 's/^GWO_PY_ABI=//p' | tail -n 1)"
-
-          if [[ -z "$PYVER" || -z "$ABI" ]]; then
-            echo "::error::Could not detect Blender's embedded Python version."
-            exit 1
-          fi
-
-          BLENDER_SITE="$RUNNER_TEMP/blender-python-site"
+          BLENDER_SITE="$RUNNER_TEMP/gwo-blender-python-site"
           mkdir -p "$BLENDER_SITE"
 
-          echo "Installing NumPy for Blender Python $PYVER ($ABI)"
           python3 -m pip install \
             --disable-pip-version-check \
             --no-deps \
             --only-binary=:all: \
             --target "$BLENDER_SITE" \
             --platform manylinux_2_28_x86_64 \
-            --python-version "$PYVER" \
+            --python-version "$GWO_BLENDER_PYVER" \
             --implementation cp \
-            --abi "$ABI" \
+            --abi "$GWO_BLENDER_ABI" \
             "numpy<3"
 
-          echo "PYTHONPATH=$BLENDER_SITE${PYTHONPATH:+:$PYTHONPATH}" >> "$GITHUB_ENV"
-          PYTHONPATH="$BLENDER_SITE${PYTHONPATH:+:$PYTHONPATH}" blender --background --python-expr 'import numpy; print("NUMPY_IMPORT_OK=" + numpy.__version__)'
+          # Persist the exact directory for later workflow steps.
+          echo "GWO_BLENDER_SITE=$BLENDER_SITE" >> "$GITHUB_ENV"
+
+          # Important: test by explicitly adding this directory to Blender's
+          # sys.path. Do not rely on PYTHONPATH being inherited by Blender.
+          blender --background --python-expr \
+            "import sys; sys.path.insert(0, r'$BLENDER_SITE'); import numpy; print('GWO_NUMPY_IMPORT_OK=' + numpy.__version__)"
 
       - name: Verify review script and source models
+        shell: bash
         run: |
+          set -euo pipefail
           test -f tools/blender/prepare_v04_artist_review.py
           test -d assets/models
           test -f assets/models/CHR_OperatorA_World_v04_Rigged_Candidate.glb
@@ -66,12 +74,21 @@ jobs:
           test -f assets/models/WPN_Longview_DMR_FP_Viewmodel_v04.glb
 
       - name: Create editable Blender review scene
+        shell: bash
         run: |
-          blender --background --python tools/blender/prepare_v04_artist_review.py
+          set -euo pipefail
+          # Explicitly inject NumPy into this Blender process before the
+          # existing review script invokes the glTF importer.
+          blender --background \
+            --python-expr "import sys; sys.path.insert(0, r'${GWO_BLENDER_SITE}'); import numpy; print('GWO_NUMPY_READY=' + numpy.__version__)" \
+            --python tools/blender/prepare_v04_artist_review.py
+
           test -f art_source/blender/GREYWATER_OUTPOST_v0.4.1_ArtistReview.blend
 
       - name: Render review image
+        shell: bash
         run: |
+          set -euo pipefail
           blender --background art_source/blender/GREYWATER_OUTPOST_v0.4.1_ArtistReview.blend --render-frame 1
           test -f art_source/blender/OperatorA_ArtistReview.png
 
@@ -94,8 +111,8 @@ jobs:
           {
             echo "## GREYWATER OUTPOST Blender Artist Review"
             echo "- Commit: $GITHUB_SHA"
-            echo "- Blender NumPy dependency is installed and import-tested before GLB import."
-            echo "- Blender scene creation and render are attempted in this run."
+            echo "- Blender Python: $GWO_BLENDER_PYVER ($GWO_BLENDER_ABI)"
+            echo "- NumPy is installed into a temporary folder and explicitly added to Blender sys.path."
             echo "- Job result: ${{ job.status }}"
             echo "- A successful render is an inspection artifact, not proof of photorealism."
           } >> "$GITHUB_STEP_SUMMARY"
