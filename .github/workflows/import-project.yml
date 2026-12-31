@@ -1,4 +1,4 @@
-name: Import GREYWATER OUTPOST project archive
+name: Import GREYWATER OUTPOST project archive (workflow-safe)
 
 on:
   workflow_dispatch:
@@ -37,14 +37,19 @@ jobs:
             --dir "$RUNNER_TEMP/gwo-release"
           test -s "$RUNNER_TEMP/gwo-release/$ASSET_NAME"
 
-      - name: Extract and copy project files into repository root
+      - name: Extract project without replacing repository workflows
         env:
           ASSET_NAME: ${{ inputs.asset_name }}
         run: |
           mkdir -p "$RUNNER_TEMP/gwo-extracted"
           unzip -q "$RUNNER_TEMP/gwo-release/$ASSET_NAME" -d "$RUNNER_TEMP/gwo-extracted"
           test -d "$RUNNER_TEMP/gwo-extracted/GreywaterOutpost"
-          rsync -a --exclude='.git/' \
+          # IMPORTANT: The GITHUB_TOKEN can write repository contents, but cannot
+          # create/update workflow files. Keep .github/workflows from the ZIP out
+          # of this import; add approved workflow YAML files manually in GitHub.
+          rsync -a \
+            --exclude='.git/' \
+            --exclude='.github/workflows/***' \
             "$RUNNER_TEMP/gwo-extracted/GreywaterOutpost/" ./
 
       - name: Commit imported project files
@@ -55,6 +60,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No project changes to commit."
           else
-            git commit -m "Import GREYWATER OUTPOST Mobile v0.4.6 project"
+            git commit -m "Import GREYWATER OUTPOST Mobile v0.4.6 project (preserve workflows)"
             git push
           fi
