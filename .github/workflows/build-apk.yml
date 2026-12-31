@@ -1,0 +1,125 @@
+name: Build Android APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      project_zip:
+        description: 'Project ZIP uploaded to the repository root'
+        required: true
+        type: string
+        default: 'GREYWATER_OUTPOST_GITHUB_APK_PROJECT_v0.1.zip'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: greywater-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-apk:
+    name: Build GREYWATER OUTPOST Dev Preview APK
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android API 37 packages
+        run: |
+          yes | sdkmanager --licenses >/dev/null || true
+          sdkmanager --install "platform-tools" "platforms;android-37" "build-tools;37.0.0"
+
+      - name: Extract uploaded project ZIP
+        env:
+          PROJECT_ZIP: ${{ inputs.project_zip }}
+        run: |
+          set -euo pipefail
+          test -f "$PROJECT_ZIP" || { echo "Project ZIP not found at repository root: $PROJECT_ZIP"; exit 1; }
+          mkdir -p "$RUNNER_TEMP/gwo-project"
+          unzip -q "$PROJECT_ZIP" -d "$RUNNER_TEMP/gwo-project"
+          test -f "$RUNNER_TEMP/gwo-project/package.json"
+          test -f "$RUNNER_TEMP/gwo-project/index.html"
+          test -f "$RUNNER_TEMP/gwo-project/public/models/CHR_OperatorA_World_v042_Refined_Rigged_Candidate.glb"
+          echo "PROJECT_ROOT=$RUNNER_TEMP/gwo-project" >> "$GITHUB_ENV"
+
+      - name: Install project dependencies
+        working-directory: ${{ runner.temp }}/gwo-project
+        run: npm install --no-audit --no-fund
+
+      - name: Run v0.4.2 animation tests
+        working-directory: ${{ runner.temp }}/gwo-project
+        run: npm run test:animation
+
+      - name: Build web asset inspector
+        working-directory: ${{ runner.temp }}/gwo-project
+        run: npm run build
+
+      - name: Create Capacitor Android project
+        working-directory: ${{ runner.temp }}/gwo-project
+        run: npx cap add android
+
+      - name: Sync web assets to Android
+        working-directory: ${{ runner.temp }}/gwo-project
+        run: npx cap sync android
+
+      - name: Force landscape and WebGL2-capable device requirement
+        working-directory: ${{ runner.temp }}/gwo-project
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          p = Path('android/app/src/main/AndroidManifest.xml')
+          s = p.read_text()
+          if 'android:screenOrientation=' not in s:
+              s2, count = re.subn(
+                  r'(<activity\b[^>]*android:name="[^"]*MainActivity"[^>]*)>',
+                  r'\1 android:screenOrientation="landscape">',
+                  s,
+                  count=1,
+              )
+              if count != 1:
+                  raise SystemExit('Could not find Capacitor MainActivity in AndroidManifest.xml')
+              s = s2
+          if 'android:glEsVersion="0x00030000"' not in s:
+              s = s.replace('<application', '<uses-feature android:glEsVersion="0x00030000" android:required="true" />\n    <application', 1)
+          p.write_text(s)
+          print('Landscape orientation and OpenGL ES 3.0 requirement configured.')
+          PY
+
+      - name: Build installable debug APK
+        working-directory: ${{ runner.temp }}/gwo-project/android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Rename APK
+        working-directory: ${{ runner.temp }}/gwo-project
+        run: |
+          set -euo pipefail
+          mkdir -p release
+          cp android/app/build/outputs/apk/debug/app-debug.apk release/GREYWATER_OUTPOST_DEV_PREVIEW_v0.4.2.apk
+          sha256sum release/GREYWATER_OUTPOST_DEV_PREVIEW_v0.4.2.apk | tee release/SHA256SUMS.txt
+          ls -lh release/
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: GREYWATER_OUTPOST_DEV_PREVIEW_APK
+          path: ${{ runner.temp }}/gwo-project/release/
+          if-no-files-found: error
+          retention-days: 14
