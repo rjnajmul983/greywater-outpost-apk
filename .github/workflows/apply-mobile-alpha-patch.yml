@@ -26,6 +26,11 @@ jobs:
         with:
           node-version: 22
 
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
       - name: Setup Java 21
         uses: actions/setup-java@v4
         with:
@@ -45,32 +50,33 @@ jobs:
       - name: Apply the uploaded source patch
         run: |
           set -euo pipefail
-
           PATCH="GWO_MOBILE_ALPHA_v0.5.0_PATCH.zip"
-
           test -s "$PATCH"
-
           unzip -t "$PATCH"
-
           unzip -o "$PATCH" -d . -x '.github/workflows/*'
-
           echo "Source patch applied successfully"
 
       - name: Install JavaScript dependencies
         run: npm install
 
+      - name: Install Python validation dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install numpy scipy trimesh pillow
+          python -m pip check
+          python -c "import numpy, scipy, trimesh, PIL; from scipy.spatial.transform import Rotation; print('PYTHON_DEPENDENCIES_OK')"
+
       - name: Run all Node tests
         run: npm run test:all
 
-      - name: Run GLB and character structural validators
-        run: |
-          python -m pip install numpy trimesh pillow
+      - name: Run GLB asset validation
+        run: python tests/validate_glb_assets.py
 
-          python tests/validate_glb_assets.py
+      - name: Run character structural validation
+        run: python tests/validate_character_v046_multiview_face.py
 
-          python tests/validate_character_v046_multiview_face.py
-
-          python tests/validate_mobile_animation_contract.py
+      - name: Run mobile animation validation
+        run: python tests/validate_mobile_animation_contract.py
 
       - name: Build mobile web and PWA bundle
         run: npm run build
@@ -78,30 +84,23 @@ jobs:
       - name: Create Android wrapper and sync assets
         run: |
           set -euo pipefail
-
           if [ ! -d android ]; then
             npx cap add android
           fi
-
           npx cap sync android
-
           node scripts/configure-android.mjs
 
       - name: Build Android debug APK
         working-directory: android
         run: |
           chmod +x gradlew
-
           ./gradlew assembleDebug --no-daemon --stacktrace
 
       - name: Verify APK file
         run: |
           APK="android/app/build/outputs/apk/debug/app-debug.apk"
-
           test -s "$APK"
-
           ls -lh "$APK"
-
           sha256sum "$APK"
 
       - name: Upload Android APK
@@ -125,7 +124,6 @@ jobs:
           set -euo pipefail
 
           git config user.name "github-actions[bot]"
-
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add BUILD_VERSION.txt README.md package.json capacitor.config.json vite.config.js index.html
@@ -155,6 +153,7 @@ jobs:
             echo "- Platform: Android"
             echo "- Perspective: First-person"
             echo "- Node.js: 22"
+            echo "- Python: 3.12"
             echo "- Java: 21"
             echo "- Android SDK: 35"
             echo "- Build result: ${{ job.status }}"
